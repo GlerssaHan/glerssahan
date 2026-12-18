@@ -15,16 +15,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808729",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808729",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808729"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808729",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808729"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808729",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808729"
       }
     ],
     "kind": "미확인",
@@ -73,20 +73,20 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55627707",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55627707",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55627707"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55627707",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55627707"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55627707",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55627707"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55627707",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55627707"
       }
     ],
     "kind": "중소기업",
@@ -132,20 +132,20 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55874793",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55874793",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55874793"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55874793",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55874793"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55874793",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55874793"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55874793",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55874793"
       }
     ],
     "kind": "중소기업",
@@ -190,8 +190,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835994",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835994",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835994"
       }
     ],
     "kind": "중소기업",
@@ -231,12 +231,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55751314",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55751314",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55751314"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55751314",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55751314"
       }
     ],
     "kind": "중소기업",
@@ -276,12 +276,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55728081",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55728081",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55728081"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55728081",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55728081"
       }
     ],
     "kind": "중견기업",
@@ -324,8 +324,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55627421",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55627421",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55627421"
       }
     ],
     "kind": "중소기업",
@@ -372,8 +372,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55679645",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55679645",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55679645"
       }
     ],
     "kind": "중소기업",
@@ -420,8 +420,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55753851",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55753851",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55753851"
       }
     ],
     "kind": "중소기업",
@@ -463,20 +463,20 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55729093",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55729093",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55729093"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55729093",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55729093"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55729093",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55729093"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55729093",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55729093"
       }
     ],
     "kind": "미확인",
@@ -534,8 +534,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55645672",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55645672",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55645672"
       }
     ],
     "kind": "중소기업",
@@ -591,12 +591,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55876348",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55876348",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55876348"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55876348",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55876348"
       }
     ],
     "kind": "미확인",
@@ -635,16 +635,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55807429",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55807429",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55807429"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55807429",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55807429"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55807429",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55807429"
       }
     ],
     "kind": "중소기업",
@@ -683,8 +683,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55776204",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55776204",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55776204"
       }
     ],
     "kind": "중소기업",
@@ -730,16 +730,20 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829806",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829806",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829806"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829806",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829806"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829806",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829806"
+      },
+      {
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829806"
       }
     ],
     "kind": "중소기업",
@@ -780,12 +784,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713578",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713578",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713578"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713578",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713578"
       }
     ],
     "kind": "중소기업",
@@ -823,12 +827,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803915",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803915",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803915"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803915",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803915"
       }
     ],
     "kind": "중소기업",
@@ -866,24 +870,20 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55814622",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55814622",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55814622"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55814622",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55814622"
       },
       {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612110001572",
-        "site": "인크루트"
+        "site": "인크루트",
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612110001572"
       },
       {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612110001572",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612110001572",
-        "site": "인크루트"
+        "site": "인크루트",
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612110001572"
       }
     ],
     "kind": "중소기업",
@@ -921,12 +921,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805269",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805269",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805269"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805269",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805269"
       }
     ],
     "kind": "중소기업",
@@ -963,12 +963,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55556209",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55556209",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55556209"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55556209",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55556209"
       }
     ],
     "kind": "중소기업",
@@ -1031,16 +1031,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835249",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835249",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835249"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835249",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835249"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835249",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835249"
       }
     ],
     "kind": "중소기업",
@@ -1096,20 +1096,20 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55771920",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55771920",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55771920"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55771920",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55771920"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55771920",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55771920"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55771920",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55771920"
       }
     ],
     "kind": "중소기업",
@@ -1155,12 +1155,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843088",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843088",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843088"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843088",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843088"
       }
     ],
     "kind": "중소기업",
@@ -1200,8 +1200,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55643677",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55643677",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55643677"
       }
     ],
     "kind": "중소기업",
@@ -1243,12 +1243,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55676448",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55676448",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55676448"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55676448",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55676448"
       }
     ],
     "kind": "중소기업",
@@ -1288,20 +1288,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55378219",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55378219",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55378219"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55378219",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55378219"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55378219",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55378219",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55378219"
       }
     ],
     "kind": "중소기업",
@@ -1344,16 +1340,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55657980",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55657980",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55657980"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55657980",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55657980"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55657980",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55657980"
       }
     ],
     "kind": "중소기업",
@@ -1394,12 +1390,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758333",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758333",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758333"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758333",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758333"
       }
     ],
     "kind": "중견기업",
@@ -1407,6 +1403,46 @@ const JOBS = [
     "req": [],
     "pref": [],
     "cond": []
+  },
+  {
+    "id": "sr55857209",
+    "site": "사람인",
+    "title": "[ZF] 생산직 채용 (계약직)",
+    "company": "(주)제트에프삭스코리아",
+    "group": "",
+    "location": "경남 창원시",
+    "career": "신입",
+    "edu": "고졸↑",
+    "type": "계약직",
+    "pay": "",
+    "deadline": "~ 12/27(일)",
+    "tags": "기계설계 , 제조가공 , 자동화라인 , NC/CNC밀링 , NC/CNC선반 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55857209",
+    "alts": [
+      {
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55857209"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [
+      "자동차 부품(쇼크업소버) 조립/단순가공 등 생산 작업 수행",
+      "외관검사/치수 확인 등 기본 품질 확인 및 이상 발생 시 보고",
+      "작업장 정리정돈(5S) 및 안전수칙 준수",
+      "생산팀 부서 소속으로 함께할 예정이에요."
+    ],
+    "req": [
+      "신입",
+      "고등학교졸업이상"
+    ],
+    "pref": [
+      "보유역량: 국가유공자, 보훈대상자, 장애인우대, 인근거주자, 운전가능자, 차량소지자, 야간근무 가능자, 2교대근무 가능자"
+    ],
+    "cond": [
+      "고용형태 : 계약직(3개월 업무 평가 진행)",
+      "급여 : 면접 후 결정",
+      "근무지 : 경남 창원시 성산구 외동 성산패총로 173"
+    ]
   },
   {
     "id": "sr55866655",
@@ -1424,20 +1460,24 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55866655",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55866655",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55866655"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55866655",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55866655"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55866655",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55866655"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55866655",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55866655"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50558100"
       }
     ],
     "kind": "미확인",
@@ -1503,12 +1543,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55781230",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55781230",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55781230"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55781230",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55781230"
       }
     ],
     "kind": "미확인",
@@ -1548,46 +1588,6 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55857209",
-    "site": "사람인",
-    "title": "[ZF] 생산직 채용 (계약직)",
-    "company": "(주)제트에프삭스코리아",
-    "group": "",
-    "location": "경남 창원시",
-    "career": "신입",
-    "edu": "고졸↑",
-    "type": "계약직",
-    "pay": "",
-    "deadline": "~ 12/27(일)",
-    "tags": "기계설계 , 제조가공 , 자동화라인 , NC/CNC밀링 , NC/CNC선반 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55857209",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55857209",
-        "site": "사람인"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [
-      "자동차 부품(쇼크업소버) 조립/단순가공 등 생산 작업 수행",
-      "외관검사/치수 확인 등 기본 품질 확인 및 이상 발생 시 보고",
-      "작업장 정리정돈(5S) 및 안전수칙 준수",
-      "생산팀 부서 소속으로 함께할 예정이에요."
-    ],
-    "req": [
-      "신입",
-      "고등학교졸업이상"
-    ],
-    "pref": [
-      "보유역량: 국가유공자, 보훈대상자, 장애인우대, 인근거주자, 운전가능자, 차량소지자, 야간근무 가능자, 2교대근무 가능자"
-    ],
-    "cond": [
-      "고용형태 : 계약직(3개월 업무 평가 진행)",
-      "급여 : 면접 후 결정",
-      "근무지 : 경남 창원시 성산구 외동 성산패총로 173"
-    ]
-  },
-  {
     "id": "sr55856743",
     "site": "사람인",
     "title": "[한국요꼬가와일렉트로닉스매뉴팩처링㈜] 하반기 수시채용",
@@ -1603,16 +1603,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55856743",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55856743",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55856743"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55856743",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55856743"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55856743",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55856743"
       }
     ],
     "kind": "미확인",
@@ -1682,12 +1682,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794629",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794629",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794629"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794629",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794629"
       }
     ],
     "kind": "중소기업",
@@ -1762,20 +1762,20 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805329",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805329",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805329"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805329",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805329"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805329",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805329"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805329",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805329"
       }
     ],
     "kind": "중소기업",
@@ -1831,20 +1831,20 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797801",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797801",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797801"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797801",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797801"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797801",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797801"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797801",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797801"
       }
     ],
     "kind": "대기업",
@@ -1869,16 +1869,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55424527",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55424527",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55424527"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55424527",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55424527"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55424527",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55424527"
       }
     ],
     "kind": "중견기업",
@@ -1903,16 +1903,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55375220",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55375220",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55375220"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55375220",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55375220"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55375220",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55375220"
       }
     ],
     "kind": "중견기업",
@@ -1954,16 +1954,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55867369",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55867369",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55867369"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55867369",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55867369"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55867369",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55867369"
       }
     ],
     "kind": "미확인",
@@ -1999,16 +1999,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809907",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809907",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809907"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809907",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809907"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809907",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809907"
       }
     ],
     "kind": "대기업",
@@ -2092,8 +2092,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55427708",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55427708",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55427708"
       }
     ],
     "kind": "미확인",
@@ -2144,20 +2144,20 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55858899",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55858899",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55858899"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55858899",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55858899"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55858899",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55858899"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55858899",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55858899"
       }
     ],
     "kind": "중소기업",
@@ -2196,12 +2196,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55834334",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55834334",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55834334"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55834334",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55834334"
       }
     ],
     "kind": "중소기업",
@@ -2246,8 +2246,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55719284",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55719284",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55719284"
       }
     ],
     "kind": "대기업",
@@ -2272,12 +2272,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55856000",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55856000",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55856000"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55856000",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55856000"
       }
     ],
     "kind": "미확인",
@@ -2311,8 +2311,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55798311",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55798311",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55798311"
       }
     ],
     "kind": "대기업",
@@ -2352,12 +2352,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55818378",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55818378",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55818378"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55818378",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55818378"
       }
     ],
     "kind": "대기업",
@@ -2382,20 +2382,20 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55870109",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55870109",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55870109"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55870109",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55870109"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55870109",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55870109"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55870109",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55870109"
       }
     ],
     "kind": "대기업",
@@ -2420,8 +2420,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55846649",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55846649",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55846649"
       }
     ],
     "kind": "중소기업",
@@ -2429,6 +2429,66 @@ const JOBS = [
     "req": [],
     "pref": [],
     "cond": []
+  },
+  {
+    "id": "sr55809479",
+    "site": "사람인",
+    "title": "건설현장 건축 / 토목 / 기계 / 전기 / 안전 신입사원 공개채용",
+    "company": "강남건영(주)",
+    "group": "",
+    "location": "서울 서초구",
+    "career": "신입",
+    "edu": "초대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 12/24(목)",
+    "tags": "안전보건관리자 , 건축기사 , 공조냉동기사 , 기계기사 , 시공관리자 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809479",
+    "alts": [
+      {
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809479"
+      },
+      {
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809479"
+      },
+      {
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809479"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [
+      "건축",
+      "ㆍ건축현장 공사관리",
+      "ㆍ협력업체 관리",
+      "ㆍ공사일정 및 품질관리",
+      "ㆍ기타 현장 운영 전반 지원",
+      "ㆍ건축 관련 졸업자",
+      "ㆍ건축기사 자격증 소지자",
+      "ㆍ건축 관련 프로그램 활용 가능자",
+      "토목",
+      "ㆍ토목현장 공사관리",
+      "ㆍ협력업체 관리",
+      "ㆍ공사일정 및 품질관리",
+      "ㆍ기타 현장 운영 전반 지원",
+      "ㆍ토목 관련 졸업자"
+    ],
+    "pref": [],
+    "cond": [
+      "01. 근무형태",
+      "정규직",
+      "02. 급여조건",
+      "당사 내규에 따름",
+      "공통 자격 요건",
+      "ㆍ연금보험 : 국민연금, 고용보험, 산재보험, 건강보험, 퇴직연금",
+      "ㆍ휴일/휴가 : 연차, 경조사휴가, 창립일휴무, 노동절휴무, 포상휴가",
+      "ㆍ포상제도 : 우수사원포상, 장기근속자포상",
+      "ㆍ지원금 : 학자금, 경조사 지원, 휴가비 지원, 생일선물, 복지포인트 제도",
+      "ㆍ교육훈련 : 신입사원교육(OJT), 직무능력향상교육"
+    ]
   },
   {
     "id": "sr55766917",
@@ -2446,12 +2506,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55766917",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55766917",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55766917"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55766917",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55766917"
       }
     ],
     "kind": "대기업",
@@ -2506,12 +2566,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55815459",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55815459",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55815459"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55815459",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55815459"
       }
     ],
     "kind": "중견기업",
@@ -2536,12 +2596,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758647",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758647",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758647"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758647",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758647"
       }
     ],
     "kind": "미확인",
@@ -2581,16 +2641,16 @@ const JOBS = [
     "type": "정규직",
     "pay": "",
     "deadline": "~ 01/07(목)",
-    "tags": "기술설계 , 원자력 , 기계조작원 , 생산관리 , 용접원 외",
+    "tags": "기술설계 , 기술연구 , 원자력 , 기계조작원 , 생산관리 외",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55668563",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55668563",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55668563"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55668563",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55668563"
       }
     ],
     "kind": "미확인",
@@ -2615,8 +2675,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55678545",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55678545",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55678545"
       }
     ],
     "kind": "중견기업",
@@ -2641,20 +2701,20 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820584",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820584",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820584"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820584",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820584"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820584",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820584"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820584",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820584"
       }
     ],
     "kind": "미확인",
@@ -2679,12 +2739,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55786863",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55786863",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55786863"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55786863",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55786863"
       }
     ],
     "kind": "중견기업",
@@ -2733,12 +2793,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55772843",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55772843",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55772843"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55772843",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55772843"
       }
     ],
     "kind": "미확인",
@@ -2782,12 +2842,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55827645",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55827645",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55827645"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55827645",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55827645"
       }
     ],
     "kind": "미확인",
@@ -2839,12 +2899,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869344",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869344",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869344"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869344",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869344"
       }
     ],
     "kind": "중소기업",
@@ -2902,8 +2962,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817680",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817680",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817680"
       }
     ],
     "kind": "대기업",
@@ -2948,16 +3008,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803537",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803537",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803537"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803537",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803537"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803537",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803537"
       }
     ],
     "kind": "중견기업",
@@ -3003,12 +3063,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55867928",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55867928",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55867928"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55867928",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55867928"
       }
     ],
     "kind": "중소기업",
@@ -3060,8 +3120,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55868032",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55868032",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55868032"
       }
     ],
     "kind": "중소기업",
@@ -3105,16 +3165,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55587589",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55587589",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55587589"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55587589",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55587589"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55587589",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55587589"
       }
     ],
     "kind": "중견기업",
@@ -3139,28 +3199,28 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756327",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756327",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756327"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756327",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756327"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756327",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756327"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756327",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756327"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756327",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756327"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756327",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756327"
       }
     ],
     "kind": "중견기업",
@@ -3224,12 +3284,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756784",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756784",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756784"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756784",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756784"
       }
     ],
     "kind": "중소기업",
@@ -3282,8 +3342,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55771324",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55771324",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55771324"
       }
     ],
     "kind": "중소기업",
@@ -3319,20 +3379,28 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829054",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829054",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829054"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829054",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829054"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829054",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829054"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829054",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829054"
+      },
+      {
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829054"
+      },
+      {
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829054"
       }
     ],
     "kind": "중소기업",
@@ -3380,12 +3448,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55356080",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55356080",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55356080"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55356080",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55356080"
       }
     ],
     "kind": "대기업",
@@ -3439,8 +3507,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55721822",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55721822",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55721822"
       }
     ],
     "kind": "중소기업",
@@ -3499,12 +3567,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836500",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836500",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836500"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836500",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836500"
       }
     ],
     "kind": "미확인",
@@ -3550,12 +3618,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55806996",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55806996",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55806996"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55806996",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55806996"
       }
     ],
     "kind": "미확인",
@@ -3594,8 +3662,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55616822",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55616822",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55616822"
       }
     ],
     "kind": "중소기업",
@@ -3643,20 +3711,20 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55734443",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55734443",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55734443"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55734443",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55734443"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55734443",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55734443"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55734443",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55734443"
       }
     ],
     "kind": "중소기업",
@@ -3723,12 +3791,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864114",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864114",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864114"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864114",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864114"
       }
     ],
     "kind": "중소기업",
@@ -3774,20 +3842,20 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55867469",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55867469",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55867469"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55867469",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55867469"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55867469",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55867469"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55867469",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55867469"
       }
     ],
     "kind": "중소기업",
@@ -3830,12 +3898,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803817",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803817",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803817"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803817",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803817"
       }
     ],
     "kind": "대기업",
@@ -3876,16 +3944,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55708170",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55708170",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55708170"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55708170",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55708170"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55708170",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55708170"
       }
     ],
     "kind": "중소기업",
@@ -3923,12 +3991,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55847014",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55847014",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55847014"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55847014",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55847014"
       }
     ],
     "kind": "미확인",
@@ -3962,20 +4030,20 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55606207",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55606207",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55606207"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55606207",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55606207"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55606207",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55606207"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55606207",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55606207"
       }
     ],
     "kind": "미확인",
@@ -4024,8 +4092,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864225",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864225",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864225"
       }
     ],
     "kind": "미확인",
@@ -4060,12 +4128,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55670821",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55670821",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55670821"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55670821",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55670821"
       }
     ],
     "kind": "중견기업",
@@ -4090,12 +4158,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55878894",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55878894",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55878894"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55878894",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55878894"
       }
     ],
     "kind": "대기업",
@@ -4122,66 +4190,6 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55809479",
-    "site": "사람인",
-    "title": "건설현장 건축 / 토목 / 기계 / 전기 / 안전 신입사원 공개채용",
-    "company": "강남건영(주)",
-    "group": "",
-    "location": "서울 서초구",
-    "career": "신입",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~ 12/24(목)",
-    "tags": "안전보건관리자 , 건축기사 , 공조냉동기사 , 기계기사 , 시공관리자 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809479",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809479",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809479",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809479",
-        "site": "사람인"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [
-      "건축",
-      "ㆍ건축현장 공사관리",
-      "ㆍ협력업체 관리",
-      "ㆍ공사일정 및 품질관리",
-      "ㆍ기타 현장 운영 전반 지원",
-      "ㆍ건축 관련 졸업자",
-      "ㆍ건축기사 자격증 소지자",
-      "ㆍ건축 관련 프로그램 활용 가능자",
-      "토목",
-      "ㆍ토목현장 공사관리",
-      "ㆍ협력업체 관리",
-      "ㆍ공사일정 및 품질관리",
-      "ㆍ기타 현장 운영 전반 지원",
-      "ㆍ토목 관련 졸업자"
-    ],
-    "pref": [],
-    "cond": [
-      "01. 근무형태",
-      "정규직",
-      "02. 급여조건",
-      "당사 내규에 따름",
-      "공통 자격 요건",
-      "ㆍ연금보험 : 국민연금, 고용보험, 산재보험, 건강보험, 퇴직연금",
-      "ㆍ휴일/휴가 : 연차, 경조사휴가, 창립일휴무, 노동절휴무, 포상휴가",
-      "ㆍ포상제도 : 우수사원포상, 장기근속자포상",
-      "ㆍ지원금 : 학자금, 경조사 지원, 휴가비 지원, 생일선물, 복지포인트 제도",
-      "ㆍ교육훈련 : 신입사원교육(OJT), 직무능력향상교육"
-    ]
-  },
-  {
     "id": "sr55734648",
     "site": "사람인",
     "title": "부평공장 생산과 신입사원 채용",
@@ -4197,8 +4205,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55734648",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55734648",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55734648"
       }
     ],
     "kind": "미확인",
@@ -4223,8 +4231,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55871089",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55871089",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55871089"
       }
     ],
     "kind": "미확인",
@@ -4272,12 +4280,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55545099",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55545099",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55545099"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55545099",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55545099"
       }
     ],
     "kind": "미확인",
@@ -4317,8 +4325,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55708844",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55708844",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55708844"
       }
     ],
     "kind": "중소기업",
@@ -4343,8 +4351,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55766572",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55766572",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55766572"
       }
     ],
     "kind": "대기업",
@@ -4399,8 +4407,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55767232",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55767232",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55767232"
       }
     ],
     "kind": "대기업",
@@ -4452,8 +4460,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55722232",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55722232",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55722232"
       }
     ],
     "kind": "중견기업",
@@ -4489,28 +4497,28 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759250",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759250",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759250"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759250",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759250"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759250",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759250"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759250",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759250"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759250",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759250"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759250",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759250"
       }
     ],
     "kind": "대기업",
@@ -4554,20 +4562,20 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819196",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819196",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819196"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819196",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819196"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819196",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819196"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819196",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819196"
       }
     ],
     "kind": "미확인",
@@ -4619,8 +4627,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831316",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831316",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831316"
       }
     ],
     "kind": "중소기업",
@@ -4681,8 +4689,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805728",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805728",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805728"
       }
     ],
     "kind": "중견기업",
@@ -4732,12 +4740,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55830458",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55830458",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55830458"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55830458",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55830458"
       }
     ],
     "kind": "중소기업",
@@ -4770,16 +4778,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817295",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817295",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817295"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817295",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817295"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817295",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817295"
       }
     ],
     "kind": "중견기업",
@@ -4823,12 +4831,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864574",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864574",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864574"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864574",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864574"
       }
     ],
     "kind": "중소기업",
@@ -4871,12 +4879,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55524294",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55524294",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55524294"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55524294",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55524294"
       }
     ],
     "kind": "중소기업",
@@ -4933,16 +4941,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808872",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808872",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808872"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808872",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808872"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808872",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808872"
       }
     ],
     "kind": "중소기업",
@@ -4997,16 +5005,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55710336",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55710336",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55710336"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55710336",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55710336"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55710336",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55710336"
       }
     ],
     "kind": "중소기업",
@@ -5079,12 +5087,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55834807",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55834807",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55834807"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55834807",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55834807"
       }
     ],
     "kind": "중소기업",
@@ -5124,6 +5132,57 @@ const JOBS = [
     "cond": []
   },
   {
+    "id": "sr55700791",
+    "site": "사람인",
+    "title": "반도체·MEMS 공정엔지니어 신입 채용",
+    "company": "(주)멤스",
+    "group": "",
+    "location": "전남광주 북구",
+    "career": "신입",
+    "edu": "고졸↑",
+    "type": "정규직",
+    "pay": "3,200 만원",
+    "deadline": "~ 12/30(수)",
+    "tags": "공정엔지니어 , 반도체설계 , MEMS , 반도체 , 정밀광학",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700791",
+    "alts": [
+      {
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700791"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "반도체 및 MEMS 소자 제작",
+      "Photo-lithography : PR 코팅, 노광, 현상 공정 수행",
+      "Deposition : 금속·절연막 증착 (Sputter, E-beam, PECVD 등)",
+      "Dry Etching: RIE / Deep RIE 식각 공정",
+      "Wet Etching: 실리콘·산화막 습식 식각 및 세정",
+      "공정 조건 기록, 측정·분석 및 결과 보고업무 수행"
+    ],
+    "req": [
+      "신입",
+      "고등학교졸업이상, 학사졸업이하(졸업 예정자 지원가능)"
+    ],
+    "pref": [
+      "전기·전자공학, 반도체공학,기계공학 등 공학계열 전공자",
+      "반도체 공정 실습 또는 교육 이수자",
+      "클린룸 장비 사용 경험자",
+      "공정 시뮬레이션 툴 사용 경험자",
+      "관련 직무 근무 경험자",
+      "회사 인근 거주자",
+      "청년 채용 지원사업(청년일자리도약장려금) 연계채용",
+      "전공: 전기/전자공학, 기계공학, 반도체공학, 공학계열",
+      "보유역량: 인근거주자, 해당직무 근무경험"
+    ],
+    "cond": [
+      "고용형태 : 정규직 (수습 3개월)",
+      "급여 : 연봉 3,200만원 (학사 졸업자 기준)",
+      "근무지 : 광주 북구 첨단벤처소로38번길 20-13 한국광기술원 B7동(신기술창업동) 308호",
+      "근무요일/시간 : 주 5일(월~금) 08:30~17:30"
+    ]
+  },
+  {
     "id": "sr55669246",
     "site": "사람인",
     "title": "기계설계 신입·경력사원 및 인턴사원 모집",
@@ -5139,16 +5198,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55669246",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55669246",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55669246"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55669246",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55669246"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55669246",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55669246"
       }
     ],
     "kind": "미확인",
@@ -5189,20 +5248,20 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55137080",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55137080",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55137080"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55137080",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55137080"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55137080",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55137080"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55137080",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55137080"
       }
     ],
     "kind": "대기업",
@@ -5272,8 +5331,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=53078923",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=53078923",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=53078923"
       }
     ],
     "kind": "중견기업",
@@ -5343,12 +5402,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809478",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809478",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809478"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809478",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809478"
       }
     ],
     "kind": "중견기업",
@@ -5381,16 +5440,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=54607467",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=54607467",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=54607467"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=54607467",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=54607467"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=54607467",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=54607467"
       }
     ],
     "kind": "중소기업",
@@ -5472,12 +5531,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843029",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843029",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843029"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843029",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843029"
       }
     ],
     "kind": "대기업",
@@ -5502,8 +5561,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836833",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836833",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836833"
       }
     ],
     "kind": "중견기업",
@@ -5528,12 +5587,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55657523",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55657523",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55657523"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55657523",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55657523"
       }
     ],
     "kind": "대기업",
@@ -5558,16 +5617,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55728071",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55728071",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55728071"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55728071",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55728071"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55728071",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55728071"
       }
     ],
     "kind": "대기업",
@@ -5592,12 +5651,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836399",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836399",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836399"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836399",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836399"
       }
     ],
     "kind": "중견기업",
@@ -5630,8 +5689,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865342",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865342",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865342"
       }
     ],
     "kind": "중견기업",
@@ -5681,16 +5740,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55868338",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55868338",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55868338"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55868338",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55868338"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55868338",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55868338"
       }
     ],
     "kind": "중소기업",
@@ -5748,8 +5807,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55855309",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55855309",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55855309"
       }
     ],
     "kind": "중견기업",
@@ -5799,12 +5858,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55782897",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55782897",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55782897"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55782897",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55782897"
       }
     ],
     "kind": "중소기업",
@@ -5844,8 +5903,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55776491",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55776491",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55776491"
       }
     ],
     "kind": "미확인",
@@ -5896,16 +5955,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55752507",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55752507",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55752507"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55752507",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55752507"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55752507",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55752507"
       }
     ],
     "kind": "미확인",
@@ -5945,12 +6004,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803425",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803425",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803425"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803425",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803425"
       }
     ],
     "kind": "대기업",
@@ -5993,12 +6052,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55727801",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55727801",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55727801"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55727801",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55727801"
       }
     ],
     "kind": "미확인",
@@ -6038,8 +6097,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808876",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808876",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808876"
       }
     ],
     "kind": "중견기업",
@@ -6064,16 +6123,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835740",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835740",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835740"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835740",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835740"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835740",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835740"
       }
     ],
     "kind": "미확인",
@@ -6102,6 +6161,85 @@ const JOBS = [
     ]
   },
   {
+    "id": "sr55870349",
+    "site": "사람인",
+    "title": "2027년 상반기 각 부문 신입 / 경력 공개 채용",
+    "company": "엠케이피(주)",
+    "group": "",
+    "location": "경기 화성시",
+    "career": "신입·경력",
+    "edu": "대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 12/30(수)",
+    "tags": "기구설계 , 설계엔지니어 , AutoCAD , 기술설계 , CAD 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55870349",
+    "alts": [
+      {
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55870349"
+      },
+      {
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55870349"
+      },
+      {
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55870349"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "자격요건 및 우대사항",
+      "근무장소",
+      "[평택",
+      "사업장]",
+      "제조/생산",
+      "(생산직 /",
+      "신입)",
+      "ㆍ정밀 금속 부품의 표면처리 작업",
+      "ㆍ공정별 작업 기준 준수 및 가공/표면처리",
+      "상태 확인",
+      "ㆍ생산실적 및 공정별 작업 이력 기록/관리",
+      "ㆍ생산설비 및 JIG/치공구 일상 점검 및",
+      "유지관리",
+      "ㆍ생산물량에 따른 유관 공정 지원 및 공정"
+    ],
+    "req": [],
+    "pref": [
+      "ㆍ제조업 소재 가공/연마 등 관련 공정",
+      "유경험자 우대",
+      "ㆍ인근 거주자 및 자차 운행자 우대",
+      "경기",
+      "평택",
+      "[평택",
+      "사업장]",
+      "품질검사",
+      "_QC",
+      "(생산직 /",
+      "신입)",
+      "ㆍ반도체용 정밀 금속 부품의 현미경/육안",
+      "외관 검사 및 양불 판정 (클린룸 내 작업)",
+      "ㆍ정밀 측정기기를 활용한 치수 및"
+    ],
+    "cond": [
+      "이런 환경에서 일하게 돼요",
+      "근무형태",
+      "정규직(시용기간 3개월 적용)",
+      "근무일시",
+      "주5일(월~금) 오전 9시 ~ 오후 6시",
+      "근무지역",
+      "화성사업장",
+      "경기 화성시 동탄구 삼성1로1길 40 (석우동)",
+      "평택사업장",
+      "경기 평택시 포승읍 황해희곡4로 22 (희곡리 838-13)",
+      "복리후생",
+      "이런 혜택과 복지를",
+      "지원해요",
+      "연금보험 및 휴가"
+    ]
+  },
+  {
     "id": "sr55844550",
     "site": "사람인",
     "title": "엔지니어 기계 모집 공고 - 정규직/인턴직",
@@ -6117,16 +6255,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55844550",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55844550",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55844550"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55844550",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55844550"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55844550",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55844550"
       }
     ],
     "kind": "중소기업",
@@ -6167,8 +6305,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55484500",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55484500",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55484500"
       }
     ],
     "kind": "중견기업",
@@ -6193,8 +6331,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55746032",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55746032",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55746032"
       }
     ],
     "kind": "중소기업",
@@ -6232,6 +6370,65 @@ const JOBS = [
     ]
   },
   {
+    "id": "sr55852495",
+    "site": "사람인",
+    "title": "루미노칩 생산부문 MCT 조작원 채용 공고",
+    "company": "루미노칩",
+    "group": "",
+    "location": "경북 칠곡군",
+    "career": "인턴",
+    "edu": "학력무관",
+    "type": "정규직·인턴직",
+    "pay": "4,500 만원",
+    "deadline": "~ 01/15(금)",
+    "tags": "기계조작원 , 단순생산직 , 절삭가공 , 3차원측정 , 금속 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55852495",
+    "alts": [
+      {
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55852495"
+      },
+      {
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55852495"
+      },
+      {
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55852495"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "MCT 설비 조작 및 가공을 수행합니다",
+      "치수 측정 및 품질 기준을 확인합니다",
+      "공구 교체 및 설비 일상점검을 수행합니다",
+      "작업 실적 기록 및 현장 정리를 합니다"
+    ],
+    "req": [
+      "경력 무관 (신입 지원 가능)",
+      "학력무관",
+      "MCT 장비 조작 업무 가능하신 분",
+      "기본 측정 가능하신 분",
+      "안전수칙 준수하며 근무 가능하신 분",
+      "교대 또는 야간근무 대응 가능하신 분",
+      "자차 출퇴근 가능하신분",
+      "이제 막 시작하는 회사와 함께 호흡을 맞추며 유연하게 적응하실 수 있는 분",
+      "월화목금 연장근무2시간 / 토요일 특근"
+    ],
+    "pref": [
+      "CNC 가공 및 공구 관리 경험 있으신 분",
+      "품질 검사 및 불량 대응 경험 있으신 분",
+      "마스터캠 가능자 우대",
+      "경력자는 경력에 따라 임금 협의"
+    ],
+    "cond": [
+      "고용형태 : 정규직 (수습 3개월), 인턴직",
+      "급여 : 연봉 4,500만원",
+      "근무지 : 경북 칠곡군 가산면 학하5길 10",
+      "근무일수/시간 :"
+    ]
+  },
+  {
     "id": "sr55616889",
     "site": "사람인",
     "title": "[외국계]엔지니어 인턴(채용연계형) - 수원 광교",
@@ -6247,12 +6444,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55616889",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55616889",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55616889"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55616889",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55616889"
       }
     ],
     "kind": "미확인",
@@ -6277,16 +6474,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55828126",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55828126",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55828126"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55828126",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55828126"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55828126",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55828126"
       }
     ],
     "kind": "미확인",
@@ -6340,12 +6537,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843301",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843301",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843301"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843301",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843301"
       }
     ],
     "kind": "미확인",
@@ -6392,16 +6589,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55793676",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55793676",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55793676"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55793676",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55793676"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55793676",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55793676"
       }
     ],
     "kind": "중견기업",
@@ -6438,12 +6635,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55604378",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55604378",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55604378"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55604378",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55604378"
       }
     ],
     "kind": "미확인",
@@ -6479,8 +6676,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55792859",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55792859",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55792859"
       }
     ],
     "kind": "중소기업",
@@ -6545,20 +6742,20 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869337",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869337",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869337"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869337",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869337"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869337",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869337"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869337",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869337"
       }
     ],
     "kind": "중소기업",
@@ -6583,8 +6780,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55870460",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55870460",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55870460"
       }
     ],
     "kind": "중소기업",
@@ -6643,12 +6840,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55874581",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55874581",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55874581"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55874581",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55874581"
       }
     ],
     "kind": "대기업",
@@ -6673,12 +6870,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55507838",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55507838",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55507838"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55507838",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55507838"
       }
     ],
     "kind": "중소기업",
@@ -6725,20 +6922,20 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55429940",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55429940",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55429940"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55429940",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55429940"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55429940",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55429940"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55429940",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55429940"
       }
     ],
     "kind": "대기업",
@@ -6780,20 +6977,20 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55646662",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55646662",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55646662"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55646662",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55646662"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55646662",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55646662"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55646662",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55646662"
       }
     ],
     "kind": "중소기업",
@@ -6818,12 +7015,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55424479",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55424479",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55424479"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55424479",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55424479"
       }
     ],
     "kind": "중소기업",
@@ -6848,12 +7045,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55467325",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55467325",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55467325"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55467325",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55467325"
       }
     ],
     "kind": "중소기업",
@@ -6898,16 +7095,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55779986",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55779986",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55779986"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55779986",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55779986"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55779986",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55779986"
       }
     ],
     "kind": "중소기업",
@@ -6963,12 +7160,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55555293",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55555293",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55555293"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55555293",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55555293"
       }
     ],
     "kind": "중소기업",
@@ -7013,12 +7210,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55785830",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55785830",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55785830"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55785830",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55785830"
       }
     ],
     "kind": "중소기업",
@@ -7059,16 +7256,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55532888",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55532888",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55532888"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55532888",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55532888"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55532888",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55532888"
       }
     ],
     "kind": "중소기업",
@@ -7111,16 +7308,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55876543",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55876543",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55876543"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55876543",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55876543"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55876543",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55876543"
       }
     ],
     "kind": "중소기업",
@@ -7167,12 +7364,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55877853",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55877853",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55877853"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55877853",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55877853"
       }
     ],
     "kind": "중소기업",
@@ -7212,16 +7409,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55715664",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55715664",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55715664"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55715664",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55715664"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55715664",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55715664"
       }
     ],
     "kind": "중소기업",
@@ -7269,12 +7466,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55733965",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55733965",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55733965"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55733965",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55733965"
       }
     ],
     "kind": "중소기업",
@@ -7299,16 +7496,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55848458",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55848458",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55848458"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55848458",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55848458"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55848458",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55848458"
       }
     ],
     "kind": "미확인",
@@ -7359,16 +7556,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55415017",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55415017",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55415017"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55415017",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55415017"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55415017",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55415017"
       }
     ],
     "kind": "중소기업",
@@ -7429,12 +7626,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55605450",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55605450",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55605450"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55605450",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55605450"
       }
     ],
     "kind": "중소기업",
@@ -7484,16 +7681,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817069",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817069",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817069"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817069",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817069"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817069",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817069"
       }
     ],
     "kind": "중소기업",
@@ -7518,8 +7715,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55434888",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55434888",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55434888"
       }
     ],
     "kind": "중소기업",
@@ -7567,12 +7764,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55714240",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55714240",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55714240"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55714240",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55714240"
       }
     ],
     "kind": "중소기업",
@@ -7627,12 +7824,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55629193",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55629193",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55629193"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55629193",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55629193"
       }
     ],
     "kind": "중견기업",
@@ -7690,16 +7887,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55719733",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55719733",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55719733"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55719733",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55719733"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55719733",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55719733"
       }
     ],
     "kind": "중소기업",
@@ -7724,16 +7921,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55586204",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55586204",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55586204"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55586204",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55586204"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55586204",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55586204"
       }
     ],
     "kind": "중소기업",
@@ -7758,16 +7955,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55586171",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55586171",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55586171"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55586171",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55586171"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55586171",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55586171"
       }
     ],
     "kind": "중소기업",
@@ -7792,16 +7989,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732631",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732631",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732631"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732631",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732631"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732631",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732631"
       }
     ],
     "kind": "미확인",
@@ -7879,12 +8076,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55741176",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55741176",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55741176"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55741176",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55741176"
       }
     ],
     "kind": "중소기업",
@@ -7909,12 +8106,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55622345",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55622345",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55622345"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55622345",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55622345"
       }
     ],
     "kind": "중소기업",
@@ -7965,16 +8162,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55690856",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55690856",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55690856"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55690856",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55690856"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55690856",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55690856"
       }
     ],
     "kind": "중소기업",
@@ -8021,12 +8218,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55874698",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55874698",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55874698"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55874698",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55874698"
       }
     ],
     "kind": "중소기업",
@@ -8084,8 +8281,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55416062",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55416062",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55416062"
       }
     ],
     "kind": "대기업",
@@ -8110,12 +8307,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55622687",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55622687",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55622687"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55622687",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55622687"
       }
     ],
     "kind": "대기업",
@@ -8140,8 +8337,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55675884",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55675884",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55675884"
       }
     ],
     "kind": "미확인",
@@ -8197,8 +8394,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55766074",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55766074",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55766074"
       }
     ],
     "kind": "중소기업",
@@ -8237,65 +8434,6 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55852495",
-    "site": "사람인",
-    "title": "루미노칩 생산부문 MCT 조작원 채용 공고",
-    "company": "루미노칩",
-    "group": "",
-    "location": "경북 칠곡군",
-    "career": "인턴",
-    "edu": "학력무관",
-    "type": "정규직·인턴직",
-    "pay": "4,500 만원",
-    "deadline": "~ 01/15(금)",
-    "tags": "기계조작원 , 단순생산직 , 절삭가공 , 3차원측정 , 금속 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55852495",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55852495",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55852495",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55852495",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "MCT 설비 조작 및 가공을 수행합니다",
-      "치수 측정 및 품질 기준을 확인합니다",
-      "공구 교체 및 설비 일상점검을 수행합니다",
-      "작업 실적 기록 및 현장 정리를 합니다"
-    ],
-    "req": [
-      "경력 무관 (신입 지원 가능)",
-      "학력무관",
-      "MCT 장비 조작 업무 가능하신 분",
-      "기본 측정 가능하신 분",
-      "안전수칙 준수하며 근무 가능하신 분",
-      "교대 또는 야간근무 대응 가능하신 분",
-      "자차 출퇴근 가능하신분",
-      "이제 막 시작하는 회사와 함께 호흡을 맞추며 유연하게 적응하실 수 있는 분",
-      "월화목금 연장근무2시간 / 토요일 특근"
-    ],
-    "pref": [
-      "CNC 가공 및 공구 관리 경험 있으신 분",
-      "품질 검사 및 불량 대응 경험 있으신 분",
-      "마스터캠 가능자 우대",
-      "경력자는 경력에 따라 임금 협의"
-    ],
-    "cond": [
-      "고용형태 : 정규직 (수습 3개월), 인턴직",
-      "급여 : 연봉 4,500만원",
-      "근무지 : 경북 칠곡군 가산면 학하5길 10",
-      "근무일수/시간 :"
-    ]
-  },
-  {
     "id": "sr55616862",
     "site": "사람인",
     "title": "[외국계]엔지니어 인턴(채용연계형) - 본사(음성)",
@@ -8311,12 +8449,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55616862",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55616862",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55616862"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55616862",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55616862"
       }
     ],
     "kind": "미확인",
@@ -8341,8 +8479,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55728995",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55728995",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55728995"
       }
     ],
     "kind": "미확인",
@@ -8389,16 +8527,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55661429",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55661429",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55661429"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55661429",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55661429"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55661429",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55661429"
       }
     ],
     "kind": "미확인",
@@ -8440,16 +8578,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55687795",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55687795",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55687795"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55687795",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55687795"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55687795",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55687795"
       }
     ],
     "kind": "중소기업",
@@ -8488,16 +8626,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55859601",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55859601",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55859601"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55859601",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55859601"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55859601",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55859601"
       }
     ],
     "kind": "중소기업",
@@ -8522,64 +8660,6 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55794740",
-    "site": "사람인",
-    "title": "전기 관련 신입 및 경력자를 모집합니다.(초보가능)",
-    "company": "(주)켐텍",
-    "group": "",
-    "location": "울산 울주군",
-    "career": "경력무관",
-    "edu": "초대졸↑",
-    "type": "계약직",
-    "pay": "3,000 만원",
-    "deadline": "~ 01/08(금)",
-    "tags": "기술연구 , 메뉴개발 , 기계 , 기계설계 , CAD·CAM",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794740",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794740",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794740",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794740",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794740",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "반도체 소재 가공 공정에 사용되는 주변기기(장비) 개발",
-      "신제품·장비의 전기 회로 및 제어부 설계 (배선도, 판넬 구성, 부품 선정)",
-      "PLC, 모터·센서 제어 로직 개발 및 시운전",
-      "시제품 제작, 조립, 성능·신뢰성 시험 및 개선",
-      "기구 설계팀과 협업하여 전장부 배치·인터페이스 검토",
-      "설계 도면, 시험 보고서, 기술 문서 작성 및 관리"
-    ],
-    "req": [
-      "학력: 무관",
-      "경력: 신입 지원 가능 (전기 분야 실무 경력 [2]년 이하 포함)",
-      "전기 관련 실무 경험 보유 — 현장 경력, 인턴, 산학 프로젝트, 공모전 등 형태 무관",
-      "전기 도면 판독 및 기본 회로 설계 가능자",
-      "남성의 경우 병역필 또는 면제자",
-      "해외여행에 결격사유가 없는 자"
-    ],
-    "pref": [
-      "전기기사, 전기산업기사, 전기공사(산업)기사 등 관련 자격증 소지자",
-      "PLC(LS, Mitsubishi, Siemens 등) 프로그래밍 경험자",
-      "산업용 장비 제작·시운전 또는 설비 유지보수 경험자",
-      "기계 설계(3D CAD) 기본 이해 보유자",
-      "인근 거주자"
-    ],
-    "cond": []
-  },
-  {
     "id": "sr55536037",
     "site": "사람인",
     "title": "[(주)S-TECH] 설계팀 기구설계 채용 (신입)",
@@ -8595,12 +8675,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55536037",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55536037",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55536037"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55536037",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55536037"
       }
     ],
     "kind": "중소기업",
@@ -8625,8 +8705,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55795493",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55795493",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55795493"
       }
     ],
     "kind": "중소기업",
@@ -8673,8 +8753,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55832543",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55832543",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55832543"
       }
     ],
     "kind": "중소기업",
@@ -8717,8 +8797,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55608138",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55608138",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55608138"
       }
     ],
     "kind": "중소기업",
@@ -8760,8 +8840,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55453715",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55453715",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55453715"
       }
     ],
     "kind": "중소기업",
@@ -8798,12 +8878,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55667934",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55667934",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55667934"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55667934",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55667934"
       }
     ],
     "kind": "중소기업",
@@ -8846,16 +8926,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55785201",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55785201",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55785201"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55785201",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55785201"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55785201",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55785201"
       }
     ],
     "kind": "중소기업",
@@ -8903,12 +8983,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55322700",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55322700",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55322700"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55322700",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55322700"
       }
     ],
     "kind": "중소기업",
@@ -8953,8 +9033,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831889",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831889",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831889"
       }
     ],
     "kind": "중소기업",
@@ -8995,8 +9075,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831102",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831102",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831102"
       }
     ],
     "kind": "미확인",
@@ -9032,12 +9112,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55859167",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55859167",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55859167"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55859167",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55859167"
       }
     ],
     "kind": "중소기업",
@@ -9062,12 +9142,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55451018",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55451018",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55451018"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55451018",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55451018"
       }
     ],
     "kind": "중소기업",
@@ -9137,8 +9217,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831876",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831876",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831876"
       }
     ],
     "kind": "중소기업",
@@ -9177,12 +9257,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759128",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759128",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759128"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759128",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759128"
       }
     ],
     "kind": "대기업",
@@ -9226,12 +9306,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805890",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805890",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805890"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805890",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805890"
       }
     ],
     "kind": "대기업",
@@ -9273,12 +9353,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55848326",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55848326",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55848326"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55848326",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55848326"
       }
     ],
     "kind": "중소기업",
@@ -9316,12 +9396,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55775726",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55775726",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55775726"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55775726",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55775726"
       }
     ],
     "kind": "중소기업",
@@ -9371,12 +9451,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864474",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864474",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864474"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864474",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864474"
       }
     ],
     "kind": "중소기업",
@@ -9415,12 +9495,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55771535",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55771535",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55771535"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55771535",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55771535"
       }
     ],
     "kind": "중견기업",
@@ -9460,12 +9540,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747735",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747735",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747735"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747735",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747735"
       }
     ],
     "kind": "미확인",
@@ -9510,8 +9590,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55796220",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55796220",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55796220"
       }
     ],
     "kind": "대기업",
@@ -9536,12 +9616,16 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55715723",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55715723",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55715723"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55715723",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55715723"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50461067"
       }
     ],
     "kind": "중소기업",
@@ -9582,8 +9666,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833913",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833913",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833913"
       }
     ],
     "kind": "중소기업",
@@ -9628,8 +9712,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55647750",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55647750",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55647750"
       }
     ],
     "kind": "중소기업",
@@ -9677,12 +9761,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55430033",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55430033",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55430033"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55430033",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55430033"
       }
     ],
     "kind": "중소기업",
@@ -9729,8 +9813,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55767840",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55767840",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55767840"
       }
     ],
     "kind": "중소기업",
@@ -9775,12 +9859,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55763963",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55763963",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55763963"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55763963",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55763963"
       }
     ],
     "kind": "중소기업",
@@ -9826,12 +9910,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55781921",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55781921",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55781921"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55781921",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55781921"
       }
     ],
     "kind": "중소기업",
@@ -9884,8 +9968,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864959",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864959",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864959"
       }
     ],
     "kind": "중소기업",
@@ -9927,12 +10011,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55742662",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55742662",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55742662"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55742662",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55742662"
       }
     ],
     "kind": "중소기업",
@@ -9978,12 +10062,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55457792",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55457792",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55457792"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55457792",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55457792"
       }
     ],
     "kind": "중견기업",
@@ -10008,8 +10092,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703697",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703697",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703697"
       }
     ],
     "kind": "중소기업",
@@ -10055,8 +10139,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843193",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843193",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843193"
       }
     ],
     "kind": "중소기업",
@@ -10092,8 +10176,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55841071",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55841071",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55841071"
       }
     ],
     "kind": "중소기업",
@@ -10128,8 +10212,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55523168",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55523168",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55523168"
       }
     ],
     "kind": "중소기업",
@@ -10166,8 +10250,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55607793",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55607793",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55607793"
       }
     ],
     "kind": "중소기업",
@@ -10192,8 +10276,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55744292",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55744292",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55744292"
       }
     ],
     "kind": "중소기업",
@@ -10244,8 +10328,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55770890",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55770890",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55770890"
       }
     ],
     "kind": "중소기업",
@@ -10291,8 +10375,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55453335",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55453335",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55453335"
       }
     ],
     "kind": "중소기업",
@@ -10329,8 +10413,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55344344",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55344344",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55344344"
       }
     ],
     "kind": "중소기업",
@@ -10355,8 +10439,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55855590",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55855590",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55855590"
       }
     ],
     "kind": "중소기업",
@@ -10392,67 +10476,6 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55620232",
-    "site": "사람인",
-    "title": "(주)프롬딩에서 [인턴] 제품 디자이너를 찾고 있어요",
-    "company": "(주)프롬딩",
-    "group": "",
-    "location": "경기 수원시 영통구",
-    "career": "인턴",
-    "edu": "대졸↑",
-    "type": "인턴직",
-    "pay": "",
-    "deadline": "~ 01/18(월)",
-    "tags": "그래픽디자인 , 산업디자인 , 완구디자인 , 캐릭터디자인 , 3D디자인 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55620232",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55620232",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55620232",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55620232",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "기업 고객사의 신규 제품 기획 및 산업디자인",
-      "Zbrush / Blender / Rhino를 이용한 신제품 3D 모델링 및 기구·메커니즘 설계",
-      "제품별 조립 구조 및 공차 설계",
-      "3D 프린팅을 활용한 시제품 제작과 반복 검증",
-      "팀원들과 협업하여 제품개발 일정 및 결과물 관리",
-      "자체 브랜드 신제품 개발 참여"
-    ],
-    "req": [
-      "신입",
-      "대학교졸업(4년)이상, 졸업 예정자 지원가능",
-      "산업디자인, 제품디자인 또는 관련 분야의 전공자 또는 이에 준하는 역량 보유자",
-      "Rhino, Fusion 360, SolidWorks 등 3D CAD 프로그램 활용 능력",
-      "실제 제품 제작과 3D 프린팅에 관심이 있는 분",
-      "포트폴리오 제출이 가능한 분"
-    ],
-    "pref": [
-      "개인 프로젝트 또는 졸업작품 제작 경험",
-      "Adobe Illustrator 및 Photoshop 활용 경험",
-      "3D 프린터 사용 경험",
-      "소형 제품·완구·생활용품 디자인 경험",
-      "간단한 기구 구조 또는 조립 방식에 대한 이해",
-      "직접 만든 제품을 포트폴리오로 보유한 분",
-      "음악에 관심이 많은 분"
-    ],
-    "cond": [
-      "고용형태 : 인턴직 3개월(정규직 전환 가능)",
-      "급여 : 면접 후 결정",
-      "근무지 : 경기 수원시 영통구 대학로 47, 301호",
-      "근무일수/시간 :"
-    ]
-  },
-  {
     "id": "sr55586489",
     "site": "사람인",
     "title": "반도체(PCB)장비 설계 캐드원 (신입)",
@@ -10468,8 +10491,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55586489",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55586489",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55586489"
       }
     ],
     "kind": "중소기업",
@@ -10512,12 +10535,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55707265",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55707265",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55707265"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55707265",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55707265"
       }
     ],
     "kind": "미확인",
@@ -10553,8 +10576,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55355261",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55355261",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55355261"
       }
     ],
     "kind": "중소기업",
@@ -10604,8 +10627,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55681418",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55681418",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55681418"
       }
     ],
     "kind": "중소기업",
@@ -10644,8 +10667,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55640416",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55640416",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55640416"
       }
     ],
     "kind": "중소기업",
@@ -10670,8 +10693,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55668613",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55668613",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55668613"
       }
     ],
     "kind": "중소기업",
@@ -10711,8 +10734,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55586227",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55586227",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55586227"
       }
     ],
     "kind": "중소기업",
@@ -10737,8 +10760,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843976",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843976",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843976"
       }
     ],
     "kind": "중소기업",
@@ -10773,8 +10796,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55543412",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55543412",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55543412"
       }
     ],
     "kind": "중소기업",
@@ -10813,8 +10836,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55771842",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55771842",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55771842"
       }
     ],
     "kind": "중소기업",
@@ -10857,8 +10880,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55615464",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55615464",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55615464"
       }
     ],
     "kind": "중소기업",
@@ -10900,8 +10923,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55578842",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55578842",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55578842"
       }
     ],
     "kind": "중소기업",
@@ -10944,8 +10967,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55434638",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55434638",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55434638"
       }
     ],
     "kind": "중소기업",
@@ -10984,8 +11007,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55655966",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55655966",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55655966"
       }
     ],
     "kind": "중소기업",
@@ -11021,8 +11044,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743528",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743528",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743528"
       }
     ],
     "kind": "중소기업",
@@ -11071,8 +11094,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55669146",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55669146",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55669146"
       }
     ],
     "kind": "중소기업",
@@ -11114,8 +11137,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55629019",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55629019",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55629019"
       }
     ],
     "kind": "중소기업",
@@ -11153,8 +11176,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55617129",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55617129",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55617129"
       }
     ],
     "kind": "중소기업",
@@ -11196,8 +11219,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819269",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819269",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819269"
       }
     ],
     "kind": "중소기업",
@@ -11232,8 +11255,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55665572",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55665572",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55665572"
       }
     ],
     "kind": "대기업",
@@ -11258,8 +11281,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55810119",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55810119",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55810119"
       }
     ],
     "kind": "중견기업",
@@ -11294,7 +11317,7 @@ const JOBS = [
   {
     "id": "sr55796692",
     "site": "사람인",
-    "title": "설계·시운전/기구설계/재무회계/현장 기술지원(거제) 부문 채용",
+    "title": "설계·시운전/기구설계/현장 기술지원(거제) 부문 채용",
     "company": "지에스아이(주)",
     "group": "",
     "location": "경기 안양시 동안구",
@@ -11307,8 +11330,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55796692",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55796692",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55796692"
       }
     ],
     "kind": "중소기업",
@@ -11388,8 +11411,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55854552",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55854552",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55854552"
       }
     ],
     "kind": "중소기업",
@@ -11414,8 +11437,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55774952",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55774952",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55774952"
       }
     ],
     "kind": "중소기업",
@@ -11448,8 +11471,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55709687",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55709687",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55709687"
       }
     ],
     "kind": "중소기업",
@@ -11534,8 +11557,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55828691",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55828691",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55828691"
       }
     ],
     "kind": "중소기업",
@@ -11576,8 +11599,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55666162",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55666162",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55666162"
       }
     ],
     "kind": "미확인",
@@ -11617,8 +11640,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55785667",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55785667",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55785667"
       }
     ],
     "kind": "중견기업",
@@ -11661,8 +11684,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55827809",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55827809",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55827809"
       }
     ],
     "kind": "중소기업",
@@ -11691,6 +11714,53 @@ const JOBS = [
     ]
   },
   {
+    "id": "sr55847828",
+    "site": "사람인",
+    "title": "의료기기 기구설계 및 외주관리 정규직 채용",
+    "company": "메디칸(주)",
+    "group": "",
+    "location": "서울 서초구",
+    "career": "경력무관",
+    "edu": "학력무관",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/14(목)",
+    "tags": "기구설계 , 기계설계 , 3D설계 , AutoCAD , 조립 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55847828",
+    "alts": [
+      {
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55847828"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "의료기기 기구 설계",
+      "의료기기 제품 설계",
+      "목업 3D프린터 출력",
+      "시제품 조립 및 테스트",
+      "실험 기구 설계 및 제작",
+      "외주 관리 등",
+      "개발 부서 소속으로 함께할 예정이에요."
+    ],
+    "req": [
+      "경력 무관 (신입 지원 가능)",
+      "학력무관, 졸업 예정자 지원가능",
+      "전공: 공학계열",
+      "보유역량: 운전가능자, CAD/CAM 능숙자",
+      "자격증: 1종보통운전면허"
+    ],
+    "pref": [
+      "보유역량: Inventor, AutoCAD"
+    ],
+    "cond": [
+      "고용형태 : 정규직 (수습 3개월)",
+      "급여 : 면접 후 결정",
+      "근무지 : 서울 서초구 강남대로 605 세양21세기 휴먼TOWER",
+      "근무일수/시간 : 주 5일(월~금) 09:30~18:30"
+    ]
+  },
+  {
     "id": "sr55525258",
     "site": "사람인",
     "title": "[인턴]로봇 시스템 기구설계 인턴 모집",
@@ -11706,8 +11776,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55525258",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55525258",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55525258"
       }
     ],
     "kind": "중소기업",
@@ -11759,12 +11829,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702626",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702626",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702626"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702626",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702626"
       }
     ],
     "kind": "중소기업",
@@ -11789,8 +11859,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55627690",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55627690",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55627690"
       }
     ],
     "kind": "중소기업",
@@ -11822,6 +11892,60 @@ const JOBS = [
     ]
   },
   {
+    "id": "sr55794740",
+    "site": "사람인",
+    "title": "전기 관련 신입 및 경력자를 모집합니다.(초보가능)",
+    "company": "(주)켐텍",
+    "group": "",
+    "location": "울산 울주군",
+    "career": "경력무관",
+    "edu": "초대졸↑",
+    "type": "계약직",
+    "pay": "3,000 만원",
+    "deadline": "~ 01/08(금)",
+    "tags": "기술연구 , 메뉴개발 , 기계 , 기계설계 , CAD·CAM",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794740",
+    "alts": [
+      {
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794740"
+      },
+      {
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794740"
+      },
+      {
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794740"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "반도체 소재 가공 공정에 사용되는 주변기기(장비) 개발",
+      "신제품·장비의 전기 회로 및 제어부 설계 (배선도, 판넬 구성, 부품 선정)",
+      "PLC, 모터·센서 제어 로직 개발 및 시운전",
+      "시제품 제작, 조립, 성능·신뢰성 시험 및 개선",
+      "기구 설계팀과 협업하여 전장부 배치·인터페이스 검토",
+      "설계 도면, 시험 보고서, 기술 문서 작성 및 관리"
+    ],
+    "req": [
+      "학력: 무관",
+      "경력: 신입 지원 가능 (전기 분야 실무 경력 [2]년 이하 포함)",
+      "전기 관련 실무 경험 보유 — 현장 경력, 인턴, 산학 프로젝트, 공모전 등 형태 무관",
+      "전기 도면 판독 및 기본 회로 설계 가능자",
+      "남성의 경우 병역필 또는 면제자",
+      "해외여행에 결격사유가 없는 자"
+    ],
+    "pref": [
+      "전기기사, 전기산업기사, 전기공사(산업)기사 등 관련 자격증 소지자",
+      "PLC(LS, Mitsubishi, Siemens 등) 프로그래밍 경험자",
+      "산업용 장비 제작·시운전 또는 설비 유지보수 경험자",
+      "기계 설계(3D CAD) 기본 이해 보유자",
+      "인근 거주자"
+    ],
+    "cond": []
+  },
+  {
     "id": "sr55585684",
     "site": "사람인",
     "title": "휴머노이드 로봇 액추에이터·드론 전기추진시스템 R&D 및 사업",
@@ -11837,12 +11961,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55585684",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55585684",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55585684"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55585684",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55585684"
       }
     ],
     "kind": "중소기업",
@@ -11910,12 +12034,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55631930",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55631930",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55631930"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55631930",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55631930"
       }
     ],
     "kind": "중소기업",
@@ -11966,8 +12090,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55658725",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55658725",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55658725"
       }
     ],
     "kind": "미확인",
@@ -12004,12 +12128,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55690816",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55690816",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55690816"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55690816",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55690816"
       }
     ],
     "kind": "중소기업",
@@ -12056,12 +12180,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55591479",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55591479",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55591479",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55591479"
       }
     ],
     "kind": "중소기업",
@@ -12128,8 +12248,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809218",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809218",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809218"
       }
     ],
     "kind": "중소기업",
@@ -12137,6 +12257,59 @@ const JOBS = [
     "req": [],
     "pref": [],
     "cond": []
+  },
+  {
+    "id": "sr55880691",
+    "site": "사람인",
+    "title": "[파주] 솔브레인멤시스 기구설계 엔지니어 채용공고",
+    "company": "솔브레인멤시스 주식회사",
+    "group": "",
+    "location": "경기 파주시",
+    "career": "인턴",
+    "edu": "대졸↑",
+    "type": "인턴직",
+    "pay": "",
+    "deadline": "채용시",
+    "tags": "기구설계 , 반도체 , 반도체",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55880691",
+    "alts": [
+      {
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55880691"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [
+      "기구설계팀",
+      "반도체 프로브카드 기구설계 및 개발 담당",
+      "HBM P/Card 설계 및 양산 관련 Jig 설계",
+      "Die Carrier 개발"
+    ],
+    "req": [
+      "신입",
+      "대졸 이상 (4년제)",
+      "기구설계 또는 기계설계 전공"
+    ],
+    "pref": [
+      "Auto CAD / SOLIDWORKS 가능자",
+      "구조해석 경험자"
+    ],
+    "cond": [
+      "고용형태",
+      "인턴직(계약직) 12개월",
+      "(정규직 전환 검토 예정 / 3개월 수습 포함)",
+      "근무시간",
+      "주 5일 (08:30 ~ 17:30)",
+      "근무지",
+      "경기 파주시 문산읍 돈유2로 35",
+      "급여조건",
+      "면접 후 결정",
+      "🚌 통근버스 안내 (서울 ↔ 파주 노선)",
+      "하안사거리 가산디지털단지역 신도림 신도림역 당산 문산역",
+      "06:35 미래여성",
+      "산부인과 앞",
+      "06:50 7번 출구"
+    ]
   },
   {
     "id": "sr55817924",
@@ -12154,8 +12327,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817924",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817924",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817924"
       }
     ],
     "kind": "대기업",
@@ -12194,8 +12367,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865774",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865774",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865774"
       }
     ],
     "kind": "대기업",
@@ -12232,8 +12405,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55774013",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55774013",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55774013"
       }
     ],
     "kind": "대기업",
@@ -12288,8 +12461,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703990",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703990",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703990"
       }
     ],
     "kind": "대기업",
@@ -12344,8 +12517,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55744202",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55744202",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55744202"
       }
     ],
     "kind": "대기업",
@@ -12415,8 +12588,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55656509",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55656509",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55656509"
       }
     ],
     "kind": "중소기업",
@@ -12453,8 +12626,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55686175",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55686175",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55686175"
       }
     ],
     "kind": "중소기업",
@@ -12491,8 +12664,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55706733",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55706733",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55706733"
       }
     ],
     "kind": "중소기업",
@@ -12533,8 +12706,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700933",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700933",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700933"
       }
     ],
     "kind": "중소기업",
@@ -12559,8 +12732,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55785617",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55785617",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55785617"
       }
     ],
     "kind": "중소기업",
@@ -12599,8 +12772,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55515372",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55515372",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55515372"
       }
     ],
     "kind": "미확인",
@@ -12632,8 +12805,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703852",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703852",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703852"
       }
     ],
     "kind": "중소기업",
@@ -12675,8 +12848,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55401534",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55401534",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55401534"
       }
     ],
     "kind": "미확인",
@@ -12713,8 +12886,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55520128",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55520128",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55520128"
       }
     ],
     "kind": "미확인",
@@ -12757,8 +12930,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55524815",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55524815",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55524815"
       }
     ],
     "kind": "중소기업",
@@ -12804,8 +12977,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55853474",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55853474",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55853474"
       }
     ],
     "kind": "중소기업",
@@ -12840,8 +13013,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55744253",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55744253",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55744253"
       }
     ],
     "kind": "중소기업",
@@ -12877,8 +13050,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55656926",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55656926",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55656926"
       }
     ],
     "kind": "중소기업",
@@ -12899,47 +13072,6 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55781438",
-    "site": "사람인",
-    "title": "[kt p&m] 2027년 상반기 신입사원 채용(안전보건)",
-    "company": "(주)케이티피앤엠",
-    "group": "",
-    "location": "서울전체",
-    "career": "신입",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~ 12/21(월)",
-    "tags": "통신설계 , 현장관리자 , 안전관리자 , 안전보건관리자 , 현장기사 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55781438",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55781438",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55781438",
-        "site": "사람인"
-      }
-    ],
-    "kind": "대기업",
-    "duty": [
-      "MW 통신 분야 안전관리 운영",
-      "현장 안전이행 점검/관리",
-      "파트너사 안전관리 운영",
-      "MW 통신 업무 지원"
-    ],
-    "req": [
-      "입사일 기준 초대졸 이상 기졸업자 / 신입",
-      "산업안전산업기사 이상 자격 보유자",
-      "장거리 운전 가능자"
-    ],
-    "pref": [],
-    "cond": [
-      "고용형태 : 정규직 (수습 3개월) • 급여 : 면접 후 결정 • 근무지 : 서울"
-    ]
-  },
-  {
     "id": "sr55858961",
     "site": "사람인",
     "title": "사무관리/문서작성/도면편집",
@@ -12955,8 +13087,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55858961",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55858961",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55858961"
       }
     ],
     "kind": "미확인",
@@ -12994,8 +13126,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55783072",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55783072",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55783072"
       }
     ],
     "kind": "중견기업",
@@ -13035,8 +13167,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55842236",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55842236",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55842236"
       }
     ],
     "kind": "중소기업",
@@ -13076,12 +13208,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55710488",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55710488",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55710488"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55710488",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55710488"
       }
     ],
     "kind": "미확인",
@@ -13125,8 +13257,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55841994",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55841994",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55841994"
       }
     ],
     "kind": "중소기업",
@@ -13178,8 +13310,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55863797",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55863797",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55863797"
       }
     ],
     "kind": "중소기업",
@@ -13224,8 +13356,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55786521",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55786521",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55786521"
       }
     ],
     "kind": "중소기업",
@@ -13267,8 +13399,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55697517",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55697517",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55697517"
       }
     ],
     "kind": "중소기업",
@@ -13311,8 +13443,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55709029",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55709029",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55709029"
       }
     ],
     "kind": "미확인",
@@ -13358,8 +13490,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55828621",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55828621",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55828621"
       }
     ],
     "kind": "중소기업",
@@ -13406,8 +13538,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55837273",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55837273",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55837273"
       }
     ],
     "kind": "미확인",
@@ -13454,12 +13586,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55699652",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55699652",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55699652"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55699652",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55699652"
       }
     ],
     "kind": "중소기업",
@@ -13504,12 +13636,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55665304",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55665304",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55665304"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55665304",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55665304"
       }
     ],
     "kind": "중견기업",
@@ -13545,8 +13677,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55653875",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55653875",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55653875"
       }
     ],
     "kind": "미확인",
@@ -13589,8 +13721,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817920",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817920",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817920"
       }
     ],
     "kind": "중소기업",
@@ -13643,12 +13775,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55852532",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55852532",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55852532"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55852532",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55852532"
       }
     ],
     "kind": "중소기업",
@@ -13673,12 +13805,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829139",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829139",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829139"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829139",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829139"
       }
     ],
     "kind": "미확인",
@@ -13725,8 +13857,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55350501",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55350501",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55350501"
       }
     ],
     "kind": "중소기업",
@@ -13772,8 +13904,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864196",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864196",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864196"
       }
     ],
     "kind": "중소기업",
@@ -13827,8 +13959,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55681100",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55681100",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55681100"
       }
     ],
     "kind": "중소기업",
@@ -13870,8 +14002,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55328784",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55328784",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55328784"
       }
     ],
     "kind": "중소기업",
@@ -13901,8 +14033,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55740060",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55740060",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55740060"
       }
     ],
     "kind": "중소기업",
@@ -13929,8 +14061,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55842255",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55842255",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55842255"
       }
     ],
     "kind": "중소기업",
@@ -13967,12 +14099,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55823827",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55823827",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55823827"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55823827",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55823827"
       }
     ],
     "kind": "중소기업",
@@ -14017,8 +14149,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833308",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833308",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833308"
       }
     ],
     "kind": "중소기업",
@@ -14059,8 +14191,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55535511",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55535511",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55535511"
       }
     ],
     "kind": "중소기업",
@@ -14101,8 +14233,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55734143",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55734143",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55734143"
       }
     ],
     "kind": "중소기업",
@@ -14142,8 +14274,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55771091",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55771091",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55771091"
       }
     ],
     "kind": "중소기업",
@@ -14184,8 +14316,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55792196",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55792196",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55792196"
       }
     ],
     "kind": "중소기업",
@@ -14232,8 +14364,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55407037",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55407037",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55407037"
       }
     ],
     "kind": "중소기업",
@@ -14272,12 +14404,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713898",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713898",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713898"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713898",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713898"
       }
     ],
     "kind": "중소기업",
@@ -14311,8 +14443,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808155",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808155",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808155"
       }
     ],
     "kind": "미확인",
@@ -14346,8 +14478,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55610139",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55610139",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55610139"
       }
     ],
     "kind": "미확인",
@@ -14397,8 +14529,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817999",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817999",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817999"
       }
     ],
     "kind": "미확인",
@@ -14446,8 +14578,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55866428",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55866428",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55866428"
       }
     ],
     "kind": "미확인",
@@ -14500,8 +14632,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55767189",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55767189",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55767189"
       }
     ],
     "kind": "중소기업",
@@ -14543,8 +14675,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55754858",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55754858",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55754858"
       }
     ],
     "kind": "미확인",
@@ -14584,8 +14716,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55429826",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55429826",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55429826"
       }
     ],
     "kind": "미확인",
@@ -14637,8 +14769,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55781419",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55781419",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55781419"
       }
     ],
     "kind": "미확인",
@@ -14663,8 +14795,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55783976",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55783976",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55783976"
       }
     ],
     "kind": "중소기업",
@@ -14707,8 +14839,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55844520",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55844520",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55844520"
       }
     ],
     "kind": "미확인",
@@ -14754,8 +14886,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55757969",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55757969",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55757969"
       }
     ],
     "kind": "중소기업",
@@ -14806,12 +14938,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831185",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831185",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831185"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831185",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831185"
       }
     ],
     "kind": "중견기업",
@@ -14853,12 +14985,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55709361",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55709361",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55709361"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55709361",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55709361"
       }
     ],
     "kind": "중소기업",
@@ -14898,12 +15030,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55591916",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55591916",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55591916"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55591916",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55591916"
       }
     ],
     "kind": "중소기업",
@@ -14943,12 +15075,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55816256",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55816256",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55816256"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55816256",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55816256"
       }
     ],
     "kind": "중소기업",
@@ -14973,12 +15105,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55714751",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55714751",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55714751"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55714751",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55714751"
       }
     ],
     "kind": "중소기업",
@@ -15020,8 +15152,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55626758",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55626758",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55626758"
       }
     ],
     "kind": "중소기업",
@@ -15061,8 +15193,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55769805",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55769805",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55769805"
       }
     ],
     "kind": "미확인",
@@ -15118,8 +15250,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55856014",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55856014",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55856014"
       }
     ],
     "kind": "중소기업",
@@ -15161,8 +15293,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55763809",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55763809",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55763809"
       }
     ],
     "kind": "중소기업",
@@ -15208,12 +15340,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869824",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869824",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869824"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869824",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869824"
       }
     ],
     "kind": "중소기업",
@@ -15254,8 +15386,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55480273",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55480273",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55480273"
       }
     ],
     "kind": "중소기업",
@@ -15285,8 +15417,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55670128",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55670128",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55670128"
       }
     ],
     "kind": "중소기업",
@@ -15311,8 +15443,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803352",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803352",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803352"
       }
     ],
     "kind": "중소기업",
@@ -15355,8 +15487,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55679279",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55679279",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55679279"
       }
     ],
     "kind": "중소기업",
@@ -15411,8 +15543,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55746318",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55746318",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55746318"
       }
     ],
     "kind": "중소기업",
@@ -15467,8 +15599,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55854259",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55854259",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55854259"
       }
     ],
     "kind": "중소기업",
@@ -15523,12 +15655,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55533118",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55533118",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55533118"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55533118",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55533118"
       }
     ],
     "kind": "중소기업",
@@ -15569,8 +15701,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55327485",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55327485",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55327485"
       }
     ],
     "kind": "중소기업",
@@ -15606,8 +15738,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700116",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700116",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700116"
       }
     ],
     "kind": "중소기업",
@@ -15657,8 +15789,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797137",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797137",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797137"
       }
     ],
     "kind": "미확인",
@@ -15725,8 +15857,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55716063",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55716063",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55716063"
       }
     ],
     "kind": "미확인",
@@ -15751,8 +15883,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55707896",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55707896",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55707896"
       }
     ],
     "kind": "미확인",
@@ -15803,8 +15935,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869265",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869265",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869265"
       }
     ],
     "kind": "중소기업",
@@ -15844,12 +15976,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55845403",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55845403",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55845403"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55845403",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55845403"
       }
     ],
     "kind": "중소기업",
@@ -15904,8 +16036,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55783285",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55783285",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55783285"
       }
     ],
     "kind": "중소기업",
@@ -15944,8 +16076,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55367163",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55367163",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55367163"
       }
     ],
     "kind": "중소기업",
@@ -15996,12 +16128,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55503078",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55503078",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55503078"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55503078",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55503078"
       }
     ],
     "kind": "중소기업",
@@ -16044,8 +16176,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55804470",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55804470",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55804470"
       }
     ],
     "kind": "중소기업",
@@ -16098,12 +16230,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833366",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833366",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833366"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833366",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833366"
       }
     ],
     "kind": "중소기업",
@@ -16128,8 +16260,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55656633",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55656633",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55656633"
       }
     ],
     "kind": "미확인",
@@ -16175,8 +16307,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55752462",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55752462",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55752462"
       }
     ],
     "kind": "중소기업",
@@ -16226,8 +16358,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865221",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865221",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865221"
       }
     ],
     "kind": "미확인",
@@ -16278,12 +16410,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55828151",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55828151",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55828151"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55828151",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55828151"
       }
     ],
     "kind": "미확인",
@@ -16335,8 +16467,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55731034",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55731034",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55731034"
       }
     ],
     "kind": "미확인",
@@ -16388,8 +16520,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55857074",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55857074",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55857074"
       }
     ],
     "kind": "미확인",
@@ -16434,8 +16566,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55807127",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55807127",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55807127"
       }
     ],
     "kind": "중소기업",
@@ -16469,8 +16601,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55628937",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55628937",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55628937"
       }
     ],
     "kind": "중소기업",
@@ -16511,8 +16643,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55339582",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55339582",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55339582"
       }
     ],
     "kind": "중소기업",
@@ -16559,8 +16691,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55768788",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55768788",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55768788"
       }
     ],
     "kind": "중소기업",
@@ -16614,8 +16746,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55647692",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55647692",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55647692"
       }
     ],
     "kind": "미확인",
@@ -16644,6 +16776,51 @@ const JOBS = [
     ]
   },
   {
+    "id": "sr55880771",
+    "site": "사람인",
+    "title": "건축 구조설계 업무를 담당하실 경력 및 신입 직원을 모집합니다",
+    "company": "(주)에프엘구조",
+    "group": "",
+    "location": "서울 강동구",
+    "career": "인턴",
+    "edu": "초대졸↑",
+    "type": "정규직·인턴직",
+    "pay": "",
+    "deadline": "채용시",
+    "tags": "건축구조설계 , CAD , 건축설계·CAD",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55880771",
+    "alts": [
+      {
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55880771"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "건축 구조설계 및 구조안전진단 업무",
+      "경력직 : 1명 / 신입 및 인턴 : 1명",
+      "설계팀 부서 소속, 대리/사원/인턴/수습 직급으로 함께할 예정이에요."
+    ],
+    "req": [
+      "신입 / 경력 3년 이상 ~ 5년 이하",
+      "대학졸업(2,3년)이상",
+      "프로그램 활용 가능자",
+      "CADian, ZWCAD",
+      "Midas GEN, SDS, Design plus",
+      "BeST.Pro"
+    ],
+    "pref": [
+      "전공: 건축/토목/조경/도시공학",
+      "보유역량: 인근거주자, 운전가능자, 해당직무 근무경험, CAD/CAM 능숙자"
+    ],
+    "cond": [
+      "고용형태 : 정규직 , 인턴직 3개월(정규직 전환 가능)",
+      "급여 : 면접 후 결정",
+      "근무지 : 서울 강동구 성내로3길 37, 5층",
+      "근무요일/시간 : 주 5일(월~금) 09:00~18:00"
+    ]
+  },
+  {
     "id": "sr55670416",
     "site": "사람인",
     "title": "기계설계(Auto CAD & Iron CAD) 가능한 산업기능요원 모집",
@@ -16659,12 +16836,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55670416",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55670416",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55670416"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55670416",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55670416"
       }
     ],
     "kind": "중소기업",
@@ -16704,12 +16881,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55742325",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55742325",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55742325"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55742325",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55742325"
       }
     ],
     "kind": "중소기업",
@@ -16734,12 +16911,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55493540",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55493540",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55493540"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55493540",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55493540"
       }
     ],
     "kind": "중소기업",
@@ -16788,8 +16965,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55704219",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55704219",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55704219"
       }
     ],
     "kind": "중소기업",
@@ -16831,44 +17008,6 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55345543",
-    "site": "사람인",
-    "title": "인테리어디자이너. 신입및경력 채용(정규직, 인턴직)",
-    "company": "(주)베스트서비스",
-    "group": "",
-    "location": "서울 광진구",
-    "career": "인턴",
-    "edu": "학력무관",
-    "type": "정규직·인턴직",
-    "pay": "",
-    "deadline": "내일마감",
-    "tags": "인테리어공사 , 인테리어 , 실내건축 , 인테리어 , 건축설계·CAD",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55345543",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55345543",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "공기설정",
-      "디자인",
-      "프로젝트 고객응대"
-    ],
-    "req": [
-      "신입 / 경력 1년 이상 ~ 3년 이하",
-      "학력무관"
-    ],
-    "pref": [],
-    "cond": [
-      "고용형태 : 정규직 (수습 3개월), 인턴직",
-      "급여 : 면접 후 결정",
-      "근무지 : 서울 광진구 강변역로4길 68 리젠트오피스텔 809-1 호",
-      "근무일수/시간 : 주 5일(월~금) 09:00~06:00"
-    ]
-  },
-  {
     "id": "sr55671293",
     "site": "사람인",
     "title": "2027 건축설비설계 인재 채용",
@@ -16884,8 +17023,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55671293",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55671293",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55671293"
       }
     ],
     "kind": "중소기업",
@@ -16927,8 +17066,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794116",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794116",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794116"
       }
     ],
     "kind": "중소기업",
@@ -16971,8 +17110,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55610552",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55610552",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55610552"
       }
     ],
     "kind": "중소기업",
@@ -17018,8 +17157,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808337",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808337",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808337"
       }
     ],
     "kind": "미확인",
@@ -17072,8 +17211,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55755210",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55755210",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55755210"
       }
     ],
     "kind": "미확인",
@@ -17119,8 +17258,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55804510",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55804510",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55804510"
       }
     ],
     "kind": "대기업",
@@ -17145,8 +17284,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55768354",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55768354",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55768354"
       }
     ],
     "kind": "중견기업",
@@ -17182,8 +17321,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55781237",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55781237",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55781237"
       }
     ],
     "kind": "대기업",
@@ -17202,6 +17341,43 @@ const JOBS = [
     ]
   },
   {
+    "id": "sr55781438",
+    "site": "사람인",
+    "title": "[kt p&m] 2027년 상반기 신입사원 채용(안전보건)",
+    "company": "(주)케이티피앤엠",
+    "group": "",
+    "location": "서울전체",
+    "career": "신입",
+    "edu": "초대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 12/21(월)",
+    "tags": "안전관리자 , 현장관리자 , 현장기사 , 안전보건관리자 , 통신설계 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55781438",
+    "alts": [
+      {
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55781438"
+      }
+    ],
+    "kind": "대기업",
+    "duty": [
+      "MW 통신 분야 안전관리 운영",
+      "현장 안전이행 점검/관리",
+      "파트너사 안전관리 운영",
+      "MW 통신 업무 지원"
+    ],
+    "req": [
+      "입사일 기준 초대졸 이상 기졸업자 / 신입",
+      "산업안전산업기사 이상 자격 보유자",
+      "장거리 운전 가능자"
+    ],
+    "pref": [],
+    "cond": [
+      "고용형태 : 정규직 (수습 3개월) • 급여 : 면접 후 결정 • 근무지 : 서울"
+    ]
+  },
+  {
     "id": "sr55818832",
     "site": "사람인",
     "title": "[LB세미콘] 전기안전관리자 신입 채용",
@@ -17217,12 +17393,12 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55818832",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55818832",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55818832"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55818832",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55818832"
       }
     ],
     "kind": "중견기업",
@@ -17234,6 +17410,46 @@ const JOBS = [
       "근무지 : 경기 평택시 청북읍 청북산단로 138 엘비세미콘",
       "근무요일/시간 : 주 5일(월~금) 08:30~17:30",
       "시차출퇴근제 운영 : 07:30 ~ 09:30 / 30분단위 출근"
+    ]
+  },
+  {
+    "id": "sr55841075",
+    "site": "사람인",
+    "title": "한울 원자력발전소 계측제어설비 정비 신입사원 모집",
+    "company": "(주)우진엔텍",
+    "group": "",
+    "location": "경북 울진군",
+    "career": "신입",
+    "edu": "초대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/14(목)",
+    "tags": "회로설계 , 자동제어 , 전기제어 , 전기기사 , 전기설비 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55841075",
+    "alts": [
+      {
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55841075"
+      }
+    ],
+    "kind": "중견기업",
+    "duty": [
+      "한울원자력발전소 계측제어설비 정비"
+    ],
+    "req": [
+      "신입",
+      "대학졸업(2,3년)이상, 졸업 예정자 지원가능"
+    ],
+    "pref": [
+      "전공: 전기/전자공학",
+      "보유역량: 엔지니어링협회 전기전자응용분야 전문기술자로 등록된 자",
+      "자격증: 전기기사, 전기공사기사, 소방설비기사(전기분야)"
+    ],
+    "cond": [
+      "고용형태 : 정규직 (수습 3개월)",
+      "급여 : 면접 후 결정",
+      "근무지 : 경북 울진군 북면 울진북로 2040",
+      "근무요일/시간 : 주 5일(월~금)"
     ]
   },
   {
@@ -17252,8 +17468,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55868471",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55868471",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55868471"
       }
     ],
     "kind": "중견기업",
@@ -17292,8 +17508,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55816123",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55816123",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55816123"
       }
     ],
     "kind": "대기업",
@@ -17336,8 +17552,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55746497",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55746497",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55746497"
       }
     ],
     "kind": "미확인",
@@ -17403,8 +17619,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55735144",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55735144",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55735144"
       }
     ],
     "kind": "중견기업",
@@ -17440,8 +17656,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55740575",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55740575",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55740575"
       }
     ],
     "kind": "중견기업",
@@ -17485,8 +17701,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55715148",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55715148",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55715148"
       }
     ],
     "kind": "중견기업",
@@ -17511,8 +17727,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55471973",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55471973",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55471973"
       }
     ],
     "kind": "중견기업",
@@ -17537,8 +17753,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843834",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843834",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843834"
       }
     ],
     "kind": "중소기업",
@@ -17594,8 +17810,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55785724",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55785724",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55785724"
       }
     ],
     "kind": "중소기업",
@@ -17608,32 +17824,6 @@ const JOBS = [
       "근무지 : 경기도 광명시 하안로 60, B동 609, 610호(소하동, 광명테크노파크)",
       "근무요일/시간 : 주 5일(월~금) 08:00~17:00"
     ]
-  },
-  {
-    "id": "sr55858398",
-    "site": "사람인",
-    "title": "[로봇사업부] 기술팀 엔지니어 사원급",
-    "company": "(주)고성엔지니어링",
-    "group": "",
-    "location": "경기 용인시 기흥구",
-    "career": "신입",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~ 01/15(금)",
-    "tags": "로봇엔지니어 , PLC",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55858398",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55858398",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
   },
   {
     "id": "sr55632964",
@@ -17651,8 +17841,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55632964",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55632964",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55632964"
       }
     ],
     "kind": "중소기업",
@@ -17706,8 +17896,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732098",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732098",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732098"
       }
     ],
     "kind": "중소기업",
@@ -17760,8 +17950,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55786413",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55786413",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55786413"
       }
     ],
     "kind": "중소기업",
@@ -17808,8 +17998,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820004",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820004",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820004"
       }
     ],
     "kind": "중소기업",
@@ -17850,8 +18040,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55629467",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55629467",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55629467"
       }
     ],
     "kind": "중소기업",
@@ -17893,46 +18083,6 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55841075",
-    "site": "사람인",
-    "title": "한울 원자력발전소 계측제어설비 정비 신입사원 모집",
-    "company": "(주)우진엔텍",
-    "group": "",
-    "location": "경북 울진군",
-    "career": "신입",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~ 01/14(목)",
-    "tags": "회로설계 , 자동제어 , 전기제어 , 전기기사 , 전기설비 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55841075",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55841075",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중견기업",
-    "duty": [
-      "한울원자력발전소 계측제어설비 정비"
-    ],
-    "req": [
-      "신입",
-      "대학졸업(2,3년)이상, 졸업 예정자 지원가능"
-    ],
-    "pref": [
-      "전공: 전기/전자공학",
-      "보유역량: 엔지니어링협회 전기전자응용분야 전문기술자로 등록된 자",
-      "자격증: 전기기사, 전기공사기사, 소방설비기사(전기분야)"
-    ],
-    "cond": [
-      "고용형태 : 정규직 (수습 3개월)",
-      "급여 : 면접 후 결정",
-      "근무지 : 경북 울진군 북면 울진북로 2040",
-      "근무요일/시간 : 주 5일(월~금)"
-    ]
-  },
-  {
     "id": "sr55835642",
     "site": "사람인",
     "title": "AI TOOL 활용 연구원 신입 채용",
@@ -17948,8 +18098,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835642",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835642",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835642"
       }
     ],
     "kind": "미확인",
@@ -17995,8 +18145,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55731767",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55731767",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55731767"
       }
     ],
     "kind": "대기업",
@@ -18044,8 +18194,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55594396",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55594396",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55594396"
       }
     ],
     "kind": "중소기업",
@@ -18091,8 +18241,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55879470",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55879470",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55879470"
       }
     ],
     "kind": "미확인",
@@ -18131,8 +18281,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55628124",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55628124",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55628124"
       }
     ],
     "kind": "중소기업",
@@ -18184,8 +18334,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55418089",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55418089",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55418089"
       }
     ],
     "kind": "중소기업",
@@ -18230,8 +18380,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55553035",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55553035",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55553035"
       }
     ],
     "kind": "중소기업",
@@ -18256,8 +18406,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55766565",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55766565",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55766565"
       }
     ],
     "kind": "중소기업",
@@ -18299,8 +18449,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55718397",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55718397",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55718397"
       }
     ],
     "kind": "중소기업",
@@ -18342,8 +18492,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55449313",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55449313",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55449313"
       }
     ],
     "kind": "중소기업",
@@ -18386,8 +18536,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55734661",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55734661",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55734661"
       }
     ],
     "kind": "중소기업",
@@ -18415,6 +18565,32 @@ const JOBS = [
     ]
   },
   {
+    "id": "sr55796561",
+    "site": "사람인",
+    "title": "자동제어 설계 신입 엔지니어 모집",
+    "company": "(주)유비즈솔루션",
+    "group": "",
+    "location": "경기 용인시 수지구",
+    "career": "신입",
+    "edu": "대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 02/07(일)",
+    "tags": "시스템설계 , 설계엔지니어 , 계장설계 , 전기설비",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55796561",
+    "alts": [
+      {
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55796561"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
     "id": "sr55834966",
     "site": "사람인",
     "title": "(주)성풍이앤에이 각 부문별 신입 및 경력 수시채용",
@@ -18430,8 +18606,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55834966",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55834966",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55834966"
       }
     ],
     "kind": "중소기업",
@@ -18476,8 +18652,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864904",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864904",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864904"
       }
     ],
     "kind": "중소기업",
@@ -18524,8 +18700,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55768725",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55768725",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55768725"
       }
     ],
     "kind": "중견기업",
@@ -18550,8 +18726,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55745680",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55745680",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55745680"
       }
     ],
     "kind": "미확인",
@@ -18591,8 +18767,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820472",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820472",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820472"
       }
     ],
     "kind": "미확인",
@@ -18633,8 +18809,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820140",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820140",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820140"
       }
     ],
     "kind": "중소기업",
@@ -18680,8 +18856,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55766526",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55766526",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55766526"
       }
     ],
     "kind": "중소기업",
@@ -18731,8 +18907,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55745407",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55745407",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55745407"
       }
     ],
     "kind": "중소기업",
@@ -18802,8 +18978,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55844603",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55844603",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55844603"
       }
     ],
     "kind": "중소기업",
@@ -18859,8 +19035,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55775164",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55775164",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55775164"
       }
     ],
     "kind": "중소기업",
@@ -18910,8 +19086,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55844207",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55844207",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55844207"
       }
     ],
     "kind": "중소기업",
@@ -18958,8 +19134,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756207",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756207",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756207"
       }
     ],
     "kind": "대기업",
@@ -18984,8 +19160,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55875377",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55875377",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55875377"
       }
     ],
     "kind": "중소기업",
@@ -19030,8 +19206,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55739562",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55739562",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55739562"
       }
     ],
     "kind": "미확인",
@@ -19072,8 +19248,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55417618",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55417618",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55417618"
       }
     ],
     "kind": "중소기업",
@@ -19098,8 +19274,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55648978",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55648978",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55648978"
       }
     ],
     "kind": "미확인",
@@ -19144,8 +19320,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703058",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703058",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703058"
       }
     ],
     "kind": "중소기업",
@@ -19184,8 +19360,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55627211",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55627211",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55627211"
       }
     ],
     "kind": "미확인",
@@ -19227,8 +19403,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55389140",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55389140",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55389140"
       }
     ],
     "kind": "중소기업",
@@ -19277,8 +19453,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55632222",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55632222",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55632222"
       }
     ],
     "kind": "중소기업",
@@ -19324,8 +19500,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55591814",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55591814",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55591814"
       }
     ],
     "kind": "중소기업",
@@ -19364,8 +19540,8 @@ const JOBS = [
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703849",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703849",
-        "site": "사람인"
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703849"
       }
     ],
     "kind": "중소기업",
@@ -19399,6 +19575,3996 @@ const JOBS = [
     ]
   },
   {
+    "id": "jk50506135",
+    "site": "잡코리아",
+    "title": "2027년 상반기 대원강업 대졸 신입사원 채용공고",
+    "company": "대원강업㈜",
+    "group": "",
+    "location": "서울 중구 외 2",
+    "career": "신입",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "자동차·조선·철강·항공, 회계담당자, 재무담당자, 기계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50506135",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50506135"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50506135"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50506135"
+      }
+    ],
+    "kind": "대기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50535404",
+    "site": "잡코리아",
+    "title": "TechWing 제조그룹 대규모 채용",
+    "company": "TechWing",
+    "group": "",
+    "location": "충남 아산시",
+    "career": "신입·경력1년↑",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "반도체·디스플레이·광학, 전기·전자엔지니어, 기계엔지니어, 설비엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50535404",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50535404"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50535404"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50535404"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50068087",
+    "site": "잡코리아",
+    "title": "성도이엔지 2026년 하반기 신입사원 및 경력사원 채용.",
+    "company": "㈜성도이엔지",
+    "group": "",
+    "location": "서울 강남구 외 14",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "건축·설비·환경, 사무담당자, 사무보조, 회계담당자",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50068087",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50068087"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50068087"
+      }
+    ],
+    "kind": "중견기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50512055",
+    "site": "잡코리아",
+    "title": "[에프에이솔루션] LLM 기반 AX 솔루션 개발 채용",
+    "company": "에프에이솔루션",
+    "group": "",
+    "location": "서울 영등포구",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "솔루션·SI·CRM·ERP, 백엔드개발자, 데이터엔지니어, 소프트웨어개발자",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50512055",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50512055"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50499485",
+    "site": "잡코리아",
+    "title": "R&D, 제조 엔지니어, SHE, 생산 오퍼레이터, Staff 직군 신입/경력 채용",
+    "company": "에스케이 머티리얼즈㈜",
+    "group": "",
+    "location": "경기 화성시 외 2",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "반도체·디스플레이·광학, 총무, 인사담당자, HRD·HRM",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50499485",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50499485"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50499485"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50545433",
+    "site": "잡코리아",
+    "title": "대성산업 에이앤에이사업부  신입/경력 채용",
+    "company": "대성산업㈜",
+    "group": "대성그룹",
+    "location": "서울 구로구 외 1",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "화학·에너지·환경, 경영·비즈니스기획, 설문·리서치, 시스템엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50545433",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50545433"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50545433"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50545433"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50545433"
+      }
+    ],
+    "kind": "대기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50236515",
+    "site": "잡코리아",
+    "title": "태창기계공업(주) 연구소(기계설계,전기제어) 신입 · 경력 · 박사 채용",
+    "company": "태창기계공업㈜",
+    "group": "",
+    "location": "인천 서해구",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "기계·기계설비, 전기·전자엔지니어, 기계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50236515",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50236515"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50445234",
+    "site": "잡코리아",
+    "title": "설계부문(기계설계) 신입/경력직 모집(안산, 청주)",
+    "company": "㈜티케이씨",
+    "group": "",
+    "location": "경기 안산시",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "기계·기계설비, 기계엔지니어, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50445234",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50445234"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50470398",
+    "site": "잡코리아",
+    "title": "연구개발 및 기계설계",
+    "company": "다산기공㈜",
+    "group": "",
+    "location": "전북 완주군",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 3,700~4,500만원",
+    "deadline": "",
+    "tags": "기계·기계설비, 설계엔지니어, R&D·연구원",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50470398",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50470398"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50470398"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50525897",
+    "site": "잡코리아",
+    "title": "신입/경력 수시채용(영업·생산·설비·경영분석·품질)",
+    "company": "엘에스엠앤엠㈜",
+    "group": "LS그룹",
+    "location": "서울 용산구 외 1",
+    "career": "신입·경력3년↑",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "금속·재료·자재, 경영·비즈니스기획, 경영지원, 재무담당자",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50525897",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50525897"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50525897"
+      }
+    ],
+    "kind": "대기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50461214",
+    "site": "잡코리아",
+    "title": "카토너 자동화 기계설계",
+    "company": "㈜제이비엠",
+    "group": "",
+    "location": "경기 파주시",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 4,000~5,000만원",
+    "deadline": "",
+    "tags": "기계·기계설비, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50461214",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50461214"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50299127",
+    "site": "잡코리아",
+    "title": "기계설계직 채용",
+    "company": "㈜에이텍",
+    "group": "",
+    "location": "경북 칠곡군",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 3,500~4,500만원",
+    "deadline": "",
+    "tags": "기계·기계설비, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50299127",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50299127"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50316423",
+    "site": "잡코리아",
+    "title": "자동화 기계설계 대리급",
+    "company": "태인",
+    "group": "",
+    "location": "대구 달서구",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "기계·기계설비, 기계엔지니어, 설계엔지니어, 공정엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50316423",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50316423"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50395313",
+    "site": "잡코리아",
+    "title": "기계설계 엔지니어 채용(AutoCAD숙련자)",
+    "company": "㈜진양기계제작소",
+    "group": "",
+    "location": "경기 안산시",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 6,000만원~",
+    "deadline": "",
+    "tags": "기계·기계설비, 기계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50395313",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50395313"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50254297",
+    "site": "잡코리아",
+    "title": "전동액추에이터 기계설계-기술연구소",
+    "company": "㈜에너토크",
+    "group": "",
+    "location": "경기 여주시",
+    "career": "신입·경력3년↑",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "기계·기계설비, 기계엔지니어, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50254297",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50254297"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50520798",
+    "site": "잡코리아",
+    "title": "[강남건영(주)]  건설현장 건축 / 토목 / 기계 / 전기 / 안전 신입사원채용",
+    "company": "강남건영㈜",
+    "group": "",
+    "location": "서울 서초구",
+    "career": "신입",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "건설·시공·토목·조경, 전기·전자엔지니어, 기계엔지니어, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50520798",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50520798"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50520798"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50520798"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50471663",
+    "site": "잡코리아",
+    "title": "R&D직군 상시채용 인재풀 등록 - 기계설계",
+    "company": "파크시스템스㈜",
+    "group": "",
+    "location": "경기 수원시",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "반도체·디스플레이·광학, 설계엔지니어, R&D·연구원",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50471663",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50471663"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50519976",
+    "site": "잡코리아",
+    "title": "신입 - 기계설계CAD, 도면",
+    "company": "㈜경남드라이어",
+    "group": "",
+    "location": "경기 파주시",
+    "career": "신입",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 3,500~3,700만원",
+    "deadline": "",
+    "tags": "기계·기계설비, 기계엔지니어, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50519976",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50519976"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50519976"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50519976"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50519976"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50273559",
+    "site": "잡코리아",
+    "title": "-급구-신영CNS 자동화기계 기계설계,CAD 가능자 구합니다.",
+    "company": "㈜신영cns",
+    "group": "",
+    "location": "경기 안산시",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 2,600~6,000만원",
+    "deadline": "",
+    "tags": "기계·기계설비, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50273559",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50273559"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50473356",
+    "site": "잡코리아",
+    "title": "기계설계 팀원 구인중입니다.",
+    "company": "㈜대현시스템",
+    "group": "",
+    "location": "경기 광주시",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "기계·기계설비, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50473356",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50473356"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50550129",
+    "site": "잡코리아",
+    "title": "큐리오텍 기술연구소 기계설계, 기구설계 팀원 모집",
+    "company": "㈜큐리오텍",
+    "group": "",
+    "location": "경기 파주시",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "전기·전자·제어, 기계엔지니어, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50550129",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50550129"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50461802",
+    "site": "잡코리아",
+    "title": "[대한상공회의소] 취업연계 첨단기술 교육생 모집(반도체/AI/응용SW/로봇/스마트제조/IoT)",
+    "company": "대한상공회의소",
+    "group": "",
+    "location": "서울 중구 외 13",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "협회·단체, 백엔드개발자, 시스템엔지니어, 데이터엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50461802",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50461802"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50461805"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50461809"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50461802"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50461805"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50461809"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50243069",
+    "site": "잡코리아",
+    "title": "㈜영신디엔씨 각분야 신입/경력 채용",
+    "company": "㈜영신디엔씨",
+    "group": "",
+    "location": "경기 하남시 외 9",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "건축·설비·환경, 건설·시공·토목·조경, 전기·전자·제어, 기계·기계설비",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50243069",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50243069"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50243069"
+      }
+    ],
+    "kind": "중견기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50459275",
+    "site": "잡코리아",
+    "title": "조선 해양 설계 신입 및 경력 사원 채용 (부산 지사)",
+    "company": "한국설계기술㈜",
+    "group": "",
+    "location": "부산 해운대구",
+    "career": "신입·경력2년↑",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "자동차·조선·철강·항공, 기계엔지니어, 설계엔지니어, R&D·연구원",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50459275",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50459275"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50459275"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50477492",
+    "site": "잡코리아",
+    "title": "자동제어 pm,설계,시운전",
+    "company": "㈜동아시스템",
+    "group": "",
+    "location": "경남 양산시 외 3",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "전기·전자·제어, 전기·전자엔지니어, 기계엔지니어, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50477492",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50477492"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50511257",
+    "site": "잡코리아",
+    "title": "엔지니어 경력 모집",
+    "company": "㈜씨네이브",
+    "group": "",
+    "location": "부산 동구",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 3,200~4,000만원",
+    "deadline": "",
+    "tags": "화학·에너지·환경, 기계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50511257",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50511257"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50479215",
+    "site": "잡코리아",
+    "title": "주식회사 레보록스 2026년도 하반기  부문별 신규직원 채용",
+    "company": "㈜주식회사 레보록스",
+    "group": "",
+    "location": "부산 사상구 외 6",
+    "career": "신입·경력5년↑",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "기계·기계설비, 제품영업, 법인영업, IT·기술영업",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50479215",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50479215"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50479215"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50231130",
+    "site": "잡코리아",
+    "title": "[AI 시대/CAD설계] 부산 무료 취업세미나 (참석 전원 문화상품권지급)",
+    "company": "부산산업직업전문학교",
+    "group": "",
+    "location": "부산 연제구 외 14",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "학교(초·중·고·대학·특수), 학원·어학원·교육원, 기계엔지니어, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50231130",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50231130"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50231130"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50472455",
+    "site": "잡코리아",
+    "title": "㈜ABB코리아 각 부문 채용",
+    "company": "㈜ABB코리아",
+    "group": "",
+    "location": "충남 천안시 외 4",
+    "career": "신입·경력15년↑",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "전기·전자·제어, 경영·비즈니스기획, 마케팅기획, 시스템엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50472455",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50472455"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50472455"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50472455"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50510969",
+    "site": "잡코리아",
+    "title": "[삼성역/인센티브/연봉협의]유명 외국계 의료기업 CAD/Revit 채용",
+    "company": "㈜키스템프",
+    "group": "",
+    "location": "서울 강남구 외 2",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "제약·보건·바이오, 총무, 사무보조, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50510969",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50510969"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50510969"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50510969"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50510969"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50510969"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50510969"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50498039",
+    "site": "잡코리아",
+    "title": "화재/소방분야 및 원자력 계통 분석(신입가능)",
+    "company": "㈜아나스",
+    "group": "",
+    "location": "부산 금정구",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 ~3,200만원",
+    "deadline": "",
+    "tags": "컨설팅·연구·조사, 설계엔지니어, 소방설비",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50498039",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50498039"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50498039"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50551395",
+    "site": "잡코리아",
+    "title": "㈜형원이엔지 경력 및 신입사원 채용",
+    "company": "형원이엔지",
+    "group": "",
+    "location": "경기 파주시 외 2",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "건축·설비·환경, 회계담당자, 재무담당자, 자재관리자",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50551395",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50551395"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50551395"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50551395"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50486913",
+    "site": "잡코리아",
+    "title": "(주)림스코 본사 생산기술팀 채용[설계직원 1명, 생산직원 2명]",
+    "company": "㈜림스코",
+    "group": "",
+    "location": "경기 고양시 외 2",
+    "career": "신입·경력1년↑",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "기계·기계설비, 설계엔지니어, 생산직종사자",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50486913",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50486913"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50486913"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50510158",
+    "site": "잡코리아",
+    "title": "e-모빌리티 (전기차, 드론, 전기선박)용 모터 개발",
+    "company": "㈜엔엠씨",
+    "group": "",
+    "location": "부산 사하구",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "자동차·조선·철강·항공, 전기·전자엔지니어, 기계엔지니어, R&D·연구원",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50510158",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50510158"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50531725",
+    "site": "잡코리아",
+    "title": "[창원/연5000이상/통근버스]현대로템 설계지원(도면해독) 채용",
+    "company": "인터프로셀㈜",
+    "group": "",
+    "location": "경남 창원시 외 5",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 5,000만원~",
+    "deadline": "",
+    "tags": "자동차·조선·철강·항공, 경리, 기계엔지니어, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50531725",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50531725"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50531725"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50531725"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50425899",
+    "site": "잡코리아",
+    "title": "[충남아산-정규직] 2차전지 외국계기업/3조2교대/기숙사제공/신입 가능",
+    "company": "㈜에프앤비네트웍스",
+    "group": "",
+    "location": "충남 아산시 외 3",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "반도체·디스플레이·광학, 전기·전자엔지니어, 기계엔지니어, 생산직종사자",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50425899",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50425899"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50339209",
+    "site": "잡코리아",
+    "title": "[아산둔포-정규직] 2차전지 외국계기업/3조2교대/2조2교대 기숙사제공",
+    "company": "㈜에프앤비네트웍스",
+    "group": "",
+    "location": "충남 아산시 외 3",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "반도체·디스플레이·광학, 전기·전자엔지니어, 기계엔지니어, 생산직종사자",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50339209",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50339209"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50392593",
+    "site": "잡코리아",
+    "title": "스카니아(수입 상용차) 각 부문별 채용",
+    "company": "스카니아코리아그룹㈜",
+    "group": "",
+    "location": "서울 강남구 외 5",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "자동차·조선·철강·항공, 경영·비즈니스기획, 시스템엔지니어, 데이터사이언티스트",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50392593",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50392593"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50392593"
+      }
+    ],
+    "kind": "대기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50515247",
+    "site": "잡코리아",
+    "title": "MCV (Main Control Valve) 생산 가공 오퍼레이터 신입사원 채용",
+    "company": "볼보그룹코리아",
+    "group": "",
+    "location": "경남 창원시",
+    "career": "신입",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "기계·기계설비, 생산직종사자",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50515247",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50515247"
+      }
+    ],
+    "kind": "대기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50560028",
+    "site": "잡코리아",
+    "title": "2026년 하반기 각 부문별 신입/경력 공개채용",
+    "company": "에이스냉동공조㈜",
+    "group": "LG그룹",
+    "location": "경남 창원시 외 12",
+    "career": "신입·경력10년↑",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "건설·시공·토목·조경, 총무, 회계담당자, 전기·전자엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50560028",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50560028"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50560028"
+      }
+    ],
+    "kind": "대기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50563478",
+    "site": "잡코리아",
+    "title": "자동화기계 설계자 모집(신입)",
+    "company": "세종테크",
+    "group": "",
+    "location": "경남 김해시",
+    "career": "신입",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 2,600~3,000만원",
+    "deadline": "",
+    "tags": "기계·기계설비, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50563478",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50563478"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50563478"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50517627",
+    "site": "잡코리아",
+    "title": "기술팀 (설계부문) 신입사원 채용공고",
+    "company": "㈜케이프",
+    "group": "",
+    "location": "경남 양산시",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 ~3,000만원",
+    "deadline": "",
+    "tags": "자동차·조선·철강·항공, 기계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50517627",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50517627"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50517627"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50535610",
+    "site": "잡코리아",
+    "title": "기계설계 신입 or 경력사원 모집",
+    "company": "㈜애니토이",
+    "group": "",
+    "location": "경남 김해시",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "기계·기계설비, 기계엔지니어, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50535610",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50535610"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50535610"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50535610"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50535610"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50444442",
+    "site": "잡코리아",
+    "title": "[㈜국제플랜트] 김해 외동 재건축 아파트 현장 설비 공무보조 채용 (일용)",
+    "company": "㈜국제플랜트",
+    "group": "",
+    "location": "경남 김해시",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "건축·설비·환경, 현장관리자, 안전관리자, 공무",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50444442",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50444442"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50444442"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50518146",
+    "site": "잡코리아",
+    "title": "아이메저 경남지사(창원) 정밀 측정기 기술부 담당 모집",
+    "company": "㈜아이메저",
+    "group": "",
+    "location": "경남 창원시",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "기계·기계설비, 전기·전자엔지니어, 기계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50518146",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50518146"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50518146"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50511877",
+    "site": "잡코리아",
+    "title": "[센서뷰] 기구설계/커넥터개발 연구원 모집",
+    "company": "㈜센서뷰",
+    "group": "",
+    "location": "경기 화성시",
+    "career": "신입·경력3년↑",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "전기·전자·제어, 설계엔지니어, RF엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50511877",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50511877"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50335057",
+    "site": "잡코리아",
+    "title": "기구설계 모집(평택근무)",
+    "company": "㈜스타테크",
+    "group": "",
+    "location": "경기 평택시",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 3,000만원~",
+    "deadline": "",
+    "tags": "기계·기계설비, 기계엔지니어, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50335057",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50335057"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50499440",
+    "site": "잡코리아",
+    "title": "[제조업/장비] (주)윈텍오토메이션 기구설계 신입/경력 채용",
+    "company": "㈜윈텍오토메이션",
+    "group": "",
+    "location": "경기 수원시",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "기계·기계설비, 기계엔지니어, 설계엔지니어, R&D·연구원",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50499440",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50499440"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50456751",
+    "site": "잡코리아",
+    "title": "기구설계엔지니어 모집",
+    "company": "㈜제이원플러스",
+    "group": "",
+    "location": "경기",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 4,000~70,000만원",
+    "deadline": "",
+    "tags": "전기·전자·제어, 기계엔지니어, 설계엔지니어, R&D·연구원",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50456751",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50456751"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50513039",
+    "site": "잡코리아",
+    "title": "[신입/경력] RF 시스템 및 방산 기구설계 연구원 채용",
+    "company": "알에프에이치아이씨㈜",
+    "group": "",
+    "location": "경기 과천시",
+    "career": "신입·경력3년↑",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "전기·전자·제어, 설계엔지니어, 반도체엔지니어, 화학엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50513039",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50513039"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50200532",
+    "site": "잡코리아",
+    "title": "[TCU사업부 기구설계팀] Chiller 기구설계",
+    "company": "에프에스티",
+    "group": "",
+    "location": "서울",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "반도체·디스플레이·광학, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50200532",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50200532"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50484624",
+    "site": "잡코리아",
+    "title": "R&D 기구설계 경력 채용",
+    "company": "㈜파세코",
+    "group": "",
+    "location": "경기 안산시",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "생활용품·소비재·기타, 전기·전자엔지니어, 설계엔지니어, 하드웨어엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50484624",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50484624"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50518283",
+    "site": "잡코리아",
+    "title": "기구설계 연구원 정규직 모집 공고",
+    "company": "㈜아콘텍",
+    "group": "",
+    "location": "서울 강서구",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "전기·전자·제어, 기계엔지니어, 설계엔지니어, R&D·연구원",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50518283",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50518283"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50471485",
+    "site": "잡코리아",
+    "title": "(주)엠엑스앤 자동화 설비 기구설계 신입 및  경력직 모집(영통구 신동)",
+    "company": "MXN",
+    "group": "",
+    "location": "경기 수원시",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 3,100~5,500만원",
+    "deadline": "",
+    "tags": "반도체·디스플레이·광학, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50471485",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50471485"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50471457",
+    "site": "잡코리아",
+    "title": "(주)엠엑스앤 자동화 설비 기구설계 신입 및 경력직 모집(고색산업단지)",
+    "company": "MXN",
+    "group": "",
+    "location": "경기 수원시",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 3,100~6,000만원",
+    "deadline": "",
+    "tags": "반도체·디스플레이·광학, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50471457",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50471457"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50552112",
+    "site": "잡코리아",
+    "title": "머신비전 기구설계 엔지니어 모집",
+    "company": "㈜엠비젼",
+    "group": "",
+    "location": "충북 청주시 외 1",
+    "career": "신입·경력2년↑",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 3,000~3,200만원",
+    "deadline": "",
+    "tags": "반도체·디스플레이·광학, 기계엔지니어, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50552112",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50552112"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50462680",
+    "site": "잡코리아",
+    "title": "반도체/PCB 자동화 장비 기구설계 인원 채용",
+    "company": "㈜리텍",
+    "group": "",
+    "location": "경기 화성시",
+    "career": "신입·경력5년↑",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "반도체·디스플레이·광학, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50462680",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50462680"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50375303",
+    "site": "잡코리아",
+    "title": "기구설계  모집",
+    "company": "㈜마스",
+    "group": "",
+    "location": "경기 화성시",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "기계·기계설비, 전기·전자엔지니어, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50375303",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50375303"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50423837",
+    "site": "잡코리아",
+    "title": "기구설계 엔지니어 모집(경력 1년 이상 10년 이하)",
+    "company": "㈜나비프라",
+    "group": "",
+    "location": "경기 수원시",
+    "career": "신입·경력1년↑",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "솔루션·SI·CRM·ERP, 기계엔지니어, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50423837",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50423837"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50388592",
+    "site": "잡코리아",
+    "title": "기구설계및 지그설계 함께하실분을 모십니다(신입.경력)",
+    "company": "고도소닉",
+    "group": "",
+    "location": "대구 북구",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 3,400~6,000만원",
+    "deadline": "",
+    "tags": "기계·기계설비, 기계엔지니어, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50388592",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50388592"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50391125",
+    "site": "잡코리아",
+    "title": "2026년 전문연구요원 채용 - 기구설계",
+    "company": "피에스케이홀딩스",
+    "group": "",
+    "location": "경기 성남시",
+    "career": "신입",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "반도체·디스플레이·광학, 전기·전자엔지니어, 설계엔지니어, 공정엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50391125",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50391125"
+      }
+    ],
+    "kind": "중견기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50551838",
+    "site": "잡코리아",
+    "title": "[리크테스트 기구설계] 기구설계 직원 모집(신입/경력)",
+    "company": "㈜에이티에스시스템즈",
+    "group": "",
+    "location": "대구 서구",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "기계·기계설비, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50551838",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50551838"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50387420",
+    "site": "잡코리아",
+    "title": "기술연구소-기구설계자 채용",
+    "company": "휴먼텍",
+    "group": "",
+    "location": "인천 남동구",
+    "career": "신입·경력2년↑",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "기계·기계설비, 기계엔지니어, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50387420",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50387420"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50477981",
+    "site": "잡코리아",
+    "title": "선박 전장 구조 설계 신입 및 경력직 채용",
+    "company": "에이치엠이㈜",
+    "group": "",
+    "location": "부산 기장군",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "자동차·조선·철강·항공, 기계엔지니어, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50477981",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50477981"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50477981"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50291619",
+    "site": "잡코리아",
+    "title": "[캐리마텍] 소재 개발 연구원 (R&D  Materials)채용",
+    "company": "㈜캐리마텍",
+    "group": "",
+    "location": "서울 강서구",
+    "career": "신입·경력1년↑",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "기계·기계설비, R&D·연구원",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50291619",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50291619"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50546242",
+    "site": "잡코리아",
+    "title": "기계설계 기술자 모집",
+    "company": "케이원텍",
+    "group": "",
+    "location": "경남",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 ~3,300만원",
+    "deadline": "",
+    "tags": "전기·전자·제어, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50546242",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50546242"
+      },
+      {
+        "site": "인크루트",
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150003936"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50484567",
+    "site": "잡코리아",
+    "title": "(주)한성엔지니어링 설계부 경력직 및 신입 사원 모집",
+    "company": "㈜한성엔지니어링",
+    "group": "",
+    "location": "경남 김해시",
+    "career": "신입·경력3년↑",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 3,500~3,550만원",
+    "deadline": "",
+    "tags": "기계·기계설비, 기계엔지니어, 설계엔지니어, 공정엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50484567",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50484567"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50484567"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50484567"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50202098",
+    "site": "잡코리아",
+    "title": "[엠아이케이21] 생산기술 및 생산업무 담당자 모집",
+    "company": "㈜엠아이케이21",
+    "group": "",
+    "location": "경남 창원시",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 2,800~3,500만원",
+    "deadline": "",
+    "tags": "전기·전자·제어, 기계엔지니어, 생산직종사자",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50202098",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50202098"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50202098"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50436992",
+    "site": "잡코리아",
+    "title": "AUTO CAD 설계부 보조 직원 채용",
+    "company": "㈜더마크",
+    "group": "",
+    "location": "경기 포천시",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "금속·재료·자재, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50436992",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50436992"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50459528",
+    "site": "잡코리아",
+    "title": "대구 관급 창호 CAD 설계지원 및 견적 담당자 채용공고",
+    "company": "㈜은성창호건설",
+    "group": "",
+    "location": "대구 수성구",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "인테리어·자재, 건축가",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50459528",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50459528"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50495315",
+    "site": "잡코리아",
+    "title": "CAD 도면 작성 및 설계지원 직원 모집",
+    "company": "㈜쇼앤프루브",
+    "group": "",
+    "location": "경기 고양시",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 3,200~3,800만원",
+    "deadline": "",
+    "tags": "컴퓨터·하드웨어·장비, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50495315",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50495315"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50402227",
+    "site": "잡코리아",
+    "title": "[부천피엠씨(주) 인천공장] 캐드프로그램 도면 설계 및 산출 사원 모집",
+    "company": "부천피엠씨㈜",
+    "group": "",
+    "location": "인천 검단구",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "자동차·조선·철강·항공, 기계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50402227",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50402227"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50422239",
+    "site": "잡코리아",
+    "title": "설계직 (경력/신입)모집",
+    "company": "㈜씨스코",
+    "group": "",
+    "location": "대구 달서구",
+    "career": "신입·경력3년↑",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 3,200~4,500만원",
+    "deadline": "",
+    "tags": "기계·기계설비, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50422239",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50422239"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50309117",
+    "site": "잡코리아",
+    "title": "아크릴 회사 설계도면",
+    "company": "주식회사 투명",
+    "group": "",
+    "location": "경기 하남시",
+    "career": "신입",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "금속·재료·자재, 제품디자이너",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50309117",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50309117"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50533259",
+    "site": "잡코리아",
+    "title": "건축설계 및 공무 신입",
+    "company": "본엘이비건설",
+    "group": "",
+    "location": "서울 송파구",
+    "career": "신입",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "건축·설비·환경, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50533259",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50533259"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50412060",
+    "site": "잡코리아",
+    "title": "청주 sk하이닉스 P&T7 S-GAS, Bulk , SHOP  설계사 모집",
+    "company": "㈜어컴퍼니테크",
+    "group": "",
+    "location": "충북 청주시",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "건축·설비·환경, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50412060",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50412060"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50515773",
+    "site": "잡코리아",
+    "title": "방화셔터 설계,견적부",
+    "company": "㈜주일기업",
+    "group": "",
+    "location": "서울 양천구",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "건설·시공·토목·조경, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50515773",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50515773"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50445144",
+    "site": "잡코리아",
+    "title": "[(주)이넥스월]설계지원 · 공무 담당자 채용 (선정릉역)",
+    "company": "㈜이넥스월",
+    "group": "",
+    "location": "서울 강남구",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "건축·설비·환경, 건축가, 공무",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50445144",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50445144"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50204741",
+    "site": "잡코리아",
+    "title": "데이터센터 자동제어 설계 인원 채용",
+    "company": "에스엔아이티㈜",
+    "group": "",
+    "location": "경기 안양시",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "전기·전자·제어, 전기·전자엔지니어, 설비엔지니어, 공정엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50204741",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50204741"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50479336",
+    "site": "잡코리아",
+    "title": "태양광사업부 직원 채용공고",
+    "company": "㈜진우엘텍",
+    "group": "",
+    "location": "경기 부천시",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "전기·전자·제어, 전기·전자엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50479336",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50479336"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50395564",
+    "site": "잡코리아",
+    "title": "[로드이엔지] 캐드 및 조달 업무 직원 모집",
+    "company": "㈜로드ENG",
+    "group": "",
+    "location": "경기 성남시 외 4",
+    "career": "신입",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 2,800~3,000만원",
+    "deadline": "",
+    "tags": "금속·재료·자재, 그래픽디자이너, 광고디자이너, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50395564",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50395564"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50472553",
+    "site": "잡코리아",
+    "title": "[광양 본사] 기계설계 및 CAD 설계 (경력직 우대)",
+    "company": "㈜엠티에스코리아",
+    "group": "",
+    "location": "전남광주 광양시",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 ~4,000만원",
+    "deadline": "",
+    "tags": "기계·기계설비, 설비엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50472553",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50472553"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50472805",
+    "site": "잡코리아",
+    "title": "김포공장 3D 캐드 설계 직원 모집",
+    "company": "㈜이룸시스템",
+    "group": "",
+    "location": "경기 김포시",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "건축·설비·환경, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50472805",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50472805"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50534266",
+    "site": "잡코리아",
+    "title": "CAD 설계원 모집 직원충원",
+    "company": "세미텍코리아㈜",
+    "group": "",
+    "location": "서울 금천구",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "건축·설비·환경, 건축기사, 공무",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50534266",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50534266"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50470096",
+    "site": "잡코리아",
+    "title": "건축 CAD 설계 정규직 모집(프리캐스트, PC설계, PC공법)",
+    "company": "㈜성원엔지니어링",
+    "group": "",
+    "location": "경기 용인시",
+    "career": "신입·경력1년↑",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "건축·설비·환경, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50470096",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50470096"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50497163",
+    "site": "잡코리아",
+    "title": "인테리어 설계 디자인 CAD 설계, 3D MAX, SketchUp",
+    "company": "에이치디아이",
+    "group": "",
+    "location": "전남광주 북구",
+    "career": "신입·경력2년↑",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "인테리어·자재, 실내디자이너, 공간디자이너, 건축기사",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50497163",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50497163"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50543170",
+    "site": "잡코리아",
+    "title": "[LG전자/마곡/ES본부]행정사무직 채용(셔틀운행)-12/1(화) 12시마감",
+    "company": "㈜서울커뮤니케이션",
+    "group": "",
+    "location": "서울 강서구 외 5",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 ~3,700만원",
+    "deadline": "",
+    "tags": "전기·전자·제어, 기계엔지니어, 설계엔지니어, 건축가",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50543170",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50543170"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50525830",
+    "site": "잡코리아",
+    "title": "F&B 프랜차이즈 인테리어·CAD 설계 담당 모집",
+    "company": "㈜홀딩핸즈앤코",
+    "group": "",
+    "location": "서울 서초구 외 5",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "음식료·외식·프랜차이즈, 실내디자이너, 공간디자이너, 건축기사",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50525830",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50525830"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50395947",
+    "site": "잡코리아",
+    "title": "CAD 설계직(태양광 구조물) 팀원을 모집합니다.",
+    "company": "제이에스스틸웍스㈜",
+    "group": "",
+    "location": "경기 광명시",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "자동차·조선·철강·항공, 설계엔지니어, 설비엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50395947",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50395947"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50484338",
+    "site": "잡코리아",
+    "title": "[새로이시스템] 건축 및 기계설비 CAD 설계 인재 채용",
+    "company": "새로이시스템㈜",
+    "group": "",
+    "location": "강원 춘천시",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "건축·설비·환경, 기계엔지니어, 설계엔지니어, 건축기사",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50484338",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50484338"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50365171",
+    "site": "잡코리아",
+    "title": "보안·통신시스템 CAD 설계 및 도면 작성 담당자 모집",
+    "company": "㈜파로스",
+    "group": "",
+    "location": "경기 안양시 외 3",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "정보보안, 설계엔지니어, 반도체엔지니어, 통신엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50365171",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50365171"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50511998",
+    "site": "잡코리아",
+    "title": "[관급자재 전문기업]CAD 설계 및 공무 담당자 모집",
+    "company": "㈜우림에프엔씨",
+    "group": "",
+    "location": "경기 시흥시",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 3,000~99,990만원",
+    "deadline": "",
+    "tags": "금속·재료·자재, 공무, 도시·조경설계",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50511998",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50511998"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50242946",
+    "site": "잡코리아",
+    "title": "[㈜에스와이씨] 캐드(설계) 신입/경력(1년이상) 직원 채용",
+    "company": "㈜에스와이씨",
+    "group": "",
+    "location": "경기 김포시",
+    "career": "신입·경력1년↑",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 3,500만원~",
+    "deadline": "",
+    "tags": "전기·전자·제어, 산업디자이너, 기계엔지니어, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50242946",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50242946"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50507844",
+    "site": "잡코리아",
+    "title": "신도열기(주) CAD 설계 및 자재산출(MTO) 담당자 / 캐드기사 모집",
+    "company": "신도열기㈜",
+    "group": "",
+    "location": "경기 김포시",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 3,600~4,600만원",
+    "deadline": "",
+    "tags": "기계·기계설비, 자재관리자, 기계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50507844",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50507844"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50315967",
+    "site": "잡코리아",
+    "title": "영업본부 (냉동공조(CAD)설계) 기술영업팀",
+    "company": "㈜코벡엔지니어링",
+    "group": "",
+    "location": "서울 금천구",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "건축·설비·환경, IT·기술영업, 기계엔지니어, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50315967",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50315967"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50344302",
+    "site": "잡코리아",
+    "title": "건축분야 골조시공 상세도( Shop Drawing) CAD 설계직 채용모집",
+    "company": "㈜태정그룹",
+    "group": "",
+    "location": "인천 부평구",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "건축·설비·환경, 설계엔지니어, 건축가, 건축기사",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50344302",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50344302"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50417091",
+    "site": "잡코리아",
+    "title": "(주)에어텍시스템 기업부설연구소 연구원(회로/기구) 모집",
+    "company": "㈜에어텍시스템",
+    "group": "",
+    "location": "경기 이천시",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "전기·전자·제어, 전기·전자엔지니어, 설계엔지니어, R&D·연구원",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50417091",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50417091"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50535339",
+    "site": "잡코리아",
+    "title": "2027년 하남 공업 레이져(주) `금속 레이저 절단 `& 'CAD 설계 직원 채용",
+    "company": "하남공업레이져㈜",
+    "group": "",
+    "location": "전남광주 광산구 외 1",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 3,400~3,800만원",
+    "deadline": "",
+    "tags": "금속·재료·자재, 제품디자이너, 산업디자이너, 생산직종사자",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50535339",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50535339"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50458891",
+    "site": "잡코리아",
+    "title": "조경시공 및 천연잔디 시공/유지관리 직원 모집(부산,전국)",
+    "company": "㈜에코그린",
+    "group": "",
+    "location": "부산 금정구",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "건설·시공·토목·조경, 건축가, 현장관리자, 도시·조경설계",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50458891",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50458891"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50551637",
+    "site": "잡코리아",
+    "title": "[㈜유진공영] 가스·건설 현장 시공관리·공무(서류·CAD·AI) 정규직 채용",
+    "company": "㈜유진공영",
+    "group": "",
+    "location": "부산 동래구",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "건축·설비·환경, 시공기사, 공무",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50551637",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50551637"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50551637"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50459285",
+    "site": "잡코리아",
+    "title": "설계 보조 사원 모집 (부산 센텀 지사)",
+    "company": "한국설계기술㈜",
+    "group": "",
+    "location": "부산 해운대구",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 ~2,600만원",
+    "deadline": "",
+    "tags": "자동차·조선·철강·항공, 사무보조",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50459285",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50459285"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50561612",
+    "site": "잡코리아",
+    "title": "실내건축 인테리어 설계팀원 모집합니다. (캐드,스케치업 가능자)",
+    "company": "잰플랜",
+    "group": "",
+    "location": "부산 강서구",
+    "career": "신입·경력1년↑",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "인테리어·자재, 실내디자이너, 공간디자이너, 건축기사",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50561612",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50561612"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50207444",
+    "site": "잡코리아",
+    "title": "[부산/연3,140만/중식/신입o/통근버스]유명기업 캐드사무",
+    "company": "템프인주식회사",
+    "group": "",
+    "location": "부산 강서구",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "서치펌·헤드헌팅, 사무담당자, 사무보조",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50207444",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50207444"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50331676",
+    "site": "잡코리아",
+    "title": "Digital IC 기술지원 엔지니어(서울) 신입 채용",
+    "company": "나인플러스아이티㈜",
+    "group": "",
+    "location": "서울 금천구",
+    "career": "신입",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "전기·전자·제어, 반도체엔지니어, 필드엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50331676",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50331676"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50394055",
+    "site": "잡코리아",
+    "title": "[리빌더AI] 신발 솔 3D CAD 모델러 (신입·경력)",
+    "company": "리빌더에이아이",
+    "group": "",
+    "location": "부산 중구",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "섬유·의류·패션, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50394055",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50394055"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50383209",
+    "site": "잡코리아",
+    "title": "자동화 디스플레이 장비 설계 채용공고",
+    "company": "휴맥",
+    "group": "",
+    "location": "부산 북구",
+    "career": "신입·경력3년↑",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "반도체·디스플레이·광학, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50383209",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50383209"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50485890",
+    "site": "잡코리아",
+    "title": "설계부(CAD,CAM) 정규직 사원 모집합니다.",
+    "company": "남양정공",
+    "group": "",
+    "location": "부산 사하구",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 ~3,000만원",
+    "deadline": "",
+    "tags": "금속·재료·자재, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50485890",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50485890"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50395125",
+    "site": "잡코리아",
+    "title": "CAD 및 설계인력 채용",
+    "company": "에코클리어",
+    "group": "",
+    "location": "경기 남양주시",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "금속·재료·자재, 기계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50395125",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50395125"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50395125"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50459808",
+    "site": "잡코리아",
+    "title": "생산기술 신입/경력 직원 모집",
+    "company": "㈜경도",
+    "group": "",
+    "location": "경남 양산시",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "금속·재료·자재, 기계엔지니어, 설계엔지니어, R&D·연구원",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50459808",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50459808"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50473197",
+    "site": "잡코리아",
+    "title": "인테리어 디자인 설계 팀원",
+    "company": "더블유스페이스",
+    "group": "",
+    "location": "경남 창원시 외 4",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "인테리어·자재, 실내디자이너",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50473197",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50473197"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50255664",
+    "site": "잡코리아",
+    "title": "공작기계 서비스 요원 모집(경력,신입)",
+    "company": "CNC TEK",
+    "group": "",
+    "location": "경남 창원시",
+    "career": "신입·경력2년↑",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "기계·기계설비, 기계엔지니어, 설비엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50255664",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50255664"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50543586",
+    "site": "잡코리아",
+    "title": "(주)동아HI 설계기술부(크레인 설계) 신입,경력직 채용공고",
+    "company": "㈜동아HI",
+    "group": "",
+    "location": "경남 창원시",
+    "career": "신입·경력5년↑",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "기계·기계설비, 기계엔지니어, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50543586",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50543586"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50355948",
+    "site": "잡코리아",
+    "title": "[서울]건축자재 영업, 유통영업, 설계영업 - 경력/신입사원 모집",
+    "company": "㈜로자",
+    "group": "",
+    "location": "서울 강남구",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "금속·재료·자재, 제품영업, 법인영업, 영업관리",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50355948",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50355948"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50504013",
+    "site": "잡코리아",
+    "title": "2026년 12월 사무직군 수시채용",
+    "company": "㈜코미코",
+    "group": "",
+    "location": "경기 안성시 외 1",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "반도체·디스플레이·광학, 총무, 회계담당자, 제품영업",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50504013",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50504013"
+      }
+    ],
+    "kind": "중견기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50316285",
+    "site": "잡코리아",
+    "title": "설비설계(기계,소방) 서울 신입 및 경력 채용-정규직",
+    "company": "㈜수양엔지니어링",
+    "group": "",
+    "location": "서울 강남구",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "건축·설비·환경, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50316285",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50316285"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50438294",
+    "site": "잡코리아",
+    "title": "건축설비설계( REVIT / BIM / AUTOCAD ) 전문가",
+    "company": "도원명엔지니어링",
+    "group": "",
+    "location": "경기 평택시",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 3,200만원~",
+    "deadline": "",
+    "tags": "건축·설비·환경, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50438294",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50438294"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50468018",
+    "site": "잡코리아",
+    "title": "지하철 및 철도 기계설비분야 설계 신입 및 경력 정직원을 구합니다.",
+    "company": "㈜설화엔지니어링",
+    "group": "",
+    "location": "서울 서초구",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "건축·설비·환경, 기계엔지니어, 설계엔지니어, 소방설비",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50468018",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50468018"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50240726",
+    "site": "잡코리아",
+    "title": "건축설비설계 및 소방설계 신입 및 경력사원 모집",
+    "company": "㈜나비환경설비컨설턴트",
+    "group": "",
+    "location": "서울 강남구",
+    "career": "신입·경력3년↑",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "건축·설비·환경, 기계엔지니어, 설계엔지니어, 소방설비",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50240726",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50240726"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50236472",
+    "site": "잡코리아",
+    "title": "[에스엘이엔지]건축설비설계 설계분야 - 신입 및 경력직 채",
+    "company": "㈜에스엘이엔지",
+    "group": "",
+    "location": "인천 부평구",
+    "career": "신입·경력1년↑",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "건축·설비·환경, 설비엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50236472",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50236472"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50334973",
+    "site": "잡코리아",
+    "title": "SK하이닉스프로젝트/HVAC·건축기계설비설계",
+    "company": "㈜에이맵이엔지",
+    "group": "",
+    "location": "서울 구로구",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 3,840~9,600만원",
+    "deadline": "",
+    "tags": "건축·설비·환경, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50334973",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50334973"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50427565",
+    "site": "잡코리아",
+    "title": "건축기계설비설계 신입, 경력직원(3년이상) 채용",
+    "company": "㈜성일이앤씨",
+    "group": "",
+    "location": "서울 성동구",
+    "career": "신입·경력3년↑",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "건축·설비·환경, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50427565",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50427565"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50222717",
+    "site": "잡코리아",
+    "title": "건축설비설계 기계 & 소방기계 신입사원 및 경력사원 모집",
+    "company": "지케이엔지니어링",
+    "group": "",
+    "location": "서울 송파구",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "건축·설비·환경, 설계엔지니어, 설비엔지니어, 소방설비",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50222717",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50222717"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50532211",
+    "site": "잡코리아",
+    "title": "[잠실/수원 근무]건축기계설비설계 신입 및 경력직 모집",
+    "company": "㈜대경기술단",
+    "group": "",
+    "location": "서울 송파구",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "건축·설비·환경, 설계엔지니어, 설비엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50532211",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50532211"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50363184",
+    "site": "잡코리아",
+    "title": "기술부 설계(지열, 설비설계) 신입,경력직 모집",
+    "company": "㈜에너지컨설팅",
+    "group": "",
+    "location": "인천 남동구",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "건축·설비·환경, 건축기사, 시설관리자",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50363184",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50363184"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50493900",
+    "site": "잡코리아",
+    "title": "자동화 설비 설계 엔지니어 채용",
+    "company": "㈜신화정밀",
+    "group": "",
+    "location": "경기 시흥시",
+    "career": "신입·경력1년↑",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 3,600~6,000만원",
+    "deadline": "",
+    "tags": "기계·기계설비, 기계엔지니어, 설계엔지니어, 설비엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50493900",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50493900"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50269486",
+    "site": "잡코리아",
+    "title": "FA자동화설비 기구설계",
+    "company": "화창자동화센터",
+    "group": "",
+    "location": "경기 김포시",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 4,000~7,000만원",
+    "deadline": "",
+    "tags": "기계·기계설비, 구매관리자, 기계엔지니어, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50269486",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50269486"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50388693",
+    "site": "잡코리아",
+    "title": "PCB 자동화 설비 설계 직원 모집",
+    "company": "엠엘케이",
+    "group": "",
+    "location": "경기 안산시",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 3,000~3,500만원",
+    "deadline": "",
+    "tags": "기계·기계설비, 기계엔지니어, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50388693",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50388693"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50330710",
+    "site": "잡코리아",
+    "title": "[설계부] 건축기계설비 설계분야 경력직모집",
+    "company": "㈜세진이앤이",
+    "group": "",
+    "location": "서울 서초구",
+    "career": "신입·경력1년↑",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "건축·설비·환경, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50330710",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50330710"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50410803",
+    "site": "잡코리아",
+    "title": "건축 기계설비 설계 엔지니어 정규직 채용",
+    "company": "㈜명인에스아이엔지니어링",
+    "group": "",
+    "location": "서울 성동구",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 2,800만원~",
+    "deadline": "",
+    "tags": "건축·설비·환경, 설계엔지니어, 설비엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50410803",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50410803"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50417248",
+    "site": "잡코리아",
+    "title": "건축 기계설비 설계 및 소방기계분야 설계 신입 및 경력 모집",
+    "company": "㈜누리기술단",
+    "group": "",
+    "location": "충남 천안시",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "건축·설비·환경, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50417248",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50417248"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50251047",
+    "site": "잡코리아",
+    "title": "[천안] 설비OP·생산·품질ㅣ3조2교대/1인실/가불/통근/기숙사1인/연4200",
+    "company": "㈜에이펙",
+    "group": "",
+    "location": "충남 천안시 외 14",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "반도체·디스플레이·광학, 물류관리자, 설비엔지니어, 생산직종사자",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50251047",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50251047"
+      },
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50251047"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50436675",
+    "site": "잡코리아",
+    "title": "[밀워키 코리아] Job Site Specialist (전라권) 채용 (신입 가능)",
+    "company": "테크트로닉인더스트리즈코리아유한책임회사",
+    "group": "",
+    "location": "전남광주 북구",
+    "career": "신입·경력1년↑",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "건축·설비·환경, 제품영업, 영업관리",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50436675",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50436675"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50320133",
+    "site": "잡코리아",
+    "title": "[린나이 남구대리점] 보일러ㆍ가스기기 설치 및 시공/ AS 정규직 채용",
+    "company": "미소종합가스기기",
+    "group": "",
+    "location": "부산 남구",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "건축·설비·환경, 납품·배송기사",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50320133",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50320133"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50495945",
+    "site": "잡코리아",
+    "title": "[음성] 1인기숙사 중견반도체 제조/생산/ 정규직 사원모집/연4800",
+    "company": "엠에스솔루션",
+    "group": "",
+    "location": "충북 음성군 외 9",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 4,800~5,000만원",
+    "deadline": "",
+    "tags": "반도체·디스플레이·광학, 반도체엔지니어, 생산직종사자, 품질관리자",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50495945",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50495945"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50330561",
+    "site": "잡코리아",
+    "title": "[용인/이천] 삼성 1차 중견반도체 생산/장비기술팀 정규직 사원모집",
+    "company": "엠에스솔루션",
+    "group": "",
+    "location": "경기 용인시 외 11",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 4,400~4,800만원",
+    "deadline": "",
+    "tags": "반도체·디스플레이·광학, 반도체엔지니어, 생산직종사자, 품질관리자",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50330561",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50330561"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50462976",
+    "site": "잡코리아",
+    "title": "[음성] 하이닉스1차 중견반도체 제조팀 정규직 사원모집 /1인실제공",
+    "company": "엠에스솔루션",
+    "group": "",
+    "location": "충북 음성군 외 11",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 4,800~5,000만원",
+    "deadline": "",
+    "tags": "반도체·디스플레이·광학, 반도체엔지니어, 생산직종사자, 품질관리자",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50462976",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50462976"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50460944",
+    "site": "잡코리아",
+    "title": "[진천/청주] 1인실제공 중견반도체 제조/생산/품질팀 정규직 사원모집",
+    "company": "엠에스솔루션",
+    "group": "",
+    "location": "충북 진천군 외 10",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 4,600~5,000만원",
+    "deadline": "",
+    "tags": "반도체·디스플레이·광학, 반도체엔지니어, 생산직종사자, 품질관리자",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50460944",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50460944"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50245734",
+    "site": "잡코리아",
+    "title": "[용인/이천] 삼성 1차협력 중견반도체 생산/장비기술팀 정규직 사원모집",
+    "company": "엠에스솔루션",
+    "group": "",
+    "location": "경기 용인시 외 11",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 4,400~4,800만원",
+    "deadline": "",
+    "tags": "반도체·디스플레이·광학, 반도체엔지니어, 생산직종사자, 품질관리자",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50245734",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50245734"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50330133",
+    "site": "잡코리아",
+    "title": "[진천/청주] 1인기숙사/sk1차 중견반도체 제조/생산/장비 정규직 사원모집",
+    "company": "엠에스솔루션",
+    "group": "",
+    "location": "충북 진천군 외 11",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 4,600~5,000만원",
+    "deadline": "",
+    "tags": "반도체·디스플레이·광학, 반도체엔지니어, 생산직종사자, 품질관리자",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50330133",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50330133"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50211926",
+    "site": "잡코리아",
+    "title": "[용인/이천]대기업 1차 중견반도체 생산/장비기술팀 정규직 사원모집",
+    "company": "엠에스솔루션",
+    "group": "",
+    "location": "경기 용인시 외 11",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 4,400~4,800만원",
+    "deadline": "",
+    "tags": "반도체·디스플레이·광학, 반도체엔지니어, 생산직종사자, 품질관리자",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50211926",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50211926"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50246346",
+    "site": "잡코리아",
+    "title": "[진천/청주] 1인기숙사/하이닉스1차 중견반도체 제조/장비기술팀 사원 모집",
+    "company": "엠에스솔루션",
+    "group": "",
+    "location": "충북 진천군 외 11",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 4,600~5,000만원",
+    "deadline": "",
+    "tags": "반도체·디스플레이·광학, 반도체엔지니어, 생산직종사자, 품질관리자",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50246346",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50246346"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50211711",
+    "site": "잡코리아",
+    "title": "[천안] 중견반도체 제조/생산/설비 정규직 사원모집 [기숙사,통근버스]",
+    "company": "엠에스솔루션",
+    "group": "",
+    "location": "충남 천안시 외 11",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 4,300~4,500만원",
+    "deadline": "",
+    "tags": "반도체·디스플레이·광학, 반도체엔지니어, 생산직종사자, 품질관리자",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50211711",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50211711"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50211847",
+    "site": "잡코리아",
+    "title": "[음성] 중견반도체 신규셋업라인 생산/제조 조장&관리자급 정규직 사원모집",
+    "company": "엠에스솔루션",
+    "group": "",
+    "location": "충북 음성군 외 11",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 4,800~5,000만원",
+    "deadline": "",
+    "tags": "반도체·디스플레이·광학, 반도체엔지니어, 생산직종사자, 품질관리자",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50211847",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50211847"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50203772",
+    "site": "잡코리아",
+    "title": "[용인/이천]대기업 1차 중견반도체 생산/제조/품질팀 정규직 사원모집",
+    "company": "엠에스솔루션",
+    "group": "",
+    "location": "경기 용인시 외 9",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 4,400~4,600만원",
+    "deadline": "",
+    "tags": "반도체·디스플레이·광학, 반도체엔지니어, 생산직종사자, 품질관리자",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50203772",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50203772"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50232589",
+    "site": "잡코리아",
+    "title": "소방시설 관리업체 정규직 직원을 모집합니다",
+    "company": "EQ포스텍",
+    "group": "",
+    "location": "경남 창원시",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "건축·설비·환경, 안전관리자",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50232589",
+    "alts": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50232589"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
     "id": "ic2612080001376",
     "site": "인크루트",
     "title": "기계설계 모집",
@@ -19414,16 +23580,12 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612080001376",
     "alts": [
       {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612080001376",
-        "site": "인크루트"
+        "site": "인크루트",
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612080001376"
       },
       {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612080001376",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612080001376",
-        "site": "인크루트"
+        "site": "인크루트",
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612080001376"
       }
     ],
     "kind": "중소기업",
@@ -19448,16 +23610,12 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002661",
     "alts": [
       {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002661",
-        "site": "인크루트"
+        "site": "인크루트",
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002661"
       },
       {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002661",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002661",
-        "site": "인크루트"
+        "site": "인크루트",
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002661"
       }
     ],
     "kind": "중소기업",
@@ -19482,24 +23640,12 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003327",
     "alts": [
       {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003327",
-        "site": "인크루트"
+        "site": "인크루트",
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003327"
       },
       {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003327",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003327",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003327",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003327",
-        "site": "인크루트"
+        "site": "인크루트",
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003327"
       }
     ],
     "kind": "중소기업",
@@ -19524,8 +23670,8 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612110001717",
     "alts": [
       {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612110001717",
-        "site": "인크루트"
+        "site": "인크루트",
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612110001717"
       }
     ],
     "kind": "미확인",
@@ -19550,24 +23696,8 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040001571",
     "alts": [
       {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040001571",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040001571",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040001571",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040001571",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040001571",
-        "site": "인크루트"
+        "site": "인크루트",
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040001571"
       }
     ],
     "kind": "중소기업",
@@ -19592,8 +23722,8 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140003970",
     "alts": [
       {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140003970",
-        "site": "인크루트"
+        "site": "인크루트",
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140003970"
       }
     ],
     "kind": "미확인",
@@ -19618,20 +23748,8 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002978",
     "alts": [
       {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002978",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002978",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002978",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002978",
-        "site": "인크루트"
+        "site": "인크루트",
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002978"
       }
     ],
     "kind": "미확인",
@@ -19656,8 +23774,8 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040001607",
     "alts": [
       {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040001607",
-        "site": "인크루트"
+        "site": "인크루트",
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040001607"
       }
     ],
     "kind": "중소기업",
@@ -19682,45 +23800,15 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001294",
     "alts": [
       {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001294",
-        "site": "인크루트"
+        "site": "인크루트",
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001294"
       },
       {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001294",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001294",
-        "site": "인크루트"
+        "site": "인크루트",
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001294"
       }
     ],
     "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612150003936",
-    "site": "인크루트",
-    "title": "기계설계 기술자 모집",
-    "company": "케이원텍",
-    "group": "",
-    "location": "경남 창원시 성산구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~12.30 (수)",
-    "tags": "기계엔지니어",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150003936",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150003936",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "중소기업",
     "duty": [],
     "req": [],
     "pref": [],
@@ -19742,8 +23830,8 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070002251",
     "alts": [
       {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070002251",
-        "site": "인크루트"
+        "site": "인크루트",
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070002251"
       }
     ],
     "kind": "중소기업",
@@ -19768,8 +23856,8 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612110000337",
     "alts": [
       {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612110000337",
-        "site": "인크루트"
+        "site": "인크루트",
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612110000337"
       }
     ],
     "kind": "미확인",
@@ -19794,12 +23882,8 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002516",
     "alts": [
       {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002516",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002516",
-        "site": "인크루트"
+        "site": "인크루트",
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002516"
       }
     ],
     "kind": "미확인",
@@ -19824,12 +23908,8 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612090001592",
     "alts": [
       {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612090001592",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612090001592",
-        "site": "인크루트"
+        "site": "인크루트",
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612090001592"
       }
     ],
     "kind": "중소기업",
@@ -19854,12 +23934,8 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040001179",
     "alts": [
       {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040001179",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040001179",
-        "site": "인크루트"
+        "site": "인크루트",
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040001179"
       }
     ],
     "kind": "미확인",
@@ -19884,12 +23960,8 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040001304",
     "alts": [
       {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040001304",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040001304",
-        "site": "인크루트"
+        "site": "인크루트",
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040001304"
       }
     ],
     "kind": "미확인",
@@ -19914,12 +23986,8 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611250000907",
     "alts": [
       {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611250000907",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611250000907",
-        "site": "인크루트"
+        "site": "인크루트",
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611250000907"
       }
     ],
     "kind": "중소기업",
@@ -19944,8 +24012,8 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612100000346",
     "alts": [
       {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612100000346",
-        "site": "인크루트"
+        "site": "인크루트",
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612100000346"
       }
     ],
     "kind": "중소기업",
@@ -19955,1306 +24023,196 @@ const JOBS = [
     "cond": []
   },
   {
-    "id": "ic2611270000952",
-    "site": "인크루트",
-    "title": "기구설계 신입/경력 채용",
-    "company": "",
+    "id": "al308057",
+    "site": "잡알리오",
+    "title": "2026년 하반기 정규직(연구직, 기술직, 행정직) 및 무기계약직(관리원) 공개채용",
+    "company": "선박해양플랜트연구소",
     "group": "",
-    "location": "충남 아산시",
-    "career": "신입/경력(3~10년)",
-    "edu": "고졸↑",
-    "type": "정규직 외",
-    "pay": "",
-    "deadline": "~12.27 (일)",
-    "tags": "기계엔지니어",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611270000952",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611270000952",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611270000952",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611270000952",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2611130000025",
-    "site": "인크루트",
-    "title": "Mechanical Engineer(기구시스템설계)",
-    "company": "",
-    "group": "",
-    "location": "서울 중구",
-    "career": "경력무관",
-    "edu": "석사↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "기계엔지니어, 전자·반도체, 건축·공간디자인",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611130000025",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611130000025",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611130000025",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611130000025",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612170002743",
-    "site": "인크루트",
-    "title": "제품설계(외관 디자인· 기구설계 ) 정규직 모집",
-    "company": "",
-    "group": "",
-    "location": "서울 금천구 외",
-    "career": "경력무관",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "기계엔지니어",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170002743",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170002743",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170002743",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170002743",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612160002226",
-    "site": "인크루트",
-    "title": "자동화설비 기구설계 모집공고",
-    "company": "로드에프에이 주식회사",
-    "group": "",
-    "location": "경북 구미시",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~12.30 (수)",
-    "tags": "기계엔지니어",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002226",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002226",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002226",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002226",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002226",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002226",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002226",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612150000880",
-    "site": "인크루트",
-    "title": "기구설계 직군(신입~선임/과장) 채용 모집",
-    "company": "",
-    "group": "",
-    "location": "대전 서구",
-    "career": "신입/경력(1~15년)",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~12.28 (월)",
-    "tags": "기계엔지니어, 전자·반도체",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150000880",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150000880",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150000880",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150000880",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2611230000564",
-    "site": "인크루트",
-    "title": "신입/경력 반도체장비 기계, 기구설계 정규직 채용",
-    "company": "",
-    "group": "",
-    "location": "충남 천안시 서북구",
-    "career": "신입/경력(2~5년)",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~12.23 (수)",
-    "tags": "전자·반도체",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611230000564",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611230000564",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611230000564",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612160000510",
-    "site": "인크루트",
-    "title": "기업부설연구소( 기구설계 ) 직원 모집.",
-    "company": "(주)원앤유엔씨테크",
-    "group": "",
-    "location": "경기 화성시 효행구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "계약직",
-    "pay": "",
-    "deadline": "~01.20 (수)",
-    "tags": "연구개발·R&D",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160000510",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160000510",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160000510",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160000510",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612070000442",
-    "site": "인크루트",
-    "title": "[일자리매칭플랫폼] [(주)S-TECH] 설계팀 기구설계 채용 (신입)",
-    "company": "(주)S-Tech",
-    "group": "",
-    "location": "대구 외",
+    "location": "대전 외 4",
     "career": "신입",
-    "edu": "초대졸",
-    "type": "정규직",
+    "edu": "대졸(4년),석사,박사",
+    "type": "무기계약직 외 1",
     "pay": "",
-    "deadline": "~01.07 (목)",
-    "tags": "전자·반도체, 기계엔지니어",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000442",
+    "deadline": "~ 12/28",
+    "tags": "공공기관 · NCS 기계",
+    "url": "https://job.alio.go.kr/recruitview.do?idx=308057",
+    "duty": [
+      "NCS/분야: 사업관리,경영.회계.사무,건설,기계,전기.전자,정보통신,연구",
+      "NCS/분야: 행정직,사무직,연구직,기술직"
+    ],
+    "req": [
+      "º 연구소 「인사규정」 제9조(직원의 정년)에 따라 61세 이하인 자",
+      "º 법률에 의하여 공민권이 정지 또는 박탈되지 아니한 자(국적 제한 없음)",
+      "º 「국가공무원법」 제33조(결격사유) 각 호에 해당되지 아니한 자 및 해외여행에 결격사유가 없는 자",
+      "º 병역의무대상자의 경우 채용공고 마감일 기준 병역필 또는 면제자",
+      "- 단, 전문연구요원으로 18개월 이상 복무하여 전직이 가능한 자도 지원 가능(신규편입자 지원 불가)",
+      "º 「부패방지 및 국민권익위원회의 설치와 운영에 관한 법률」 제82조에 따른 비위면직자 등",
+      "º 취업제한 대상자에 해당되지 아니한 자",
+      "º 직근 5년 이내 타 공공기관에서 부정한 방법으로 채용된 사실이 적발되어 채용이 취소된 사실이 없는 자",
+      "º 기타 연구소 인사규정상 임용에 결격사유가 없는 자",
+      "º 임용예정일부터 해당 근무지에서 전일제 정상근무가 가능한 자",
+      "º 2027.2월 학위 취득 예정자인 경우 해당 학위를 최종학력으로 인정(단, 학위 취득 예정증명서 제출 시 인정)",
+      "º 채용공고 제26-08호~제26-11호간 직종·직무별 중복지원 불가(중복지원 시 탈락 처리)",
+      "※ 채용분야별 응시자격, 결격사유, 전형절차/방법, 우대내용 등의 세부사항은 공고문 참조"
+    ],
+    "pref": [
+      "국가유공자(취업지원대상자), 장애인 등(세부사항 공고문 참조)"
+    ],
+    "cond": [
+      "채용구분: 신입+경력",
+      "고용형태: 무기계약직,정규직",
+      "근무지: 대전,부산,울산,경남,전남광주",
+      "채용인원: 15명"
+    ],
     "alts": [
       {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000442",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000442",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000442",
-        "site": "인크루트"
+        "site": "잡알리오",
+        "url": "https://job.alio.go.kr/recruitview.do?idx=308057"
       }
     ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
+    "kind": "공기업"
   },
   {
-    "id": "ic2612150003811",
-    "site": "인크루트",
-    "title": "CAD ( 설계 ) 직원 모집",
-    "company": "(주)유성정밀",
+    "id": "al308024",
+    "site": "잡알리오",
+    "title": "한국수목원정원관리원 2026년 제4차 신규직원 채용 공고",
+    "company": "한국수목원정원관리원",
     "group": "",
-    "location": "부산 사상구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "기계엔지니어",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150003811",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150003811",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150003811",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150003811",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2611270001762",
-    "site": "인크루트",
-    "title": "환경/산업설비 설계 업무( 설계 및 CAD )",
-    "company": "",
-    "group": "",
-    "location": "경기 고양시 덕양구",
-    "career": "경력무관",
-    "edu": "고졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~12.27 (일)",
-    "tags": "전기·소방·설비, 건축·인테리어, 기계·금속기능",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611270001762",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611270001762",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611270001762",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611270001762",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611270001762",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611270001762",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611270001762",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612070004461",
-    "site": "인크루트",
-    "title": "CAD 설계 구인합니다",
-    "company": "(주)가온테크",
-    "group": "",
-    "location": "경기 양주시",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~01.06 (수)",
-    "tags": "기계엔지니어",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070004461",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070004461",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070004461",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070004461",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612100002123",
-    "site": "인크루트",
-    "title": "PCB 설계 CAD ,CAM 설계 원을 구합니다.",
-    "company": "주식회사 동우전자",
-    "group": "",
-    "location": "인천 검단구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "전기·소방·설비",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612100002123",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612100002123",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612100002123",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612100002123",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612180001966",
-    "site": "인크루트",
-    "title": "NCT,레이저 설계 · CAD ·CAM( CAD /Auto Cad ) 채용",
-    "company": "선경산업",
-    "group": "",
-    "location": "인천 계양구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "계약직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "건축·공간디자인",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001966",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001966",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001966",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001966",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612100003124",
-    "site": "인크루트",
-    "title": "캐드( CAD ,3D) 설계 원 모집 (경력,나이 무관)",
-    "company": "(주)삼익브리즈",
-    "group": "",
-    "location": "충남 아산시",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "23시 마감",
-    "tags": "건축·공간디자인",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612100003124",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612100003124",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612100003124",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612100003124",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612030000865",
-    "site": "인크루트",
-    "title": "설계 (캐드) 담당자 모집",
-    "company": "(주)유명사",
-    "group": "",
-    "location": "전북 김제시",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~01.03 (일)",
-    "tags": "기계엔지니어",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612030000865",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612030000865",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612030000865",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612030000865",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612070004647",
-    "site": "인크루트",
-    "title": "전기 설계 직( CAD ) 직원 채용",
-    "company": "신호ENG",
-    "group": "",
-    "location": "강원 강릉시",
-    "career": "경력무관",
-    "edu": "초대졸",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "전기·소방·설비",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070004647",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070004647",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070004647",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070004647",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612070001945",
-    "site": "인크루트",
-    "title": "[신입] 판금 설계 . 오토캐드. 전개",
-    "company": "(주)신안스텐",
-    "group": "",
-    "location": "경기 시흥시",
+    "location": "강원 외 4",
     "career": "신입",
-    "edu": "고졸",
-    "type": "정규직",
+    "edu": "학력무관,고졸,석사",
+    "type": "무기계약직 외 1",
     "pay": "",
-    "deadline": "채용시",
-    "tags": "기계엔지니어",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070001945",
+    "deadline": "~ 12/28",
+    "tags": "공공기관 · NCS 기계",
+    "url": "https://job.alio.go.kr/recruitview.do?idx=308024",
+    "duty": [
+      "NCS/분야: 사업관리,경영.회계.사무,교육.자연.사회과학,법률.경찰.소방.교도.국방,보건.의료,문화.예술.디자인.방송,운전.운송,경비.청소,건설,기계,전기.전자,정보통신,환경.에너지.안전,농림어업",
+      "NCS/분야: 일반직,공무직"
+    ],
+    "req": [
+      "(일반직)",
+      "- 3급 : 1. 정부, 공공기관, 사기업 등에서 채용예정 직무 관련 7년 이상 경력이 있는 자",
+      "2. 채용직무별 필수자격 사항을 충족하는 자",
+      "(일반직, 전시직)",
+      "- 4급 : 1. 정부, 공공기관, 사기업 등에서 채용예정 직무 관련 3년 이상 경력이 있는 자",
+      "2. 채용직무별 필수자격 사항을 충족하는 자",
+      "(일반직, 전시직)",
+      "- 5급가 : 채용예정 직무를 수행할 수 있다고 인정되는 자(채용직무별 필수자격 및 우대사항 참조)",
+      "- 5급나 : 공고시작일 기준 최종 학력이 고등학교 졸업(예정)자 중에서 대학에 진학한 적이 없고 학교장 추천을 받은 자",
+      "(전문직)",
+      "- 5급가 : 채용예정 직무 분야와 관련하여 석사학위 이상 취득자",
+      "(공무직)",
+      "- 채용예정 직무를 수행할 수 있다고 인정되는 자(채용직무별 필수자격 및 우대사항 참조)",
+      "※ 보다 자세한 사항은 첨부된 채용공고문 참조"
+    ],
+    "pref": [
+      "취업지원대상자, 장애인 및 취업보호대상자, 정부권장정책(국민기초생활수급자, 차상위계층, 한부모가족 세대주, 북한이탈주민 보호대상자, 다문화가족의 자녀, 경력단절여성, 자립준비청년 등), 한국사능력검정시험 3급 이상 취득자 등(* 보다 자세한 사항은 첨부파일의 채용공고문 참조)"
+    ],
+    "cond": [
+      "채용구분: 신입+경력",
+      "고용형태: 무기계약직,정규직",
+      "근무지: 강원,경북,전북,세종,전남광주",
+      "채용인원: 60명"
+    ],
     "alts": [
       {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070001945",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070001945",
-        "site": "인크루트"
+        "site": "잡알리오",
+        "url": "https://job.alio.go.kr/recruitview.do?idx=308024"
       }
     ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
+    "kind": "공기업"
   },
   {
-    "id": "ic2612170003330",
-    "site": "인크루트",
-    "title": "전기 설계 , 캐드",
-    "company": "청호전기주식회사",
+    "id": "al308016",
+    "site": "잡알리오",
+    "title": "채용형 인턴 채용공고(주택관리공단 대전충남지사)",
+    "company": "주택관리공단(주)",
     "group": "",
-    "location": "부산 강서구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~02.16 (화)",
-    "tags": "전기·소방·설비",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170003330",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170003330",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170003330",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170003330",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612040001742",
-    "site": "인크루트",
-    "title": "제품 설계 ( CAD ) 담당자 모집(신입)",
-    "company": "주식회사 성산글로팩",
-    "group": "",
-    "location": "경남 창원시 성산구",
+    "location": "대전 외 1",
     "career": "신입",
     "edu": "학력무관",
-    "type": "정규직",
+    "type": "청년인턴(채용형)",
     "pay": "",
-    "deadline": "채용시",
-    "tags": "기계엔지니어",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040001742",
+    "deadline": "~ 12/18",
+    "tags": "공공기관 · NCS 기계",
+    "url": "https://job.alio.go.kr/recruitview.do?idx=308016",
+    "duty": [
+      "NCS/분야: 건설,기계,전기.전자,환경.에너지.안전",
+      "NCS/분야: 기술직"
+    ],
+    "req": [
+      "○ 응시자격",
+      "· 학력, 어학, 성별, 연령 : 제한없음",
+      "· 병역 : ?병역법? 제76조에서 정한 병역의무 불이행 사실이 없는 자",
+      "* 단, 최종 합격자 발표일까지 전역예정자로서 전형절차에 응시 가능자 지원 가능",
+      "· 기타 : 공단 직원채용 결격사유에 해당되지 않는 자"
+    ],
+    "pref": [
+      "장애인,국민기초생활보장 수급자, 공동주택관리 기술업무 수행에 필요한 자격증 소지자"
+    ],
+    "cond": [
+      "채용구분: 신입+경력",
+      "고용형태: 청년인턴(채용형)",
+      "근무지: 대전,충남",
+      "채용인원: 3명"
+    ],
     "alts": [
       {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040001742",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040001742",
-        "site": "인크루트"
+        "site": "잡알리오",
+        "url": "https://job.alio.go.kr/recruitview.do?idx=308016"
       }
     ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
+    "kind": "공기업"
   },
   {
-    "id": "ic2612030000762",
-    "site": "인크루트",
-    "title": "CAD 기계 설계 정규직 모집합니다.",
-    "company": "(주)현민",
+    "id": "al307950",
+    "site": "잡알리오",
+    "title": "㈜강원랜드 2026년 2차 신입직 채용 공고",
+    "company": "(주)강원랜드",
     "group": "",
-    "location": "인천 남동구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~12.31 (목)",
-    "tags": "기계엔지니어",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612030000762",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612030000762",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612070001371",
-    "site": "인크루트",
-    "title": "금형 설계 캐드원 모집",
-    "company": "화인몰드",
-    "group": "",
-    "location": "경남 김해시",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~01.15 (금)",
-    "tags": "기계엔지니어",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070001371",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070001371",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070001371",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612180002001",
-    "site": "인크루트",
-    "title": "[생산 설계 팀] [캐드/사무직] 소화분기배관 CAD 설계 정규직 채용 [당진]",
-    "company": "제이디피엠씨(주)",
-    "group": "",
-    "location": "충남 당진시",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "기계엔지니어",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180002001",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180002001",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180002001",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612040001615",
-    "site": "인크루트",
-    "title": "건축 설비설계 직 모집",
-    "company": "(주)새터이엔지",
-    "group": "",
-    "location": "전남광주 북구",
+    "location": "강원",
     "career": "신입",
     "edu": "학력무관",
-    "type": "정규직",
+    "type": "청년인턴(채용형)",
     "pay": "",
-    "deadline": "채용시",
-    "tags": "건축·인테리어",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040001615",
+    "deadline": "~ 12/23",
+    "tags": "공공기관 · NCS 기계",
+    "url": "https://job.alio.go.kr/recruitview.do?idx=307950",
+    "duty": [
+      "NCS/분야: 사업관리,경영.회계.사무,금융.보험,이용.숙박.여행.오락.스포츠,음식서비스,기계,식품가공",
+      "NCS/분야: 일반직"
+    ],
+    "req": [
+      "- 연령, 학력(신입직) 제한 없음(단, 강원랜드 정년에 의거 만 60세 미만인 자)",
+      "- 병역필 또는 면제자(‘27. 3. 2. 이전 전역 가능한 자 포함)",
+      "- 병역법 제76조에서 정한 병역의무 불이행 사실이 없는 자",
+      "- 채용분야 중복지원은 불가함(중복지원 시 불합격 처리)",
+      "- 지정된 입사일로부터 즉시 근무 가능한 자",
+      "※ 관광진흥법 제28조에 의거 카지노 딜러 분야에 한하여 ’27. 3. 2. 기준 청소년(청소년 보호법상 만 19세 미만)에 해당하는 경우 지원 불가",
+      "- 강원랜드 인사규정 상 채용 결격사유에 해당되지 않는 자(채용 결격사유 참조)",
+      "- 카지노 딜러 분야 지원자는 색맹, 색약 지원불가",
+      "※ 안경, 렌즈 등 보조기구를 통해 교정 가능한 자 지원 가능",
+      "- 근무지: 강원특별자치도 정선군 하이원리조트",
+      "- 자격요건과 관련한 기간은 공고마감일을 기준으로 산정",
+      "- 경력기재 시 추후 증빙 가능한 경력만을 기재하여야 하며, 증빙 불가 시 허위사실 기재로 간주하여 합격을 취소할 수 있으며, 향후 5년간 입사지원이 불가할 수 있으니 이점 각별히 유념하시고 자격요건 충족 여부를 사전에 필히 확인하여 주시기 바랍니다."
+    ],
+    "pref": [
+      "취업지원대상자, 장애인, 저소득층, 한부모가족, 북한이탈주민, 다문화가족, 자립준비청년, 외국어우수자, 체험형인턴 수료자"
+    ],
+    "cond": [
+      "채용구분: 신입",
+      "고용형태: 청년인턴(채용형)",
+      "근무지: 강원",
+      "채용인원: 50명"
+    ],
     "alts": [
       {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040001615",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040001615",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040001615",
-        "site": "인크루트"
+        "site": "잡알리오",
+        "url": "https://job.alio.go.kr/recruitview.do?idx=307950"
       }
     ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612070004923",
-    "site": "인크루트",
-    "title": "설비 설계직 직원 채용",
-    "company": "신호ENG",
-    "group": "",
-    "location": "강원 강릉시",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "건축·인테리어",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070004923",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070004923",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070004923",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070004923",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612080002499",
-    "site": "인크루트",
-    "title": "(성남) 공조설비 시스템에어컨 설비 설계 사원 모집",
-    "company": "(주)오션엔지니어링",
-    "group": "",
-    "location": "경기 성남시 분당구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~12.31 (목)",
-    "tags": "건축·공간디자인",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612080002499",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612080002499",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612080002499",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612080002499",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612140002051",
-    "site": "인크루트",
-    "title": "기계설비(공정) 설계직 모집",
-    "company": "(주)플러스이엔씨",
-    "group": "",
-    "location": "경기 평택시",
-    "career": "신입",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~01.15 (금)",
-    "tags": "건축·인테리어",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140002051",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140002051",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140002051",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140002051",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612140000114",
-    "site": "인크루트",
-    "title": "건축 기계설비 설계 엔지니어 정규직 채용",
-    "company": "",
-    "group": "",
-    "location": "서울 성동구",
-    "career": "경력무관",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "건축·인테리어, 전기·소방·설비",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140000114",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140000114",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140000114",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140000114",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2611180002331",
-    "site": "인크루트",
-    "title": "기계설계, 설비공사 신입/경력 채용",
-    "company": "",
-    "group": "",
-    "location": "울산",
-    "career": "신입/경력(2~6년)",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "23시 마감",
-    "tags": "기계엔지니어, 전기·소방·설비",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611180002331",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611180002331",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611180002331",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611180002331",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612150001364",
-    "site": "인크루트",
-    "title": "트랜스퍼 자동화 설비 설계 신입 모집",
-    "company": "(주)에이에스씨",
-    "group": "",
-    "location": "경북 구미시",
-    "career": "신입",
-    "edu": "학력무관",
-    "type": "계약직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "건축·공간디자인",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150001364",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150001364",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150001364",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150001364",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "대기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612140000129",
-    "site": "인크루트",
-    "title": "건축전기설비 설계분야 신입 및 경력직을 모십니다",
-    "company": "",
-    "group": "",
-    "location": "서울 성동구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "전기·소방·설비",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140000129",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140000129",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2611190001938",
-    "site": "인크루트",
-    "title": "환경플랜트 대기방지설비 및 공정설계 엔지니어 채용 모집 (청주)",
-    "company": "",
-    "group": "",
-    "location": "충북 외",
-    "career": "경력무관",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~12.19 (토)",
-    "tags": "기계엔지니어, 전기·소방·설비, 시설·환경·안전",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611190001938",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611190001938",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612160003019",
-    "site": "인크루트",
-    "title": "[현대1차협력] 대기환경설비 - 설계팀 채용",
-    "company": "",
-    "group": "",
-    "location": "울산 남구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "상시",
-    "tags": "생산관리, 기계·금속기능, 시설·환경·안전",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003019",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003019",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003019",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612160001956",
-    "site": "인크루트",
-    "title": "(주)건국엔지니어링 설비설계 신입/경력직 채용합니다.",
-    "company": "(주)건국엔지니어링",
-    "group": "",
-    "location": "대전 서구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "건축·인테리어",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160001956",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160001956",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160001956",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612110001826",
-    "site": "인크루트",
-    "title": "[신입] 반도체 · LCD 검사 및 자동화설비 기계 설계 모집",
-    "company": "",
-    "group": "",
-    "location": "경기 오산시",
-    "career": "신입",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~01.10 (일)",
-    "tags": "기계엔지니어",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612110001826",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612110001826",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612040000724",
-    "site": "인크루트",
-    "title": "롯데백화점 부산 본점 설비 주임 모집합니다.-기계설비유지관리자(특급)?선임",
-    "company": "주식회사 휴:콥",
-    "group": "",
-    "location": "부산 부산진구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~12.20 (일)",
-    "tags": "설치·정비·A/S",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040000724",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040000724",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612090000636",
-    "site": "인크루트",
-    "title": "롯데백화점 부산 본점 설비 기사 모집합니다.",
-    "company": "주식회사 휴:콥",
-    "group": "",
-    "location": "부산 부산진구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "계약직",
-    "pay": "",
-    "deadline": "~12.23 (수)",
-    "tags": "설치·정비·A/S, 기계·금속기능",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612090000636",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612090000636",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612140004367",
-    "site": "인크루트",
-    "title": "리마크빌 부산 역 기계설비유지관리자(교대) 모집",
-    "company": "케이에프앤에스주식회사",
-    "group": "",
-    "location": "부산 동구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "계약직",
-    "pay": "",
-    "deadline": "~12.28 (월)",
-    "tags": "설치·정비·A/S",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140004367",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140004367",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612150002147",
-    "site": "인크루트",
-    "title": "부산 현대해상 보험설계사 모집 /신입경력환영",
-    "company": "",
-    "group": "",
-    "location": "부산 연제구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "프리랜서",
-    "pay": "",
-    "deadline": "~01.13 (수)",
-    "tags": "금융·보험영업, 보험·심사·추심",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002147",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002147",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612150000229",
-    "site": "인크루트",
-    "title": "영진에셋 [ 부산 권 사업단] 보험 설계지원 및 보험 총무사무원 경력자 채용공고",
-    "company": "",
-    "group": "",
-    "location": "부산",
-    "career": "경력무관",
-    "edu": "고졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~01.14 (목)",
-    "tags": "보험·심사·추심, 총무·법무·특허, 사무담당자",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150000229",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150000229",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612100002772",
-    "site": "인크루트",
-    "title": "평택 건축설비 설계보조 신입 채용(숙소지원)",
-    "company": "",
-    "group": "",
-    "location": "경기 평택시",
-    "career": "신입",
-    "edu": "학력무관",
-    "type": "정규직 외",
-    "pay": "",
-    "deadline": "~01.09 (토)",
-    "tags": "사무담당자",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612100002772",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612100002772",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612180000648",
-    "site": "인크루트",
-    "title": "[건축시스템 토탈솔루션]건축 설비 설계/대리-과장급",
-    "company": "",
-    "group": "",
-    "location": "서울 외",
-    "career": "신입/경력(2년↑)",
-    "edu": "대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "건축·인테리어, 건축·공간디자인",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180000648",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180000648",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
+    "kind": "공기업"
   }
 ];
-const UPDATED = "2026-12-18 07:57";
+const UPDATED = "2026-12-18 09:10";
