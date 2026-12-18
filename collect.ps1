@@ -26,8 +26,8 @@ function Collect-Saramin {
   $queries = @()
   foreach ($k in $kws) { $queries += ,@($k, "1"); $queries += ,@("$k 인턴", "") }
   foreach ($q in $queries) {
-    for ($p = 1; $p -le 2; $p++) {
-      $u = "https://www.saramin.co.kr/zf_user/search/recruit?searchword=$([uri]::EscapeDataString($q[0]))&loc_mcd=106000,110000&recruitPageCount=40&recruitPage=$p"
+    for ($p = 1; $p -le 3; $p++) {
+      $u = "https://www.saramin.co.kr/zf_user/search/recruit?searchword=$([uri]::EscapeDataString($q[0]))&recruitPageCount=40&recruitPage=$p"
       if ($q[1]) { $u += "&exp_cd=$($q[1])" }
       Write-Host "사람인: $($q[0]) p$p"
       $html = Get-Html $u "utf8"
@@ -58,9 +58,9 @@ function Collect-Saramin {
 function Collect-JobKorea {
   $regionRx = '^(서울|경기|인천|부산|대구|광주|대전|울산|세종|강원|충북|충남|전북|전남|경북|경남|제주|전국|전남광주|대구경북|충청)'
   foreach ($k in $kws) {
-    foreach ($reg in @("부산", "경남")) {
-      for ($p = 1; $p -le 2; $p++) {
-        $u = "https://www.jobkorea.co.kr/Search/?stext=$([uri]::EscapeDataString("$k $reg"))&Page_No=$p"
+    foreach ($reg in @("", "부산", "경남")) {
+      for ($p = 1; $p -le $(if ($reg) { 2 } else { 3 }); $p++) {
+        $u = "https://www.jobkorea.co.kr/Search/?stext=$([uri]::EscapeDataString("$k $reg".Trim()))&Page_No=$p"
         Write-Host "잡코리아: $k $reg p$p"
         $html = Get-Html $u "utf8"
         foreach ($part in ($html -split 'data-sentry-component="CardJob"' | Select-Object -Skip 1)) {
@@ -95,8 +95,8 @@ function Collect-JobKorea {
 # ---------- 인크루트 ----------
 function Collect-Incruit {
   foreach ($k in $kws) {
-    foreach ($reg in @("부산", "경남")) {
-      $u = "https://search.incruit.com/list/search.asp?col=job&kw=$([uri]::EscapeDataString("$k $reg"))"
+    foreach ($reg in @("", "부산", "경남")) {
+      $u = "https://search.incruit.com/list/search.asp?col=job&kw=$([uri]::EscapeDataString("$k $reg".Trim()))"
       Write-Host "인크루트: $k $reg"
       $html = Get-Html $u "auto"
       foreach ($b in ($html -split '<ul class="c_row"' | Select-Object -Skip 1)) {
@@ -127,7 +127,8 @@ Write-Host "원본 수집: $($jobs.Count)건"
 # ---------- 필터: 부산/경남 + 신입/인턴/경력무관 ----------
 $kept = New-Object System.Collections.ArrayList
 foreach ($j in $jobs) {
-  if ($j.location -notmatch '^(부산|경남)') { continue }
+  if (-not $j.location) { continue }
+  if (("$($j.title) $($j.tags)") -notmatch '기계|기구|설계|CAD|캐드|설비|제품|SolidWorks|CATIA|3D|엔지니어|금형|도면') { continue }
   $txt = "$($j.career) $($j.type) $($j.title)"
   $isIntern = $txt -match '인턴'
   $okCareer = ($j.career -match '신입|무관') -or $isIntern

@@ -22,7 +22,9 @@ JOBS.forEach(j => {
   j._dl = parseDeadline(j.deadline);
   j._dd = j._dl ? Math.round((j._dl - today) / 864e5) : null;
   j._pay = payNum(j.pay);
-  j._city = (j.location || "").split(" ").slice(0, 2).join(" ");
+  const _t = (j.location || "").split(" ");
+  j._sido = (_t[0] || "").replace(/전체$/, "");
+  j._city = (_t[1] && _t[1] !== "외") ? j._sido + " " + _t[1] : j._sido;
   j._intern = /인턴/.test(j.career + j.title);
   j._career = j._intern ? "인턴" : (/무관/.test(j.career) && !/신입/.test(j.career)) ? "경력무관" : "신입";
   j._sites = (j.alts || [{ site: j.site }]).map(a => a.site);
@@ -39,11 +41,18 @@ const KEYWORDS = {
   "설비/장비": /설비|장비|자동화/, "제품/금형": /제품\s*설계|금형|사출/, "3D": /3D|3\s*차원/i,
   "자격증 우대": /자격증|기사|산업기사/, "조선·자동차": /조선|선박|자동차|차량/,
 };
+function regionOpts() {
+  const cnt = {}; JOBS.forEach(j => { cnt[j._sido] = (cnt[j._sido] || 0) + 1; });
+  const top = ["부산", "경남"];
+  const sidos = Object.keys(cnt).filter(Boolean).sort((a, b) => (top.includes(b) - top.includes(a)) || cnt[b] - cnt[a]);
+  const cities = uniq(j => j._city).filter(c => /^\S+ [가-힣]+$/.test(c)).sort((a, b) => a.localeCompare(b, "ko"));
+  return [...sidos.map(s => s + " 전체"), ...cities];
+}
 const FILTERS = [
   { key: "kind", label: "기업 종류", opts: ["대기업", "중견기업", "중소기업", "공기업", "미확인"], test: (j, s) => s.has(j.kind) },
   { key: "career", label: "경력", opts: ["신입", "인턴", "경력무관"], test: (j, s) => s.has(j._career) },
   { key: "site", label: "사이트", opts: ["사람인", "잡코리아", "인크루트"], test: (j, s) => j._sites.some(x => s.has(x)) },
-  { key: "city", label: "지역", opts: uniq(j => j._city).sort((a, b) => (b.startsWith("부산") - a.startsWith("부산")) || a.localeCompare(b, "ko")), test: (j, s) => s.has(j._city) },
+  { key: "city", label: "지역", opts: regionOpts(), test: (j, s) => s.has(j._sido + " 전체") || s.has(j._city) },
   { key: "edu", label: "학력", opts: uniq(j => j.edu), test: (j, s) => s.has(j.edu) },
   { key: "kw", label: "직무 키워드", opts: Object.keys(KEYWORDS), test: (j, s) => [...s].some(k => KEYWORDS[k].test(j._full)) },
   { key: "status", label: "상태", opts: ["미분류", "관심", "지원함", "제외됨"], test: (j, s) => s.has(statusLabel(j.id)) },
@@ -54,11 +63,13 @@ const optValue = (f, j) => ({ kind: j.kind, career: j._career, city: j._city, ed
 const saved = JSON.parse(localStorage.getItem("filters") || "{}");
 const sel = {};
 FILTERS.forEach(f => sel[f.key] = new Set((saved[f.key] || []).filter(v => f.opts.includes(v))));
+if (!("city" in saved)) ["부산 전체", "경남 전체"].forEach(v => { if (FILTERS.find(f => f.key === "city").opts.includes(v)) sel.city.add(v); });
 const saveSel = () => localStorage.setItem("filters", JSON.stringify(Object.fromEntries(FILTERS.map(f => [f.key, [...sel[f.key]]]))));
 
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
 function countFor(f, v) {
+  if (f.key === "city") return JOBS.filter(j => v.endsWith(" 전체") ? (j._sido + " 전체") === v : j._city === v).length;
   if (f.key === "kw") return JOBS.filter(j => KEYWORDS[v].test(j._full)).length;
   if (f.key === "site") return JOBS.filter(j => j._sites.includes(v)).length;
   return JOBS.filter(j => optValue(f, j) === v).length;
@@ -103,7 +114,7 @@ $("filters").addEventListener("toggle", e => {
 $("favOnly").onclick = () => { favOnly = !favOnly; localStorage.setItem("favOnly", favOnly ? "1" : "0"); render(); };
 $("reset").onclick = () => { FILTERS.forEach(f => sel[f.key].clear()); $("q").value = ""; favOnly = false; localStorage.setItem("favOnly", "0"); saveSel(); buildFilters(); render(); };
 
-$("meta").textContent = `출처: 사람인·잡코리아·인크루트 · 수집 ${UPDATED} · 총 ${JOBS.length}건 (부산·경남, 신입/인턴)`;
+$("meta").textContent = `출처: 사람인·잡코리아·인크루트 · 수집 ${UPDATED} · 총 ${JOBS.length}건 (전국, 신입/인턴)`;
 
 const cleanName = n => String(n).replace(/\(주\)|㈜|주식회사/g, "").trim();
 function setStatus(id, v) {

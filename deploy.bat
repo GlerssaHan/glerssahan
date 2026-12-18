@@ -7,6 +7,7 @@ echo [1/3] Getting latest job data from GitHub...
 "%GIT%" pull --rebase --autostash origin main
 if errorlevel 1 goto fail
 
+powershell -NoProfile -Command "$s=Get-Date -Format yyyyMMddHHmmss; $t=[IO.File]::ReadAllText('index.html'); [IO.File]::WriteAllText('index.html', ($t -replace '\?v=\d+', ('?v='+$s)))"
 echo [2/3] Saving your page changes (jobs.js and cache files are skipped)...
 "%GIT%" add -A -- . ":(exclude)jobs.js" ":(exclude)company_cache.json" ":(exclude)detail_cache.json"
 "%GIT%" diff --cached --quiet
