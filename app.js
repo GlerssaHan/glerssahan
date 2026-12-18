@@ -1,4 +1,4 @@
-﻿const $ = id => document.getElementById(id);
+const $ = id => document.getElementById(id);
 const REL = /기계|기구|설계|CAD|캐드|설비|제품|SolidWorks|CATIA|3D|엔지니어|금형|도면/i;
 const KIND_ORDER = { "공기업": 0, "대기업": 1, "중견기업": 2, "중소기업": 3, "미확인": 4 };
 const status = JSON.parse(localStorage.getItem("jobStatus") || "{}"); // id -> fav|applied|hide
@@ -17,6 +17,7 @@ function parseDeadline(s) {
 const payNum = s => +(String(s).replace(/[^\d]/g, "")) || 0;
 const arr = v => Array.isArray(v) ? v : (v ? [v] : []);
 
+for (let i = JOBS.length - 1; i >= 0; i--) if (/해외/.test(JOBS[i].location || "")) JOBS.splice(i, 1); // 해외 공고 제외
 JOBS.forEach(j => {
   j.duty = arr(j.duty); j.req = arr(j.req); j.pref = arr(j.pref); j.cond = arr(j.cond);
   j._dl = parseDeadline(j.deadline);
@@ -45,14 +46,13 @@ function regionOpts() {
   const cnt = {}; JOBS.forEach(j => { cnt[j._sido] = (cnt[j._sido] || 0) + 1; });
   const top = ["부산", "경남"];
   const sidos = Object.keys(cnt).filter(Boolean).sort((a, b) => (top.includes(b) - top.includes(a)) || cnt[b] - cnt[a]);
-  const cities = uniq(j => j._city).filter(c => /^\S+ [가-힣]+$/.test(c)).sort((a, b) => a.localeCompare(b, "ko"));
-  return [...sidos.map(s => s + " 전체"), ...cities];
+  return sidos.filter(s => s !== "해외").map(s => s + " 전체");
 }
 const FILTERS = [
   { key: "kind", label: "기업 종류", opts: ["대기업", "중견기업", "중소기업", "공기업", "미확인"], test: (j, s) => s.has(j.kind) },
   { key: "career", label: "경력", opts: ["신입", "인턴", "경력무관"], test: (j, s) => s.has(j._career) },
   { key: "site", label: "사이트", opts: ["사람인", "잡코리아", "인크루트", "잡알리오"], test: (j, s) => j._sites.some(x => s.has(x)) },
-  { key: "city", label: "지역", opts: regionOpts(), test: (j, s) => s.has(j._sido + " 전체") || s.has(j._city) },
+  { key: "city", label: "지역", opts: regionOpts(), test: (j, s) => s.has(j._sido + " 전체") },
   { key: "edu", label: "학력", opts: uniq(j => j.edu), test: (j, s) => s.has(j.edu) },
   { key: "kw", label: "직무 키워드", opts: Object.keys(KEYWORDS), test: (j, s) => [...s].some(k => KEYWORDS[k].test(j._full)) },
   { key: "status", label: "상태", opts: ["미분류", "관심", "지원함", "제외됨"], test: (j, s) => s.has(statusLabel(j.id)) },
