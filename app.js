@@ -17,7 +17,7 @@ function parseDeadline(s) {
 const payNum = s => +(String(s).replace(/[^\d]/g, "")) || 0;
 const arr = v => Array.isArray(v) ? v : (v ? [v] : []);
 
-for (let i = JOBS.length - 1; i >= 0; i--) if (/해외/.test(JOBS[i].location || "") || /전기|전력/.test((JOBS[i].title || "") + " " + (JOBS[i].tags || ""))) JOBS.splice(i, 1); // 해외·전기 관련 공고 제외
+for (let i = JOBS.length - 1; i >= 0; i--) if (/해외/.test(JOBS[i].location || "") || /전기|전력/.test(JOBS[i].title || "")) JOBS.splice(i, 1); // 해외·전기 관련 공고 제외
 JOBS.forEach(j => {
   j.duty = arr(j.duty); j.req = arr(j.req); j.pref = arr(j.pref); j.cond = arr(j.cond);
   j._dl = parseDeadline(j.deadline);
