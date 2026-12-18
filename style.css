@@ -1,0 +1,43 @@
+* { box-sizing: border-box; }
+body { font-family: "Malgun Gothic", system-ui, sans-serif; background: #f4f6f8; color: #222; margin: 0; }
+header { padding: 18px 20px 6px; max-width: 980px; margin: 0 auto; }
+h1 { margin: 0; font-size: 1.5rem; }
+.meta, .count { color: #666; font-size: .88rem; margin-top: 4px; }
+.count { max-width: 980px; margin: 8px auto 0; padding: 0 20px; }
+.bar { position: sticky; top: 0; z-index: 5; background: #f4f6f8; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; max-width: 980px; margin: 0 auto; padding: 10px 20px; }
+.bar input[type=search] { flex: 1; min-width: 180px; }
+input, select { padding: 8px 10px; border: 1px solid #c5ccd3; border-radius: 8px; font-size: .95rem; background: #fff; }
+.chk { font-size: .9rem; display: flex; align-items: center; gap: 4px; }
+#list { max-width: 980px; margin: 0 auto; padding: 8px 20px 48px; display: grid; gap: 10px; }
+.card { background: #fff; border-radius: 10px; padding: 14px 16px; box-shadow: 0 1px 3px rgba(0,0,0,.08); display: grid; grid-template-columns: 1fr auto; gap: 6px 16px; border-left: 4px solid #cbd5e1; }
+.card.soon { border-left-color: #dc2626; }
+.card.fav { border-left-color: #f59e0b; background: #fffbeb; }
+.card.applied { border-left-color: #16a34a; background: #f0fdf4; }
+.card.hide { opacity: .45; }
+.company { font-size: .88rem; color: #555; }
+.title { font-size: 1.05rem; font-weight: 600; color: #111; text-decoration: none; }
+.title:hover { color: #2563eb; }
+.info { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.tag { font-size: .8rem; background: #eef2f7; color: #334; padding: 2px 8px; border-radius: 999px; }
+.tag.new { background: #dbeafe; color: #1d4ed8; }
+.tag.pay { background: #fef3c7; color: #92400e; }
+.skills { grid-column: 1; font-size: .8rem; color: #777; }
+.side { grid-row: 1 / span 3; grid-column: 2; text-align: right; display: flex; flex-direction: column; gap: 6px; align-items: flex-end; }
+.dday { font-weight: 700; font-size: 1.05rem; }
+.dday.soon { color: #dc2626; }
+.date { font-size: .8rem; color: #777; }
+.btns { display: flex; gap: 4px; margin-top: auto; }
+.btns button { border: 1px solid #c5ccd3; background: #fff; border-radius: 6px; padding: 3px 8px; font-size: .8rem; cursor: pointer; }
+.btns button.on { background: #2563eb; color: #fff; border-color: #2563eb; }
+.empty { text-align: center; color: #888; padding: 40px; }
+@media (max-width: 560px) { .card { grid-template-columns: 1fr; } .side { grid-row: auto; grid-column: 1; flex-direction: row; justify-content: space-between; align-items: center; width: 100%; } }
+.kind { font-size: .72rem; font-weight: 700; padding: 2px 7px; border-radius: 4px; background: #e5e7eb; color: #374151; margin-right: 4px; }
+.k-대기업 { background: #dbeafe; color: #1e40af; }
+.k-중견기업 { background: #ede9fe; color: #5b21b6; }
+.k-공기업 { background: #dcfce7; color: #166534; }
+.k-중소기업 { background: #f3f4f6; color: #4b5563; }
+.grp { font-size: .78rem; color: #888; margin-left: 4px; }
+.links { grid-column: 1; display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.go { font-size: .8rem; color: #2563eb; border: 1px solid #bfdbfe; background: #eff6ff; padding: 3px 9px; border-radius: 6px; text-decoration: none; }
+.go:hover { background: #dbeafe; }
+.go.corp { color: #475569; border-color: #e2e8f0; background: #f8fafc; }

@@ -1,0 +1,198 @@
+﻿# 사람인 + 잡코리아 + 인크루트 공고를 수집·통합해 jobs.js 로 저장합니다. (개인 열람용, 소량 요청)
+# 실행: powershell -ExecutionPolicy Bypass -File collect.ps1
+$ErrorActionPreference = "Continue"
+$dir = $PSScriptRoot
+$kws = Get-Content (Join-Path $dir "keywords.txt") -Encoding UTF8 | Where-Object { $_.Trim() }
+$hdr = @{ "User-Agent" = "Mozilla/5.0" }
+$utf8 = New-Object System.Text.UTF8Encoding($false)
+
+function Get-Html($url, $enc) {
+  try {
+    $r = Invoke-WebRequest $url -Headers $hdr -UseBasicParsing -TimeoutSec 30
+    $b = $r.RawContentStream.ToArray()
+    $t = [System.Text.Encoding]::UTF8.GetString($b)
+    if ($enc -eq "auto" -and ([regex]::Matches($t, [string][char]0xFFFD)).Count -gt 5) { $t = [System.Text.Encoding]::GetEncoding(949).GetString($b) }
+    return $t
+  } catch { Write-Host "  실패: $url"; return "" }
+}
+function Clean($s) { [System.Net.WebUtility]::HtmlDecode(([regex]::Replace($s, '<[^>]+>', ' ') -replace '\s+', ' ').Trim()) }
+function Norm($s) { ([regex]::Replace($s, '\(주\)|㈜|주식회사|\(유\)|유한회사|\(재\)|\(사\)|\s|[^\p{L}\p{N}]', '')).ToLower() }
+
+$jobs = New-Object System.Collections.ArrayList
+$csnOf = @{}   # 정규화한 회사명 -> 사람인 csn
+
+# ---------- 사람인 ----------
+function Collect-Saramin {
+  $queries = @()
+  foreach ($k in $kws) { $queries += ,@($k, "1"); $queries += ,@("$k 인턴", "") }
+  foreach ($q in $queries) {
+    for ($p = 1; $p -le 2; $p++) {
+      $u = "https://www.saramin.co.kr/zf_user/search/recruit?searchword=$([uri]::EscapeDataString($q[0]))&loc_mcd=106000,110000&recruitPageCount=40&recruitPage=$p"
+      if ($q[1]) { $u += "&exp_cd=$($q[1])" }
+      Write-Host "사람인: $($q[0]) p$p"
+      $html = Get-Html $u "utf8"
+      foreach ($b in ($html -split 'class="item_recruit"' | Select-Object -Skip 1)) {
+        $id = [regex]::Match($b, '^\s*value="(\d+)"').Groups[1].Value
+        $title = Clean ([regex]::Match($b, 'class="job_tit">\s*<a[^>]*title="([^"]*)"').Groups[1].Value)
+        if (-not $id -or -not $title) { continue }
+        $corp = Clean ([regex]::Match($b, 'class="corp_name">(.*?)</strong>', 'Singleline').Groups[1].Value)
+        $csn = [regex]::Match($b, 'company-info/view\?csn=([^"&]+)').Groups[1].Value
+        if ($csn) { $csnOf[(Norm $corp)] = $csn }
+        $cond = [regex]::Match($b, 'class="job_condition">(.*?)</div>', 'Singleline').Groups[1].Value
+        $sp = @([regex]::Matches($cond, '<span>(.*?)</span>', 'Singleline') | ForEach-Object { Clean $_.Groups[1].Value })
+        $sm = [regex]::Match($b, 'class="job_sector">(.*?)(?:<span class="job_day"|</div>)', 'Singleline')
+        [void]$jobs.Add([ordered]@{
+          id = "sr$id"; site = "사람인"; title = $title; company = $corp; group = ""
+          location = $sp[0]; career = $sp[1]; edu = $sp[2]; type = $sp[3]; pay = $(if ($sp.Count -gt 4) { $sp[4] } else { "" })
+          deadline = (Clean ([regex]::Match($b, 'class="date">(.*?)</span>', 'Singleline').Groups[1].Value))
+          tags = (Clean $sm.Groups[1].Value)
+          url = "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=$id"
+        })
+      }
+      Start-Sleep -Seconds 2
+    }
+  }
+}
+
+# ---------- 잡코리아 ----------
+function Collect-JobKorea {
+  $regionRx = '^(서울|경기|인천|부산|대구|광주|대전|울산|세종|강원|충북|충남|전북|전남|경북|경남|제주|전국|전남광주|대구경북|충청)'
+  foreach ($k in $kws) {
+    foreach ($reg in @("부산", "경남")) {
+      for ($p = 1; $p -le 2; $p++) {
+        $u = "https://www.jobkorea.co.kr/Search/?stext=$([uri]::EscapeDataString("$k $reg"))&Page_No=$p"
+        Write-Host "잡코리아: $k $reg p$p"
+        $html = Get-Html $u "utf8"
+        foreach ($part in ($html -split 'data-sentry-component="CardJob"' | Select-Object -Skip 1)) {
+          $id = [regex]::Match($part, 'GI_Read/(\d+)').Groups[1].Value
+          if (-not $id) { continue }
+          $t = [regex]::Replace($part, '<(script|style)[^>]*>.*?</\1>', '', 'Singleline')
+          $segs = @(([regex]::Replace($t, '<[^>]+>', '|') -split '\|') | ForEach-Object { [System.Net.WebUtility]::HtmlDecode($_).Trim() } | Where-Object { $_ })
+          $si = [Array]::IndexOf($segs, "스크랩")
+          if ($si -lt 0 -or $segs.Count -lt $si + 3) { continue }
+          $title = $segs[$si + 1]; $corp = $segs[$si + 2]
+          $grp = ""; $loc = ""; $car = ""; $pay = ""; $tags = ""; $dl = ""
+          foreach ($s in ($segs | Select-Object -Skip ($si + 3) -First 14)) {
+            if (-not $loc -and $s -match $regionRx) { $loc = $s; continue }
+            if (-not $grp -and -not $loc -and $s -match '그룹$') { $grp = $s; continue }
+            if (-not $car -and $s -match '^(신입|경력|인턴)') { $car = $s; continue }
+            if (-not $pay -and $s -match '^연봉') { $pay = $s; continue }
+            if (-not $dl -and $s -match '~\s*\d{1,2}[/.]\d{1,2}|^D-\d+|상시|채용시') { $dl = $s; continue }
+            if (-not $tags -and $s -match ',') { $tags = $s }
+          }
+          [void]$jobs.Add([ordered]@{
+            id = "jk$id"; site = "잡코리아"; title = $title; company = $corp; group = $grp
+            location = $loc; career = $car; edu = ""; type = ""; pay = $pay; deadline = $dl; tags = $tags
+            url = "https://www.jobkorea.co.kr/Recruit/GI_Read/$id"
+          })
+        }
+        Start-Sleep -Seconds 2
+      }
+    }
+  }
+}
+
+# ---------- 인크루트 ----------
+function Collect-Incruit {
+  foreach ($k in $kws) {
+    foreach ($reg in @("부산", "경남")) {
+      $u = "https://search.incruit.com/list/search.asp?col=job&kw=$([uri]::EscapeDataString("$k $reg"))"
+      Write-Host "인크루트: $k $reg"
+      $html = Get-Html $u "auto"
+      foreach ($b in ($html -split '<ul class="c_row"' | Select-Object -Skip 1)) {
+        $id = [regex]::Match($b, 'jobno="(\d+)"').Groups[1].Value
+        if (-not $id) { continue }
+        $corp = Clean ([regex]::Match($b, 'class="cpname">(.*?)</a>', 'Singleline').Groups[1].Value)
+        $title = Clean ([regex]::Match($b, 'jobpost\.asp[^>]*>(.*?)</a>', 'Singleline').Groups[1].Value)
+        $mid = [regex]::Match($b, 'class="cl_md">(.*?)</div>', 'Singleline').Groups[1].Value
+        $sp = @([regex]::Matches($mid, '<span>(.*?)</span>', 'Singleline') | ForEach-Object { Clean $_.Groups[1].Value })
+        $tags = Clean ([regex]::Match($b, 'class="cell_mid">.*?class="cl_btm">(.*?)</div>', 'Singleline').Groups[1].Value)
+        $dl = Clean ([regex]::Match($b, 'class="cell_last">.*?<span>(.*?)</span>', 'Singleline').Groups[1].Value)
+        [void]$jobs.Add([ordered]@{
+          id = "ic$id"; site = "인크루트"; title = $title; company = $corp; group = ""
+          location = $sp[0]; career = $sp[1]; edu = $sp[2]; type = $sp[3]; pay = ""; deadline = $dl; tags = $tags
+          url = "https://job.incruit.com/jobdb_info/jobpost.asp?job=$id"
+        })
+      }
+      Start-Sleep -Seconds 2
+    }
+  }
+}
+
+Collect-Saramin
+Collect-JobKorea
+Collect-Incruit
+Write-Host "원본 수집: $($jobs.Count)건"
+
+# ---------- 필터: 부산/경남 + 신입/인턴/경력무관 ----------
+$kept = New-Object System.Collections.ArrayList
+foreach ($j in $jobs) {
+  if ($j.location -notmatch '^(부산|경남)') { continue }
+  $txt = "$($j.career) $($j.type) $($j.title)"
+  $isIntern = $txt -match '인턴'
+  $okCareer = ($j.career -match '신입|무관') -or $isIntern
+  if (-not $okCareer) { continue }
+  if ($isIntern -and $j.career -notmatch '인턴') { $j.career = "인턴" }
+  [void]$kept.Add($j)
+}
+
+# ---------- 중복 제거 (같은 회사+공고명) ----------
+$byKey = [ordered]@{}
+foreach ($j in $kept) {
+  $key = (Norm $j.company) + "|" + (Norm $j.title)
+  if ($byKey.Contains($key)) {
+    $byKey[$key].alts += @(@{ site = $j.site; url = $j.url })
+    if (-not $byKey[$key].group -and $j.group) { $byKey[$key].group = $j.group }
+  } else { $j.alts = @(@{ site = $j.site; url = $j.url }); $byKey[$key] = $j }
+}
+$list = @($byKey.Values)
+Write-Host "필터·중복제거 후: $($list.Count)건"
+
+# ---------- 기업 유형 (사람인 기업정보 기준, 캐시 사용) ----------
+$cachePath = Join-Path $dir "company_cache.json"
+$cache = @{}
+if (Test-Path $cachePath) {
+  $o = Get-Content $cachePath -Raw -Encoding UTF8 | ConvertFrom-Json
+  foreach ($pr in $o.PSObject.Properties) { $cache[$pr.Name] = $pr.Value }
+}
+function Map-Kind($info) {
+  if ($info -match '대기업') { return "대기업" }
+  if ($info -match '공공기관|공기업|공사|공단') { return "공기업" }
+  if ($info -match '중견기업') { return "중견기업" }
+  if ($info -match '중소기업|스타트업|벤처') { return "중소기업" }
+  return "미확인"
+}
+$n = 0
+foreach ($j in $list) {
+  $key = Norm $j.company
+  if (-not $cache.ContainsKey($key)) {
+    $csn = $csnOf[$key]
+    if (-not $csn) {
+      $h = Get-Html "https://www.saramin.co.kr/zf_user/search/company?searchword=$([uri]::EscapeDataString($j.company))" "utf8"
+      foreach ($m in [regex]::Matches($h, 'class="corp_name"><a href="/zf_user/company-info/view\?csn=([^"&]+)" title="([^"]*)"')) {
+        if ((Norm $m.Groups[2].Value) -eq $key) { $csn = $m.Groups[1].Value; break }
+      }
+      Start-Sleep -Milliseconds 700
+    }
+    $kind = "미확인"
+    if ($csn) {
+      $h = Get-Html "https://www.saramin.co.kr/zf_user/company-info/view?csn=$csn" "utf8"
+      $info = [regex]::Match($h, '기업형태 : ([^|]*?)(?:, 업종|\s*\|)').Groups[1].Value
+      if (-not $info) { $info = [regex]::Match($h, '기업형태:\s*([^<]{0,60})').Groups[1].Value }
+      $kind = Map-Kind $info
+      Start-Sleep -Milliseconds 700
+    }
+    $cache[$key] = $kind
+    $n++
+    if ($n % 15 -eq 0) { Write-Host "기업유형 조회 $n 건..." ; [IO.File]::WriteAllText($cachePath, (ConvertTo-Json $cache), $utf8) }
+  }
+  $k = $cache[$key]
+  if ($k -eq "미확인" -and $j.company -match '공사$|공단$|진흥원|한국전력|발전|수력원자력|도시공사|테크노파크') { $k = "공기업" }
+  $j.kind = $k
+}
+[IO.File]::WriteAllText($cachePath, (ConvertTo-Json $cache), $utf8)
+
+$json = ConvertTo-Json -InputObject $list -Depth 5
+$out = "const JOBS = $json;`nconst UPDATED = `"$(Get-Date -Format 'yyyy-MM-dd HH:mm')`";`n"
+[IO.File]::WriteAllText((Join-Path $dir "jobs.js"), $out, $utf8)
+Write-Host "완료: $($list.Count)건 -> jobs.js"
