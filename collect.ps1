@@ -119,15 +119,68 @@ function Collect-Incruit {
   }
 }
 
+# ---------- 잡알리오 (공공기관, NCS 기계 / 진행중 / 신입 / 정규직·인턴) ----------
+function Collect-Alio {
+  $body = "ing=2&career=R2010&career=R2030&work_type=R1010&work_type=R1060&work_type=R1070&detail_code=R600015"
+  for ($p = 1; $p -le 5; $p++) {
+    Write-Host "잡알리오: page $p"
+    $html = ""
+    try { $html = (Invoke-WebRequest "https://job.alio.go.kr/recruit.do" -Method Post -Body "pageNo=$p&$body" -ContentType "application/x-www-form-urlencoded" -UseBasicParsing -TimeoutSec 30).Content } catch { Write-Host "  실패: $($_.Exception.Message)"; break }
+    $ms = [regex]::Matches($html, '(?s)idx=(\d+)" target="_blank"/>([^<]+)</a>\s*</td>\s*<td>([^<]*)</td>\s*<td>\s*([^<]*?)\s*</td>\s*<td>\s*([^<]*?)\s*</td>\s*<td>[^<]*</td>\s*<td>\s*([^<]*?)<')
+    foreach ($m in $ms) {
+      $id = $m.Groups[1].Value
+      $dl = Clean-Text $m.Groups[6].Value
+      $dd = [regex]::Match($dl, '(\d{2})\.(\d{2})\.(\d{2})')
+      if ($dd.Success) { $dl = "~ $($dd.Groups[2].Value)/$($dd.Groups[3].Value)" }
+      $loc = Clean-Text $m.Groups[4].Value
+      $typ = Clean-Text $m.Groups[5].Value
+      $j = [ordered]@{
+        id = "al$id"; site = "잡알리오"; title = (Clean-Text $m.Groups[2].Value); company = (Clean-Text $m.Groups[3].Value); group = ""
+        location = $loc; career = "신입"; edu = ""; type = $typ; pay = ""; deadline = $dl; tags = "공공기관 · NCS 기계"
+        url = "https://job.alio.go.kr/recruitview.do?idx=$id"; pre = $true
+      }
+      # 상세 페이지: 응시자격 / 우대
+      $v = Get-Html $j.url "auto"
+      if ($v) {
+        $t = [regex]::Replace($v, '<(script|style)[^>]*>.*?</\1>', '', 'Singleline')
+        $t = [regex]::Replace($t, '(?i)<br\s*/?>|</(p|div|li|tr|h\d|ul|table|dd|dt)>', "`n")
+        $t = [System.Net.WebUtility]::HtmlDecode([regex]::Replace($t, '<[^>]+>', ' ')) -replace [string][char]0xA0, ' '
+        $lines = @($t -split "`n" | ForEach-Object { ($_ -replace '\s+', ' ').Trim() } | Where-Object { $_ })
+        $f = @{}
+        for ($i = 0; $i -lt $lines.Count - 1; $i++) {
+          if ($lines[$i] -match '^(표준직무\(NCS\)|학력정보|근무분야|채용구분|고용형태|근무지|급여정보|채용인원|우대조건)$' -and -not $f.ContainsKey($lines[$i])) { $f[$lines[$i]] = $lines[$i + 1] }
+        }
+        if ($f['학력정보']) { $j.edu = $f['학력정보'] }
+        $req = @(); $cur = $null
+        foreach ($ln in $lines) {
+          if ($ln -eq '응시자격') { $cur = 'req'; continue }
+          if ($ln -match '^(결격사유|우대내용|전형절차/방법)') { $cur = $null; continue }
+          if ($cur -and $req.Count -lt 14 -and $ln.Length -gt 1) { $req += $(if ($ln.Length -gt 220) { $ln.Substring(0, 220) + "…" } else { $ln }) }
+        }
+        $j.duty = @(@($f['표준직무(NCS)'], $f['근무분야']) | Where-Object { $_ } | ForEach-Object { "NCS/분야: $_" })
+        $j.req = $req
+        $j.pref = @(@($f['우대조건']) | Where-Object { $_ })
+        $j.cond = @(@("채용구분: $($f['채용구분'])", "고용형태: $($f['고용형태'])", "근무지: $($f['근무지'])", "채용인원: $($f['채용인원'])") | Where-Object { $_ -notmatch ': $' })
+      }
+      [void]$jobs.Add($j)
+      Start-Sleep -Milliseconds 700
+    }
+    if ($ms.Count -lt 10) { break }
+    Start-Sleep -Seconds 1
+  }
+}
+
 Collect-Saramin
 Collect-JobKorea
 Collect-Incruit
+Collect-Alio
 Write-Host "원본 수집: $($jobs.Count)건"
 
 # ---------- 필터: 부산/경남 + 신입/인턴/경력무관 ----------
 $kept = New-Object System.Collections.ArrayList
 foreach ($j in $jobs) {
   if (-not $j.location) { continue }
+  if ($j.pre) { [void]$kept.Add($j); continue }
   if (("$($j.title) $($j.tags)") -notmatch '기계|기구|설계|CAD|캐드|설비|제품|SolidWorks|CATIA|3D|엔지니어|금형|도면') { continue }
   $txt = "$($j.career) $($j.type) $($j.title)"
   $isIntern = $txt -match '인턴'
@@ -165,6 +218,7 @@ function Map-Kind($info) {
 }
 $n = 0
 foreach ($j in $list) {
+  if ($j.site -eq "잡알리오") { $j.kind = "공기업"; continue }
   $key = Norm $j.company
   if (-not $cache.ContainsKey($key)) {
     $csn = $csnOf[$key]
@@ -225,8 +279,9 @@ function Parse-Detail($html) {
 }
 $n2 = 0; $used = @{}
 foreach ($j in $list) {
+  if ($j.site -eq "잡알리오") { $j.Remove('pre'); continue }
   $j.duty = @(); $j.req = @(); $j.pref = @(); $j.cond = @()
-  $a = $j.alts | Where-Object { $_.site -eq "사람인" } | Select-Object -First 1
+  $a =$j.alts | Where-Object { $_.site -eq "사람인" } | Select-Object -First 1
   if (-not $a) { continue }
   $rid = [regex]::Match($a.url, 'rec_idx=(\d+)').Groups[1].Value
   if (-not $rid) { continue }

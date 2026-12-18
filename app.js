@@ -1,4 +1,4 @@
-const $ = id => document.getElementById(id);
+﻿const $ = id => document.getElementById(id);
 const REL = /기계|기구|설계|CAD|캐드|설비|제품|SolidWorks|CATIA|3D|엔지니어|금형|도면/i;
 const KIND_ORDER = { "공기업": 0, "대기업": 1, "중견기업": 2, "중소기업": 3, "미확인": 4 };
 const status = JSON.parse(localStorage.getItem("jobStatus") || "{}"); // id -> fav|applied|hide
@@ -51,7 +51,7 @@ function regionOpts() {
 const FILTERS = [
   { key: "kind", label: "기업 종류", opts: ["대기업", "중견기업", "중소기업", "공기업", "미확인"], test: (j, s) => s.has(j.kind) },
   { key: "career", label: "경력", opts: ["신입", "인턴", "경력무관"], test: (j, s) => s.has(j._career) },
-  { key: "site", label: "사이트", opts: ["사람인", "잡코리아", "인크루트"], test: (j, s) => j._sites.some(x => s.has(x)) },
+  { key: "site", label: "사이트", opts: ["사람인", "잡코리아", "인크루트", "잡알리오"], test: (j, s) => j._sites.some(x => s.has(x)) },
   { key: "city", label: "지역", opts: regionOpts(), test: (j, s) => s.has(j._sido + " 전체") || s.has(j._city) },
   { key: "edu", label: "학력", opts: uniq(j => j.edu), test: (j, s) => s.has(j.edu) },
   { key: "kw", label: "직무 키워드", opts: Object.keys(KEYWORDS), test: (j, s) => [...s].some(k => KEYWORDS[k].test(j._full)) },
@@ -114,7 +114,7 @@ $("filters").addEventListener("toggle", e => {
 $("favOnly").onclick = () => { favOnly = !favOnly; localStorage.setItem("favOnly", favOnly ? "1" : "0"); render(); };
 $("reset").onclick = () => { FILTERS.forEach(f => sel[f.key].clear()); $("q").value = ""; favOnly = false; localStorage.setItem("favOnly", "0"); saveSel(); buildFilters(); render(); };
 
-$("meta").textContent = `출처: 사람인·잡코리아·인크루트 · 수집 ${UPDATED} · 총 ${JOBS.length}건 (전국, 신입/인턴)`;
+$("meta").textContent = `출처: 사람인·잡코리아·인크루트·잡알리오 · 수집 ${UPDATED} · 총 ${JOBS.length}건 (전국, 신입/인턴)`;
 
 const cleanName = n => String(n).replace(/\(주\)|㈜|주식회사/g, "").trim();
 function setStatus(id, v) {
