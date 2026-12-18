@@ -17,7 +17,7 @@ function parseDeadline(s) {
 const payNum = s => +(String(s).replace(/[^\d]/g, "")) || 0;
 const arr = v => Array.isArray(v) ? v : (v ? [v] : []);
 
-for (let i = JOBS.length - 1; i >= 0; i--) if (/해외/.test(JOBS[i].location || "") || /전기|전력/.test(JOBS[i].title || "")) JOBS.splice(i, 1); // 해외·전기 관련 공고 제외
+for (let i = JOBS.length - 1; i >= 0; i--) if (/해외|미국|아시아|중동|유럽|일본|중국/.test(JOBS[i].location || "") || /전기|전력|(^|[^A-Za-z])SW([^A-Za-z]|$)|S\/W|소프트웨어|펌웨어|프로그래머|백엔드|프론트/i.test(JOBS[i].title || "")) JOBS.splice(i, 1); // 해외·전기·SW 관련 공고 제외
 JOBS.forEach(j => {
   j.duty = arr(j.duty); j.req = arr(j.req); j.pref = arr(j.pref); j.cond = arr(j.cond);
   j._dl = parseDeadline(j.deadline);
@@ -46,7 +46,7 @@ function regionOpts() {
   const cnt = {}; JOBS.forEach(j => { cnt[j._sido] = (cnt[j._sido] || 0) + 1; });
   const top = ["부산", "경남"];
   const sidos = Object.keys(cnt).filter(Boolean).sort((a, b) => (top.includes(b) - top.includes(a)) || cnt[b] - cnt[a]);
-  return sidos.filter(s => s !== "해외").map(s => s + " 전체");
+  return sidos.filter(s => !/해외|미국|아시아|중동|유럽|일본|중국/.test(s)).map(s => s + " 전체");
 }
 const FILTERS = [
   { key: "kind", label: "기업 종류", opts: ["대기업", "중견기업", "중소기업", "공기업", "미확인"], test: (j, s) => s.has(j.kind) },
@@ -84,13 +84,13 @@ function buildFilters() {
     const s = document.createElement("summary");
     d.appendChild(s);
     const panel = document.createElement("div");
-    panel.className = "panel";
+    panel.className = "panel" + (f.key === "city" ? " grid" : "");
     f.opts.forEach(v => {
       const lab = document.createElement("label");
       const cb = document.createElement("input");
       cb.type = "checkbox"; cb.checked = sel[f.key].has(v);
       cb.onchange = () => { cb.checked ? sel[f.key].add(v) : sel[f.key].delete(v); saveSel(); updateSummary(f, s); render(); };
-      lab.append(cb, ` ${v} `);
+      lab.append(cb, ` ${f.key === "city" ? v.replace(/ 전체$/, "") : v} `);
       const n = document.createElement("span"); n.className = "n"; n.textContent = f.key === "status" ? "" : countFor(f, v);
       lab.appendChild(n);
       panel.appendChild(lab);

@@ -77,3 +77,6 @@ details.dd.active > summary::after { color: #dbeafe; }
 .pager button { min-width: 38px; padding: 8px 12px; border: 1px solid #c5ccd3; background: #fff; border-radius: 8px; cursor: pointer; font-size: .95rem; }
 .pager button.on { background: #2563eb; color: #fff; border-color: #2563eb; }
 .pager button:disabled { opacity: .4; cursor: default; }
+.panel.grid { display: grid; grid-template-columns: repeat(5, max-content); gap: 2px 6px; max-width: 94vw; max-height: none; }
+.panel.grid .n { padding-left: 4px; }
+@media (max-width: 560px) { .panel.grid { grid-template-columns: repeat(3, max-content); } }
