@@ -15,7 +15,7 @@ function Get-Html($url, $enc) {
     return $t
   } catch { Write-Host "  실패: $url"; return "" }
 }
-function Clean($s) { [System.Net.WebUtility]::HtmlDecode(([regex]::Replace($s, '<[^>]+>', ' ') -replace '\s+', ' ').Trim()) }
+function Clean-Text($s) { [System.Net.WebUtility]::HtmlDecode(([regex]::Replace($s, '<[^>]+>', ' ') -replace '\s+', ' ').Trim()) }
 function Norm($s) { ([regex]::Replace($s, '\(주\)|㈜|주식회사|\(유\)|유한회사|\(재\)|\(사\)|\s|[^\p{L}\p{N}]', '')).ToLower() }
 
 $jobs = New-Object System.Collections.ArrayList
@@ -33,19 +33,19 @@ function Collect-Saramin {
       $html = Get-Html $u "utf8"
       foreach ($b in ($html -split 'class="item_recruit"' | Select-Object -Skip 1)) {
         $id = [regex]::Match($b, '^\s*value="(\d+)"').Groups[1].Value
-        $title = Clean ([regex]::Match($b, 'class="job_tit">\s*<a[^>]*title="([^"]*)"').Groups[1].Value)
+        $title = Clean-Text ([regex]::Match($b, 'class="job_tit">\s*<a[^>]*title="([^"]*)"').Groups[1].Value)
         if (-not $id -or -not $title) { continue }
-        $corp = Clean ([regex]::Match($b, 'class="corp_name">(.*?)</strong>', 'Singleline').Groups[1].Value)
+        $corp = Clean-Text ([regex]::Match($b, 'class="corp_name">(.*?)</strong>', 'Singleline').Groups[1].Value)
         $csn = [regex]::Match($b, 'company-info/view\?csn=([^"&]+)').Groups[1].Value
         if ($csn) { $csnOf[(Norm $corp)] = $csn }
         $cond = [regex]::Match($b, 'class="job_condition">(.*?)</div>', 'Singleline').Groups[1].Value
-        $sp = @([regex]::Matches($cond, '<span>(.*?)</span>', 'Singleline') | ForEach-Object { Clean $_.Groups[1].Value })
+        $sp = @([regex]::Matches($cond, '<span>(.*?)</span>', 'Singleline') | ForEach-Object { Clean-Text $_.Groups[1].Value })
         $sm = [regex]::Match($b, 'class="job_sector">(.*?)(?:<span class="job_day"|</div>)', 'Singleline')
         [void]$jobs.Add([ordered]@{
           id = "sr$id"; site = "사람인"; title = $title; company = $corp; group = ""
           location = $sp[0]; career = $sp[1]; edu = $sp[2]; type = $sp[3]; pay = $(if ($sp.Count -gt 4) { $sp[4] } else { "" })
-          deadline = (Clean ([regex]::Match($b, 'class="date">(.*?)</span>', 'Singleline').Groups[1].Value))
-          tags = (Clean $sm.Groups[1].Value)
+          deadline = (Clean-Text ([regex]::Match($b, 'class="date">(.*?)</span>', 'Singleline').Groups[1].Value))
+          tags = (Clean-Text $sm.Groups[1].Value)
           url = "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=$id"
         })
       }
@@ -102,12 +102,12 @@ function Collect-Incruit {
       foreach ($b in ($html -split '<ul class="c_row"' | Select-Object -Skip 1)) {
         $id = [regex]::Match($b, 'jobno="(\d+)"').Groups[1].Value
         if (-not $id) { continue }
-        $corp = Clean ([regex]::Match($b, 'class="cpname">(.*?)</a>', 'Singleline').Groups[1].Value)
-        $title = Clean ([regex]::Match($b, 'jobpost\.asp[^>]*>(.*?)</a>', 'Singleline').Groups[1].Value)
+        $corp = Clean-Text ([regex]::Match($b, 'class="cpname">(.*?)</a>', 'Singleline').Groups[1].Value)
+        $title = Clean-Text ([regex]::Match($b, 'jobpost\.asp[^>]*>(.*?)</a>', 'Singleline').Groups[1].Value)
         $mid = [regex]::Match($b, 'class="cl_md">(.*?)</div>', 'Singleline').Groups[1].Value
-        $sp = @([regex]::Matches($mid, '<span>(.*?)</span>', 'Singleline') | ForEach-Object { Clean $_.Groups[1].Value })
-        $tags = Clean ([regex]::Match($b, 'class="cell_mid">.*?class="cl_btm">(.*?)</div>', 'Singleline').Groups[1].Value)
-        $dl = Clean ([regex]::Match($b, 'class="cell_last">.*?<span>(.*?)</span>', 'Singleline').Groups[1].Value)
+        $sp = @([regex]::Matches($mid, '<span>(.*?)</span>', 'Singleline') | ForEach-Object { Clean-Text $_.Groups[1].Value })
+        $tags = Clean-Text ([regex]::Match($b, 'class="cell_mid">.*?class="cl_btm">(.*?)</div>', 'Singleline').Groups[1].Value)
+        $dl = Clean-Text ([regex]::Match($b, 'class="cell_last">.*?<span>(.*?)</span>', 'Singleline').Groups[1].Value)
         [void]$jobs.Add([ordered]@{
           id = "ic$id"; site = "인크루트"; title = $title; company = $corp; group = ""
           location = $sp[0]; career = $sp[1]; edu = $sp[2]; type = $sp[3]; pay = ""; deadline = $dl; tags = $tags
