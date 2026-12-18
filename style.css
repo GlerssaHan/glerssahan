@@ -41,3 +41,39 @@ input, select { padding: 8px 10px; border: 1px solid #c5ccd3; border-radius: 8px
 .go { font-size: .8rem; color: #2563eb; border: 1px solid #bfdbfe; background: #eff6ff; padding: 3px 9px; border-radius: 6px; text-decoration: none; }
 .go:hover { background: #dbeafe; }
 .go.corp { color: #475569; border-color: #e2e8f0; background: #f8fafc; }
+/* 복수 선택 필터 */
+.filters { display: flex; flex-wrap: wrap; gap: 6px; width: 100%; }
+details.dd { position: relative; }
+details.dd > summary { list-style: none; cursor: pointer; padding: 8px 12px; border: 1px solid #c5ccd3; border-radius: 8px; background: #fff; font-size: .9rem; user-select: none; }
+details.dd > summary::-webkit-details-marker { display: none; }
+details.dd > summary::after { content: " ▾"; color: #888; }
+details.dd.active > summary { background: #2563eb; color: #fff; border-color: #2563eb; }
+details.dd.active > summary::after { color: #dbeafe; }
+.panel { position: absolute; z-index: 20; top: calc(100% + 4px); left: 0; min-width: 190px; max-height: 320px; overflow: auto; background: #fff; border: 1px solid #c5ccd3; border-radius: 8px; box-shadow: 0 6px 18px rgba(0,0,0,.15); padding: 6px; }
+.panel label { display: flex; align-items: center; gap: 4px; padding: 6px 8px; border-radius: 6px; cursor: pointer; font-size: .9rem; white-space: nowrap; }
+.panel label:hover { background: #f1f5f9; }
+.panel .n { margin-left: auto; color: #888; font-size: .8rem; padding-left: 12px; }
+.reset { color: #475569; }
+/* 직무·자격·우대 상세 */
+.detail { grid-column: 1 / -1; margin-top: 8px; border-top: 1px dashed #dde3e9; padding-top: 10px; }
+.detail.nodet { color: #888; font-size: .85rem; }
+.dgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; max-height: 11.5em; overflow: hidden; position: relative; }
+.detail.open .dgrid { max-height: none; }
+.detail:not(.open) .dgrid::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2.5em; background: linear-gradient(transparent, #fff); pointer-events: none; }
+.card.fav .detail:not(.open) .dgrid::after { background: linear-gradient(transparent, #fffbeb); }
+.card.applied .detail:not(.open) .dgrid::after { background: linear-gradient(transparent, #f0fdf4); }
+.dcol h4 { margin: 0 0 6px; font-size: .85rem; padding: 2px 8px; display: inline-block; border-radius: 4px; }
+.dcol.duty h4 { background: #dbeafe; color: #1e40af; }
+.dcol.req h4 { background: #fee2e2; color: #991b1b; }
+.dcol.pref h4 { background: #dcfce7; color: #166534; }
+.dcol ul { margin: 0; padding-left: 16px; font-size: .84rem; line-height: 1.5; color: #333; }
+.dcol .none { margin: 0; font-size: .82rem; color: #aaa; }
+.cond { margin-top: 8px; font-size: .84rem; color: #444; background: #f8fafc; padding: 6px 10px; border-radius: 6px; }
+.more { margin-top: 6px; border: none; background: none; color: #2563eb; cursor: pointer; font-size: .85rem; padding: 2px 0; }
+@media (max-width: 700px) { .dgrid { grid-template-columns: 1fr; max-height: 14em; } }
+.favbtn { border: 1px solid #f59e0b; color: #b45309; background: #fffbeb; border-radius: 8px; padding: 8px 12px; cursor: pointer; font-size: .9rem; font-weight: 600; }
+.favbtn.on { background: #f59e0b; color: #fff; }
+.pager { max-width: 980px; margin: 0 auto; padding: 0 20px 56px; display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+.pager button { min-width: 38px; padding: 8px 12px; border: 1px solid #c5ccd3; background: #fff; border-radius: 8px; cursor: pointer; font-size: .95rem; }
+.pager button.on { background: #2563eb; color: #fff; border-color: #2563eb; }
+.pager button:disabled { opacity: .4; cursor: default; }

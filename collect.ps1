@@ -192,6 +192,57 @@ foreach ($j in $list) {
 }
 [IO.File]::WriteAllText($cachePath, (ConvertTo-Json $cache), $utf8)
 
+# ---------- 상세 내용 (주요업무 / 자격요건 / 우대사항 / 근무조건) : 사람인 공고만 ----------
+$detPath = Join-Path $dir "detail_cache.json"
+$det = @{}
+if (Test-Path $detPath) {
+  $o = Get-Content $detPath -Raw -Encoding UTF8 | ConvertFrom-Json
+  foreach ($pr in $o.PSObject.Properties) { $det[$pr.Name] = $pr.Value }
+}
+function Parse-Detail($html) {
+  $t = [regex]::Replace($html, '<(script|style)[^>]*>.*?</\1>', '', 'Singleline')
+  $t = [regex]::Replace($t, '(?i)<br\s*/?>|</(p|div|li|tr|h\d|ul|table|dd|dt)>', "`n")
+  $t = [regex]::Replace($t, '<[^>]+>', ' ')
+  $t = [System.Net.WebUtility]::HtmlDecode($t) -replace [string][char]0xA0, ' '
+  $r = @{ duty = @(); req = @(); pref = @(); cond = @() }
+  $cur = $null
+  foreach ($raw in ($t -split "`n")) {
+    $line = ($raw -replace '\s+', ' ').Trim()
+    if (-not $line) { continue }
+    $hd = $line -replace '[^\p{L}\p{N}]', ''
+    if ($hd -match '^(주요업무|담당업무|하는일)$') { $cur = 'duty'; continue }
+    if ($hd -match '^(자격요건|지원자격)$') { $cur = 'req'; continue }
+    if ($hd -match '^(우대사항|우대조건)$') { $cur = 'pref'; continue }
+    if ($hd -match '^근무조건$') { $cur = 'cond'; continue }
+    if ($hd -match '^(복지및혜택|채용절차|유의사항|접수기간|기업정보|전형절차)') { $cur = $null; continue }
+    if ($cur -and $r[$cur].Count -lt 14) {
+      $line = ($line -replace '^[•·\-\*▶■□○●◆※]+\s*', '').Trim()
+      if ($line.Length -gt 1) { if ($line.Length -gt 220) { $line = $line.Substring(0, 220) + "…" }; $r[$cur] += $line }
+    }
+  }
+  return $r
+}
+$n2 = 0; $used = @{}
+foreach ($j in $list) {
+  $j.duty = @(); $j.req = @(); $j.pref = @(); $j.cond = @()
+  $a = $j.alts | Where-Object { $_.site -eq "사람인" } | Select-Object -First 1
+  if (-not $a) { continue }
+  $rid = [regex]::Match($a.url, 'rec_idx=(\d+)').Groups[1].Value
+  if (-not $rid) { continue }
+  $used[$rid] = $true
+  if (-not $det.ContainsKey($rid)) {
+    $h = Get-Html "https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx=$rid" "utf8"
+    if (-not $h) { continue }
+    $det[$rid] = Parse-Detail $h
+    $n2++
+    if ($n2 % 20 -eq 0) { Write-Host "상세 조회 $n2 건..."; [IO.File]::WriteAllText($detPath, (ConvertTo-Json -InputObject $det -Depth 4), $utf8) }
+    Start-Sleep -Milliseconds 800
+  }
+  $d = $det[$rid]
+  $j.duty = @($d.duty); $j.req = @($d.req); $j.pref = @($d.pref); $j.cond = @($d.cond)
+}
+foreach ($key in @($det.Keys)) { if (-not $used.ContainsKey($key)) { $det.Remove($key) } }
+[IO.File]::WriteAllText($detPath, (ConvertTo-Json -InputObject $det -Depth 4), $utf8)
 $json = ConvertTo-Json -InputObject $list -Depth 5
 $out = "const JOBS = $json;`nconst UPDATED = `"$(Get-Date -Format 'yyyy-MM-dd HH:mm')`";`n"
 [IO.File]::WriteAllText((Join-Path $dir "jobs.js"), $out, $utf8)

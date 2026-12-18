@@ -12,34 +12,8 @@
   <div class="meta" id="meta"></div>
 </header>
 <div class="bar">
-  <input id="q" type="search" placeholder="회사명·공고명·직무 검색">
-  <select id="kind">
-    <option value="">기업 종류 전체</option>
-    <option>대기업</option>
-    <option>중견기업</option>
-    <option>중소기업</option>
-    <option>공기업</option>
-    <option>미확인</option>
-  </select>
-  <select id="career">
-    <option value="">신입·인턴 전체</option>
-    <option value="신입">신입</option>
-    <option value="인턴">인턴</option>
-  </select>
-  <select id="site">
-    <option value="">전체 사이트</option>
-    <option>사람인</option>
-    <option>잡코리아</option>
-    <option>인크루트</option>
-  </select>
-  <select id="region"><option value="">전체 지역</option></select>
-  <select id="status">
-    <option value="">상태 전체</option>
-    <option value="none">미분류</option>
-    <option value="fav">관심</option>
-    <option value="applied">지원함</option>
-    <option value="hide">제외됨</option>
-  </select>
+  <input id="q" type="search" placeholder="회사명·공고명·업무·자격 내용 검색">
+  <div id="filters" class="filters"></div>
   <select id="sort">
     <option value="deadline">마감 임박순</option>
     <option value="kind">기업 규모순</option>
@@ -47,9 +21,12 @@
     <option value="company">회사명순</option>
   </select>
   <label class="chk"><input type="checkbox" id="rel" checked> 설계 관련만</label>
+  <button id="favOnly" class="favbtn">★ 관심 공고만</button>
+  <button id="reset" class="reset">필터 초기화</button>
 </div>
 <div class="count" id="count"></div>
 <div id="list"></div>
+<div id="pager" class="pager"></div>
 <script src="jobs.js"></script>
 <script src="app.js"></script>
 </body>
