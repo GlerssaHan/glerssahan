@@ -15,16 +15,16 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210003160",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210003160"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210003160",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210003160"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210003160",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210003160"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210003160",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -49,16 +49,16 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002661",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002661"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002661",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002661"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002661",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002661"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002661",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -83,28 +83,28 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003327",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003327"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003327",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003327"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003327",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003327"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003327",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003327"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003327",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003327"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003327",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003327"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003327",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -129,16 +129,16 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001294",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001294"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001294",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001294"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001294",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001294"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001294",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -163,8 +163,16 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612110001717",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612110001717"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612110001717",
+        "site": "인크루트"
+      },
+      {
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612110001717",
+        "site": "인크루트"
+      },
+      {
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612110001717",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -189,42 +197,16 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230000312",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230000312"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230000312",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230000312"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230000312",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230000312"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612140003970",
-    "site": "인크루트",
-    "title": "기계분야 설계엔지니어 모집",
-    "company": "티아이엘씨 주식회사",
-    "group": "",
-    "location": "경기 용인시 기흥구",
-    "career": "경력무관",
-    "edu": "초대졸",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "기계엔지니어",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140003970",
-    "alts": [
-      {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140003970"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230000312",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -249,16 +231,16 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612280002513",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612280002513"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612280002513",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612280002513"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612280002513",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612280002513"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612280002513",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -283,28 +265,28 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002978",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002978"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002978",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002978"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002978",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002978"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002978",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002978"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002978",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002978"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002978",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002978"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002978",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -329,16 +311,16 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612240003086",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612240003086"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612240003086",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612240003086"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612240003086",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612240003086"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612240003086",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -363,8 +345,12 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150003936",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150003936"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150003936",
+        "site": "인크루트"
+      },
+      {
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150003936",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -389,16 +375,68 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612240002970",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612240002970"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612240002970",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612240002970"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612240002970",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612240002970"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612240002970",
+        "site": "인크루트"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "ic2612150002884",
+    "site": "인크루트",
+    "title": "기계설계 기술부(사무직) 채용",
+    "company": "광희엔지니어링(주)",
+    "group": "",
+    "location": "충남 천안시 동남구",
+    "career": "경력무관",
+    "edu": "학력무관",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "채용시",
+    "tags": "기계엔지니어",
+    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002884",
+    "alts": [
+      {
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002884",
+        "site": "인크루트"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "ic2612180000725",
+    "site": "인크루트",
+    "title": "기계설계 신입 및 경력직 채용",
+    "company": "",
+    "group": "",
+    "location": "경기 김포시",
+    "career": "신입/경력(3년↑)",
+    "edu": "초대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "채용시",
+    "tags": "기계엔지니어",
+    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180000725",
+    "alts": [
+      {
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180000725",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -423,12 +461,12 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002516",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002516"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002516",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002516"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002516",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -453,12 +491,12 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220001355",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220001355"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220001355",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220001355"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220001355",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -483,12 +521,12 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220001708",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220001708"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220001708",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220001708"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220001708",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -513,46 +551,12 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611250000907",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611250000907"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611250000907",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611250000907"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612170002743",
-    "site": "인크루트",
-    "title": "제품설계(외관 디자인· 기구설계 ) 정규직 모집",
-    "company": "",
-    "group": "",
-    "location": "서울 금천구 외",
-    "career": "경력무관",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "기계엔지니어",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170002743",
-    "alts": [
-      {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170002743"
-      },
-      {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170002743"
-      },
-      {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170002743"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611250000907",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -577,16 +581,50 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611130000025",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611130000025"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611130000025",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611130000025"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611130000025",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611130000025"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611130000025",
+        "site": "인크루트"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "ic2612170002743",
+    "site": "인크루트",
+    "title": "제품설계(외관 디자인· 기구설계 ) 정규직 모집",
+    "company": "",
+    "group": "",
+    "location": "서울 금천구 외",
+    "career": "경력무관",
+    "edu": "초대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "채용시",
+    "tags": "기계엔지니어",
+    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170002743",
+    "alts": [
+      {
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170002743",
+        "site": "인크루트"
+      },
+      {
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170002743",
+        "site": "인크루트"
+      },
+      {
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170002743",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -611,16 +649,16 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210002982",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210002982"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210002982",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210002982"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210002982",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210002982"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210002982",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -645,28 +683,28 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002226",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002226"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002226",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002226"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002226",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002226"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002226",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002226"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002226",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002226"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002226",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002226"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002226",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -691,16 +729,16 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612290000807",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612290000807"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612290000807",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612290000807"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612290000807",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612290000807"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612290000807",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -725,16 +763,16 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000442",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000442"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000442",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000442"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000442",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000442"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000442",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -759,16 +797,16 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160000510",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160000510"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160000510",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160000510"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160000510",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160000510"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160000510",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -793,12 +831,12 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612280004346",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612280004346"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612280004346",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612280004346"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612280004346",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -823,16 +861,16 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001966",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001966"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001966",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001966"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001966",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001966"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001966",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -857,16 +895,16 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170003330",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170003330"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170003330",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170003330"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170003330",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170003330"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170003330",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -891,16 +929,16 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150003811",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150003811"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150003811",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150003811"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150003811",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150003811"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150003811",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -925,16 +963,50 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180002001",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180002001"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180002001",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180002001"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180002001",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180002001"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180002001",
+        "site": "인크루트"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "ic2612300001137",
+    "site": "인크루트",
+    "title": "CAD 설계",
+    "company": "(주)태화이엔지",
+    "group": "",
+    "location": "경기 화성시 만세구",
+    "career": "경력무관",
+    "edu": "학력무관",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "채용시",
+    "tags": "건축·공간디자인, 토목·조경",
+    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612300001137",
+    "alts": [
+      {
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612300001137",
+        "site": "인크루트"
+      },
+      {
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612300001137",
+        "site": "인크루트"
+      },
+      {
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612300001137",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -959,16 +1031,16 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210001042",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210001042"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210001042",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210001042"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210001042",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210001042"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210001042",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -993,8 +1065,8 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150001313",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150001313"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150001313",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -1019,8 +1091,8 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220002482",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220002482"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220002482",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -1045,16 +1117,16 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210003479",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210003479"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210003479",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210003479"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210003479",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210003479"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210003479",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -1079,8 +1151,34 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002762",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002762"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002762",
+        "site": "인크루트"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "ic2612290002691",
+    "site": "인크루트",
+    "title": "[급구] 자동차 스틸 금형 설계 및 캐드 사원 모집",
+    "company": "학호금형사",
+    "group": "",
+    "location": "대구 달서구",
+    "career": "경력무관",
+    "edu": "학력무관",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~01.27 (수)",
+    "tags": "건축·공간디자인",
+    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612290002691",
+    "alts": [
+      {
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612290002691",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -1105,12 +1203,12 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230003047",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230003047"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230003047",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230003047"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230003047",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -1120,65 +1218,23 @@ const JOBS = [
     "cond": []
   },
   {
-    "id": "ic2612140002051",
+    "id": "ic2612150001318",
     "site": "인크루트",
-    "title": "기계설비(공정) 설계직 모집",
-    "company": "(주)플러스이엔씨",
+    "title": "선체생산 설계 (제도사/캐드 및 아비바)",
+    "company": "한얼시스템(주)",
     "group": "",
-    "location": "경기 평택시",
+    "location": "울산 동구",
     "career": "신입",
     "edu": "학력무관",
     "type": "정규직",
     "pay": "",
-    "deadline": "~01.15 (금)",
-    "tags": "건축·인테리어",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140002051",
+    "deadline": "~01.22 (금)",
+    "tags": "건축·공간디자인",
+    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150001318",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140002051"
-      },
-      {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140002051"
-      },
-      {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140002051"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612140000114",
-    "site": "인크루트",
-    "title": "건축 기계설비 설계 엔지니어 정규직 채용",
-    "company": "",
-    "group": "",
-    "location": "서울 성동구",
-    "career": "경력무관",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "건축·인테리어, 전기·소방·설비",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140000114",
-    "alts": [
-      {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140000114"
-      },
-      {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140000114"
-      },
-      {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140000114"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150001318",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -1203,16 +1259,50 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150001364",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150001364"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150001364",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150001364"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150001364",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150001364"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150001364",
+        "site": "인크루트"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "ic2612140000114",
+    "site": "인크루트",
+    "title": "건축 기계설비 설계 엔지니어 정규직 채용",
+    "company": "",
+    "group": "",
+    "location": "서울 성동구",
+    "career": "경력무관",
+    "edu": "초대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "채용시",
+    "tags": "건축·인테리어, 전기·소방·설비",
+    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140000114",
+    "alts": [
+      {
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140000114",
+        "site": "인크루트"
+      },
+      {
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140000114",
+        "site": "인크루트"
+      },
+      {
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140000114",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -1237,42 +1327,16 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612100002772",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612100002772"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612100002772",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612100002772"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612100002772",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612100002772"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612140000129",
-    "site": "인크루트",
-    "title": "건축전기설비 설계분야 신입 및 경력직을 모십니다",
-    "company": "",
-    "group": "",
-    "location": "서울 성동구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "전기·소방·설비",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140000129",
-    "alts": [
-      {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140000129"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612100002772",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -1297,12 +1361,12 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003019",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003019"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003019",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003019"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003019",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -1327,8 +1391,8 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210000308",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210000308"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210000308",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -1353,8 +1417,8 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612010002144",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612010002144"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612010002144",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -1379,8 +1443,8 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160001956",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160001956"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160001956",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -1405,12 +1469,12 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180000648",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180000648"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180000648",
+        "site": "인크루트"
       },
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180000648"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180000648",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -1435,8 +1499,8 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612280000736",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612280000736"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612280000736",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -1461,8 +1525,8 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220001462",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220001462"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220001462",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -1487,8 +1551,8 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612240000399",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612240000399"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612240000399",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -1513,8 +1577,8 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002147",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002147"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002147",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -1539,8 +1603,8 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150000229",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150000229"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150000229",
+        "site": "인크루트"
       }
     ],
     "kind": "미확인",
@@ -1565,8 +1629,8 @@ const JOBS = [
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230000101",
     "alts": [
       {
-        "site": "인크루트",
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230000101"
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230000101",
+        "site": "인크루트"
       }
     ],
     "kind": "공기업",
@@ -1574,322 +1638,6 @@ const JOBS = [
     "req": [],
     "pref": [],
     "cond": []
-  },
-  {
-    "id": "al308448",
-    "site": "잡알리오",
-    "title": "채용형 인턴 채용공고(주택관리공단 인천지사)",
-    "company": "주택관리공단(주)",
-    "group": "",
-    "location": "인천",
-    "career": "신입",
-    "edu": "학력무관",
-    "type": "청년인턴(채용형)",
-    "pay": "",
-    "deadline": "~ 01/05",
-    "tags": "공공기관 · NCS 기계",
-    "url": "https://job.alio.go.kr/recruitview.do?idx=308448",
-    "duty": [
-      "NCS/분야: 건설,기계,전기.전자,환경.에너지.안전",
-      "NCS/분야: 기술직"
-    ],
-    "req": [
-      "○ 응시자격",
-      "· 학력, 어학, 성별, 연령 : 제한없음",
-      "· 병역 : ?병역법? 제76조에서 정한 병역의무 불이행 사실이 없는 자",
-      "* 단, 최종 합격자 발표일까지 전역예정자로서 전형절차에 응시 가능자 지원 가능",
-      "· 기타 : 공단 직원채용 결격사유에 해당되지 않는 자"
-    ],
-    "pref": [
-      "장애인,국민기초생활보장 수급자, 공동주택관리 기술업무 수행에 필요한 자격증 소지자"
-    ],
-    "cond": [
-      "채용구분: 신입+경력",
-      "고용형태: 청년인턴(채용형)",
-      "근무지: 인천",
-      "채용인원: 5명"
-    ],
-    "alts": [
-      {
-        "site": "잡알리오",
-        "url": "https://job.alio.go.kr/recruitview.do?idx=308448"
-      }
-    ],
-    "kind": "공기업"
-  },
-  {
-    "id": "al308419",
-    "site": "잡알리오",
-    "title": "국방기술진흥연구소 2026년 하반기 채용형인턴 모집 공고",
-    "company": "국방기술진흥연구소",
-    "group": "",
-    "location": "서울 외 2",
-    "career": "신입",
-    "edu": "대졸(4년),석사,박사",
-    "type": "청년인턴(채용형)",
-    "pay": "",
-    "deadline": "~ 01/11",
-    "tags": "공공기관 · NCS 기계",
-    "url": "https://job.alio.go.kr/recruitview.do?idx=308419",
-    "duty": [
-      "NCS/분야: 사업관리,경영.회계.사무,금융.보험,교육.자연.사회과학,법률.경찰.소방.교도.국방,기계,재료,화학,전기.전자,정보통신,환경.에너지.안전,연구",
-      "NCS/분야: 관리직,연구직"
-    ],
-    "req": [
-      "[공통요건] 공고문 명시 결격사유 미해당자",
-      "[직무별 요건] 세부 직무별 요건은 공고문 참조"
-    ],
-    "pref": [
-      "장애인, 국가유공자, 재직직원"
-    ],
-    "cond": [
-      "채용구분: 신입+경력",
-      "고용형태: 청년인턴(채용형)",
-      "근무지: 서울,대전,경남",
-      "채용인원: 27명"
-    ],
-    "alts": [
-      {
-        "site": "잡알리오",
-        "url": "https://job.alio.go.kr/recruitview.do?idx=308419"
-      }
-    ],
-    "kind": "공기업"
-  },
-  {
-    "id": "al308417",
-    "site": "잡알리오",
-    "title": "채용형 인턴 채용공고(주택관리공단 강원지사)",
-    "company": "주택관리공단(주)",
-    "group": "",
-    "location": "강원",
-    "career": "신입",
-    "edu": "학력무관",
-    "type": "청년인턴(채용형)",
-    "pay": "",
-    "deadline": "~ 01/06",
-    "tags": "공공기관 · NCS 기계",
-    "url": "https://job.alio.go.kr/recruitview.do?idx=308417",
-    "duty": [
-      "NCS/분야: 건설,기계,전기.전자,환경.에너지.안전",
-      "NCS/분야: 기술직"
-    ],
-    "req": [
-      "○ 응시자격",
-      "· 학력, 어학, 성별, 연령 : 제한없음",
-      "· 병역 : ?병역법? 제76조에서 정한 병역의무 불이행 사실이 없는 자",
-      "* 단, 최종 합격자 발표일까지 전역예정자로서 전형절차에 응시 가능자 지원 가능",
-      "· 기타 : 공단 직원채용 결격사유에 해당되지 않는 자"
-    ],
-    "pref": [
-      "장애인,국민기초생활보장 수급자, 공동주택관리 기술업무 수행에 필요한 자격증 소지자"
-    ],
-    "cond": [
-      "채용구분: 신입+경력",
-      "고용형태: 청년인턴(채용형)",
-      "근무지: 강원",
-      "채용인원: 1명"
-    ],
-    "alts": [
-      {
-        "site": "잡알리오",
-        "url": "https://job.alio.go.kr/recruitview.do?idx=308417"
-      },
-      {
-        "site": "잡알리오",
-        "url": "https://job.alio.go.kr/recruitview.do?idx=308416"
-      },
-      {
-        "site": "잡알리오",
-        "url": "https://job.alio.go.kr/recruitview.do?idx=308415"
-      },
-      {
-        "site": "잡알리오",
-        "url": "https://job.alio.go.kr/recruitview.do?idx=308355"
-      }
-    ],
-    "kind": "공기업"
-  },
-  {
-    "id": "al308421",
-    "site": "잡알리오",
-    "title": "채용형 인턴 채용공고(주택관리공단 경남지사)",
-    "company": "주택관리공단(주)",
-    "group": "",
-    "location": "경남",
-    "career": "신입",
-    "edu": "학력무관",
-    "type": "청년인턴(채용형)",
-    "pay": "",
-    "deadline": "~ 12/31",
-    "tags": "공공기관 · NCS 기계",
-    "url": "https://job.alio.go.kr/recruitview.do?idx=308421",
-    "duty": [
-      "NCS/분야: 건설,기계,전기.전자,환경.에너지.안전",
-      "NCS/분야: 기술직"
-    ],
-    "req": [
-      "○ 응시자격",
-      "· 학력, 어학, 성별, 연령 : 제한없음",
-      "· 병역 : ?병역법? 제76조에서 정한 병역의무 불이행 사실이 없는 자",
-      "* 단, 최종 합격자 발표일까지 전역예정자로서 전형절차에 응시 가능자 지원 가능",
-      "· 기타 : 공단 직원채용 결격사유에 해당되지 않는 자"
-    ],
-    "pref": [
-      "장애인,국민기초생활보장 수급자, 공동주택관리 기술업무 수행에 필요한 자격증 소지자"
-    ],
-    "cond": [
-      "채용구분: 신입+경력",
-      "고용형태: 청년인턴(채용형)",
-      "근무지: 경남",
-      "채용인원: 2명"
-    ],
-    "alts": [
-      {
-        "site": "잡알리오",
-        "url": "https://job.alio.go.kr/recruitview.do?idx=308421"
-      }
-    ],
-    "kind": "공기업"
-  },
-  {
-    "id": "al308316",
-    "site": "잡알리오",
-    "title": "2027년도 한국원자력통제기술원 정규직 채용(연구직)",
-    "company": "한국원자력통제기술원",
-    "group": "",
-    "location": "대전",
-    "career": "신입",
-    "edu": "대졸(4년),석사",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~ 01/06",
-    "tags": "공공기관 · NCS 기계",
-    "url": "https://job.alio.go.kr/recruitview.do?idx=308316",
-    "duty": [
-      "NCS/분야: 건설,기계,재료,화학,전기.전자,정보통신,환경.에너지.안전,연구",
-      "NCS/분야: 연구직"
-    ],
-    "req": [
-      "○ 연령/성별 : 제한 없음",
-      "○ 학력 : 공고문 및 직무기술서 참고",
-      "- 지원가능 전공분야의 학위취득자 또는 2027년 2월까지 학위취득 예정인 자",
-      "○ 남성의 경우 임용예정일 기준 병역필 또는 면제자",
-      "○ 임용예정일부터 정규직으로 근무 가능한 자(학위취득 등의 사유로 입원 연기 불가)",
-      "○ 공고문에 제시된 공인영어성적 이상인 자(업무수행을 위한 기본 어학역량 검증 목적)",
-      "※ 임용예정일 : 2027. 3. 1.(3명), 2027. 5. 16.(1명)",
-      "- 심층면접 고득점자순으로 순차적으로 발령하며, 기관 사정 등에 따라 변경 가능(변경 시 별도 공지)",
-      "※ 세부내용 : 공고문 참고"
-    ],
-    "pref": [
-      "취업지원대상자(보훈), 장애인, 여성과학기술인"
-    ],
-    "cond": [
-      "채용구분: 신입",
-      "고용형태: 정규직",
-      "근무지: 대전",
-      "채용인원: 4명"
-    ],
-    "alts": [
-      {
-        "site": "잡알리오",
-        "url": "https://job.alio.go.kr/recruitview.do?idx=308316"
-      }
-    ],
-    "kind": "공기업"
-  },
-  {
-    "id": "al308272",
-    "site": "잡알리오",
-    "title": "2027년 한국토지주택공사(LH) 체험형 청년인턴 신규채용 공고",
-    "company": "한국토지주택공사",
-    "group": "",
-    "location": "서울 외 15",
-    "career": "신입",
-    "edu": "학력무관",
-    "type": "청년인턴(체험형)",
-    "pay": "",
-    "deadline": "~ 01/06",
-    "tags": "공공기관 · NCS 기계",
-    "url": "https://job.alio.go.kr/recruitview.do?idx=308272",
-    "duty": [
-      "NCS/분야: 경영.회계.사무,영업판매,건설,기계,화학,전기.전자,환경.에너지.안전",
-      "NCS/분야: 계약직"
-    ],
-    "req": [
-      "[공통사항]",
-      "ㅇ (연령) 공고일 기준 만 18세 이상 만 34세 이하",
-      "(출생일이 1991. 12. 24.～2008. 12. 23.인 자)",
-      "- 「청년고용촉진 특별법 시행령」에 따른 공고일(’26.12.23) 기준 청년만 지원 가능하되, 단, 제대군인은 「제대군인법」에 따라 아래와 같이 연령 상한 연장 적용",
-      "① 복무기간 2년 이상인 경우 3세 연장 (출생일이 1988.12.24.～2008.12.23.인 자)",
-      "② 복무기간 1년 이상 2년 미만인 경우 2세 연장(출생일이 1989.12.24.～2008.12.23.인 자)",
-      "③ 복무기간 1년 미만인 경우 1세 연장 (출생일이 1990.12.24.～2008.12.23.인 자)",
-      "ㅇ (성별·학력 등) 제한 없음",
-      "ㅇ (기타) ’27. 2. 26. (금)부터 정상적인 근무가 가능한 자",
-      "※ 학교 수업 참석, 군복무, 입원, 타 기관 재직 등으로 ’27.2.26(금) 부터 정상적인 근무를 할 수 없는 경우가 사후 확인될 시 계약해지(근무일 전 퇴사처리 등)",
-      "* 보다 자세한 사항은 첨부파일의 채용공고문을 참조"
-    ],
-    "pref": [
-      "보훈 관련 법령상의 취업지원 대상자, 장애인, 국민기초생활 수급대상자, 한부모가족 지원대상자, 북한이탈주민, 다문화가족, 자립준비청년, LH SNS 서포터즈 수상자 * 보다 자세한 사항은 첨부파일의 채용공고문을 참조"
-    ],
-    "cond": [
-      "채용구분: 신입",
-      "고용형태: 청년인턴(체험형)",
-      "근무지: 서울,인천,대전,대구,부산,울산,경기,강원,충남,충북,경북,경남,전북,제주,세종,전남광주",
-      "채용인원: 780명"
-    ],
-    "alts": [
-      {
-        "site": "잡알리오",
-        "url": "https://job.alio.go.kr/recruitview.do?idx=308272"
-      }
-    ],
-    "kind": "공기업"
-  },
-  {
-    "id": "al308291",
-    "site": "잡알리오",
-    "title": "2027년 한국남동발전(주) 신입사원 채용공고",
-    "company": "한국남동발전(주)",
-    "group": "",
-    "location": "인천 외 4",
-    "career": "신입",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~ 01/06",
-    "tags": "공공기관 · NCS 기계",
-    "url": "https://job.alio.go.kr/recruitview.do?idx=308291",
-    "duty": [
-      "NCS/분야: 경영.회계.사무,건설,기계,화학,전기.전자,정보통신,환경.에너지.안전",
-      "NCS/분야: 사무직,기술직"
-    ],
-    "req": [
-      "○ 연령 : 제한없음(단, 취업규칙상 정년(만60세) 초과자 제외)",
-      "○ 학력 : 제한없음",
-      "○ 자격 : [일반]제한없음, [보훈] 보훈관련법에 의한 취업지원대상자, [장애] 「장애인고용촉진 및 직업재활법」에 의한 장애인 등록자",
-      "○ 외국어 : [일반] 토익 700점이상, [보훈,장애] 토익 500점이상",
-      "※ 기타 어학성적 환산점수 인정(채용공고문 붙임3 참조)",
-      "○ 병역 : 병역법 제76조에서 정한 병역의무 불이행 사실이 없는 자",
-      "※ 현역은 최종합격자 발표 전일까지 전역이 가능한 자",
-      "○ 기타 : 인사관리규정 제11조 결격사유에 해당하지 않는 자, 입사일부터 정상근무가 가능한자"
-    ],
-    "pref": [
-      "취업지원대상자, 장애인, 저소득층, 다문화가정, 자립준비청년, 발전소 주변지역주민, 북한이탈주민, 시간선택제 근로자(당사 재직자), 체험형인턴 우수자 등"
-    ],
-    "cond": [
-      "채용구분: 신입",
-      "고용형태: 정규직",
-      "근무지: 인천,경기,강원,경남,전남광주",
-      "채용인원: 109명"
-    ],
-    "alts": [
-      {
-        "site": "잡알리오",
-        "url": "https://job.alio.go.kr/recruitview.do?idx=308291"
-      }
-    ],
-    "kind": "공기업"
   }
 ];
-const UPDATED = "2026-12-29 23:12";
+const UPDATED = "2026-12-30 07:35";
