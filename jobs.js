@@ -147,64 +147,6 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55874793",
-    "site": "사람인",
-    "title": "[기계설계] 27년 사원모집 (자동화시스템 설계)",
-    "company": "㈜북두엔지니어링",
-    "group": "",
-    "location": "인천 남동구",
-    "career": "신입",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "오늘마감",
-    "tags": "기계설계 , 기구설계 , 장비설계 , 3D설계 , 자동화설계 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55874793",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55874793",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55874793",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55874793",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55874793",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "자동화시스템 설계",
-      "제품 개발 및 개선",
-      "제작 공정 관리",
-      "기술 지원 및 상담",
-      "설계실 부서 소속으로 함께할 예정이에요."
-    ],
-    "req": [
-      "신입",
-      "대학졸업(2,3년)이상, 졸업 예정자 지원가능",
-      "전공: 기계/자동차/조선공학"
-    ],
-    "pref": [
-      "전공: 공학계열",
-      "보유역량: 영어가능자, 인근거주자, 해외근무 가능자, 해당직무 근무경험, CAD/CAM 능숙자, 해당직무 알바경험, 해당직무 인턴경력",
-      "외국어1: TOEIC 700급(점) 이상",
-      "자격증: 기계설계산업기사"
-    ],
-    "cond": [
-      "고용형태 : 정규직 (수습 3개월)",
-      "급여 : 면접 후 결정",
-      "근무지 : 인천 남동구 능허대로577번길 150",
-      "근무요일/시간 : 주 5일(월~금) 09:00~18:00"
-    ]
-  },
-  {
     "id": "sr55751314",
     "site": "사람인",
     "title": "[픽스로봇] 자동화장비 기계설계·개발 채용",
@@ -219,6 +161,10 @@ const JOBS = [
     "tags": "기계설계 , 기계",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55751314",
     "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55751314",
+        "site": "사람인"
+      },
       {
         "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55751314",
         "site": "사람인"
@@ -247,58 +193,6 @@ const JOBS = [
       "경조휴가",
       "업무 관련 교육 지원",
       "업무 관련 자격증 취득 지원"
-    ]
-  },
-  {
-    "id": "sr55943696",
-    "site": "사람인",
-    "title": "[신입] 반도체·LCD 검사 및 자동화설비 기계설계 모집",
-    "company": "(주)제이티아이",
-    "group": "",
-    "location": "경기 오산시",
-    "career": "신입",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~ 01/28(목)",
-    "tags": "기계설계 , 기구설계 , 메카트로닉스 , 기계 , 기계설계 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55943696",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55943696",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55943696",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55943696",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50606441",
-        "site": "잡코리아"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "반도체 및 LCD 검사장비 기구 기계 설계",
-      "자동화설비 설계 관련 업무",
-      "프로젝트 일정 및 진행 관리"
-    ],
-    "req": [
-      "신입",
-      "학력무관"
-    ],
-    "pref": [
-      "컴퓨터활용능력 우수, 인근거주자, 운전가능자, 해당직무 근무경험, CAD/CAM 능숙자"
-    ],
-    "cond": [
-      "고용형태 : 정규직 (수습 3개월)",
-      "급여 : 면접 후 결정",
-      "근무지 : 경기 오산시 가장산업서로 11-16",
-      "근무일수/시간 : 주 5일(월~금) 09:00~18:00"
     ]
   },
   {
@@ -509,47 +403,55 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55876348",
+    "id": "sr55943696",
     "site": "사람인",
-    "title": "기계설계 신입 모집",
-    "company": "(주)우일테크",
+    "title": "[신입] 반도체·LCD 검사 및 자동화설비 기계설계 모집",
+    "company": "(주)제이티아이",
     "group": "",
-    "location": "충남 천안시 서북구",
+    "location": "경기 오산시",
     "career": "신입",
-    "edu": "고졸↑",
+    "edu": "학력무관",
     "type": "정규직",
-    "pay": "3,300 만원",
-    "deadline": "17시마감",
-    "tags": "기계설계 , 기구설계 , 금속",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55876348",
+    "pay": "",
+    "deadline": "~ 01/28(목)",
+    "tags": "기계설계 , 기구설계 , 메카트로닉스 , 기계 , 기계설계 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55943696",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55876348",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55943696",
         "site": "사람인"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55876348",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55943696",
         "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55943696",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50606441",
+        "site": "잡코리아"
       }
     ],
-    "kind": "미확인",
+    "kind": "중소기업",
     "duty": [
-      "2D, 3D-캐드 기계 설계 /기계 보정"
+      "반도체 및 LCD 검사장비 기구 기계 설계",
+      "자동화설비 설계 관련 업무",
+      "프로젝트 일정 및 진행 관리"
     ],
     "req": [
       "신입",
-      "고등학교졸업이상"
+      "학력무관"
     ],
     "pref": [
-      "전공: 금속/비금속공학",
-      "보유역량: 문서작성 우수자, 청년우대 영어 중, 직접입력",
-      "자격증: 3D CAD, 2D CAD"
+      "컴퓨터활용능력 우수, 인근거주자, 운전가능자, 해당직무 근무경험, CAD/CAM 능숙자"
     ],
     "cond": [
-      "고용형태 : 정규직",
-      "급여 : 연봉 3,300만원",
-      "근무지 : 충남 천안시 서북구 성거읍 천흥4길 57-1",
-      "근무요일/시간 : 주 5일(월~금)"
+      "고용형태 : 정규직 (수습 3개월)",
+      "급여 : 면접 후 결정",
+      "근무지 : 경기 오산시 가장산업서로 11-16",
+      "근무일수/시간 : 주 5일(월~금) 09:00~18:00"
     ]
   },
   {
@@ -654,53 +556,6 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55713578",
-    "site": "사람인",
-    "title": "기계 설계 catia 신입 채용 공고",
-    "company": "(주)탑씨엔이",
-    "group": "",
-    "location": "경남 창원시",
-    "career": "신입",
-    "edu": "고졸↑",
-    "type": "정규직",
-    "pay": "3,000 만원",
-    "deadline": "오늘마감",
-    "tags": "기계설계 , 기구설계 , 3D설계 , AutoCAD , 기술설계 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713578",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713578",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713578",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713578",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "catia 를 이용한 철도차량 2d 3d 설계",
-      "설계팀 부서 소속, 사원 직급으로 함께할 예정이에요."
-    ],
-    "req": [
-      "신입",
-      "고등학교졸업이상, 졸업 예정자 지원가능"
-    ],
-    "pref": [
-      "보유역량: 컴퓨터활용능력 우수, 엑셀 고급능력자, CAD/CAM 능숙자"
-    ],
-    "cond": [
-      "고용형태 : 정규직 (수습 3개월)",
-      "급여 : 연봉 3,000만원",
-      "근무지 : 경남 창원시 성산구 창원대로 488 현대로템 창원공장 내",
-      "근무요일/시간 : 주 5일(월~금) 08:00~17:00"
-    ]
-  },
-  {
     "id": "sr55805269",
     "site": "사람인",
     "title": "물류자동화 에디슨에서 신입 기계/자동화 설계 채용",
@@ -715,6 +570,10 @@ const JOBS = [
     "tags": "기계설계 , 설계엔지니어 , 3D설계 , AutoCAD , 자동화설계 외",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805269",
     "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805269",
+        "site": "사람인"
+      },
       {
         "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805269",
         "site": "사람인"
@@ -1023,6 +882,14 @@ const JOBS = [
     "tags": "건축기사 , 전기기사 , 배관설계 , 전기설계 , 건축설비 외",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55771920",
     "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55771920",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55771920",
+        "site": "사람인"
+      },
       {
         "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55771920",
         "site": "사람인"
@@ -1481,7 +1348,7 @@ const JOBS = [
     "edu": "초대졸↑",
     "type": "정규직",
     "pay": "",
-    "deadline": "~ 01/02(토)",
+    "deadline": "내일마감",
     "tags": "기계설계 , 기구설계 , 설계엔지니어 , 장비설계 , AutoCAD 외",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55856743",
     "alts": [
@@ -1764,84 +1631,6 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55427708",
-    "site": "사람인",
-    "title": "[코스피 상장사] ㈜원림 부산공장 부문별 모집",
-    "company": "(주)원림",
-    "group": "",
-    "location": "부산전체",
-    "career": "신입",
-    "edu": "대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "오늘마감",
-    "tags": "기계설계 , 단순생산직 , 생산관리 , 품질검사원 , 생산설계 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55427708",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55427708",
-        "site": "사람인"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [
-      "자격요건 및 우대사항",
-      "인원",
-      "생산관리",
-      "ㆍ생산관리",
-      "ㆍ출하관리",
-      "ㆍ외주업체관리",
-      "ㆍ학력 : 대졸 이상",
-      "ㆍ경력 : 신입",
-      "ㆍ운전면허 및 자기차량 보유자 우대",
-      "ㆍ관련학과 전공자 우대",
-      "1명",
-      "품질관리",
-      "ㆍ검사업무(수입,공정)",
-      "ㆍ공정품질관리/고객사 대응"
-    ],
-    "req": [
-      "ㆍ경력",
-      "ㆍ즉시 면접 및 출근 가능자",
-      "ㆍ화확공학 또는 공과대 졸업자",
-      "관련 자격증 보유자",
-      "유관 업무 경험자 우대",
-      "0명"
-    ],
-    "pref": [],
-    "cond": [
-      "ㆍ근무형태 : 정규직 수습기간 1개월",
-      "ㆍ급여 : 면접 후 결정",
-      "ㆍ직급/직책 : 면접 후 결정"
-    ]
-  },
-  {
-    "id": "sr55719284",
-    "site": "사람인",
-    "title": "2027학년도 국비지원 직업교육생 모집",
-    "company": "한국폴리텍대학서울강서캠퍼스",
-    "group": "",
-    "location": "서울 강서구",
-    "career": "신입",
-    "edu": "학력무관",
-    "type": "교육생",
-    "pay": "",
-    "deadline": "오늘마감",
-    "tags": "기계설계 , 보안컨설팅 , 정보보안 , 핀테크 , 콘텐츠관리 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55719284",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55719284",
-        "site": "사람인"
-      }
-    ],
-    "kind": "대기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
     "id": "sr55945842",
     "site": "사람인",
     "title": "2026 한국요꼬가와전기 신입/인턴 모집",
@@ -1921,6 +1710,60 @@ const JOBS = [
     ]
   },
   {
+    "id": "sr55974177",
+    "site": "사람인",
+    "title": "[KCC 실리콘] 공무(기계)부문 신입사원 채용",
+    "company": "(주)케이씨씨실리콘",
+    "group": "",
+    "location": "전북 완주군",
+    "career": "신입",
+    "edu": "대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/06(수)",
+    "tags": "시설관리 , 공정설계 , 에너지관리 , 공무 , 공조냉동기사 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55974177",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55974177",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55974177",
+        "site": "사람인"
+      }
+    ],
+    "kind": "대기업",
+    "duty": [
+      "ㆍ기계 설비 유지/보수 및 현장 관리",
+      "ㆍ설비 개선, 시설 투자 업무 진행"
+    ],
+    "req": [
+      "ㆍ기계 관련 전공 학사 학위 이상 소지자",
+      "(2027년 2월 졸업 예정자는 2027년 1월 내 입사 가능 시 지원 가능)",
+      "ㆍ전학기 평균 학점 3.0 이상 (4.5점 만점 기준)",
+      "ㆍTOEIC Speaking 160점 이상 또는 OPIc의 경우 IH 이상 유효 성적 보유 필수",
+      "(단, 해당 성적 미보유 시 TOEIC 900점 이상 유효 성적으로 대체 가능)"
+    ],
+    "pref": [
+      "ㆍ관련 자격증 소지자 (고압가스, 냉동공조, 에너지관리, 설비보전 등 산업기사 이상)",
+      "ㆍ화학 제조 공정 유경험자",
+      "ㆍ영어회화 가능자",
+      "근무지",
+      "ㆍ전주",
+      "처우",
+      "고용형태",
+      "ㆍ정규직 (※ 3개월 수습기간 운영)",
+      "근무지 주소",
+      "ㆍ전주공장 (전라북도 완주군 봉동읍 과학로 801(용암리 844))",
+      "연봉",
+      "ㆍ당사 내규에 따름",
+      "복리후생",
+      "01"
+    ],
+    "cond": []
+  },
+  {
     "id": "sr55950884",
     "site": "사람인",
     "title": "(주)세명기업 기술3팀 신입사원 모집",
@@ -1958,141 +1801,6 @@ const JOBS = [
       "급여 : 연봉 4,600만원",
       "근무지 : 경북 경산시 진량읍 공단4로 20",
       "근무일수/시간 : 주 5일(월~금) 08:00~18:00"
-    ]
-  },
-  {
-    "id": "sr55953571",
-    "site": "사람인",
-    "title": "자동차 차체 생산 자동화 설비 조립 및 설치 직무 채용",
-    "company": "(주)신독",
-    "group": "",
-    "location": "경북 성주군",
-    "career": "신입",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "3,000 만원",
-    "deadline": "~ 01/28(목)",
-    "tags": "자동화라인 , 생산자동화 , FA(공장자동화) , 지그 , 좌식근무 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55953571",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55953571",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55953571",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "㈜신독 은 자동차 차체와 전기차 배터리 부품을 생산하는",
-      "'자동화 설비(FA시스템)'를 직접 설계·제작하는 35년 업력의 엔지니어링 기업입니다.",
-      "현대·기아자동차를 비롯한 국내외 완성차 및 1차 협력사에 설비를 공급하고 있습니다.",
-      "생산팀은 자동화 설비를 처음부터 끝까지 완성하는 팀입니다.",
-      "설계 도면을 바탕으로 본사 공장에서 JIG, 베이스 등 부품을 조립해 설비를 완성하고,",
-      "담당한 프로젝트가 고객사 공장에 설치될 때까지 함께 이동하여 마무리하는 '제작의 시작과 끝을 함께하는' 업무를 담당합니다.",
-      "[본사 조립] 설계 도면에 따라 JIG, 베이스 등 자동화 설비(용접·조립 로봇 라인) 사내 조립",
-      "[프로젝트 단위 진행] 신규 차종 등 프로젝트 단위로 담당 배정되어 본사에서 조립한 설비를 설치까지 참여",
-      "[현장 설치·시운전] 고객사 공장 설치 및 시운전을 통한 설비 작동 상태·품질 기준 충족 여부 확인",
-      "[양산 대응] 양산 초기 발생하는 품질·설비 문제 원인 분석 및 개선 조치",
-      "[출장 기간] 담당 프로젝트 규모·특성에 따라 출장 기간 변동 (프로젝트 종료 후 본사 복귀)",
-      "[출장 지역] 국내(대구·영천·경주·천안아산 등), 해외(미국·인도·유럽 등)"
-    ],
-    "req": [
-      "신입",
-      "학력무관",
-      "전문대학(2·3년제) 이상 졸업 또는 졸업예정자",
-      "국내외 현장 출장 근무 가능자",
-      "전공 무관 지원 가능"
-    ],
-    "pref": [
-      "기계·전기·자동차 관련 전공자",
-      "자동차·설비·제조업 현장 실습 또는 근무 경험 보유자",
-      "기본 영어 의사소통 가능자"
-    ],
-    "cond": [
-      "고용형태 : 정규직 (수습 3개월)",
-      "급여 : 연봉 3,000만원(08:00-17:10, 주 40시간 근무)",
-      "근무지 : 경북 성주군 성주읍 성주산업단지로5길 83"
-    ]
-  },
-  {
-    "id": "sr55955841",
-    "site": "사람인",
-    "title": "[코스닥 상장] ㈜에이프로 필드엔지니어 채용 전환형 인턴 채용",
-    "company": "(주)에이프로",
-    "group": "",
-    "location": "경기 시흥시",
-    "career": "인턴",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~ 01/28(목)",
-    "tags": "기술엔지니어 , 자동제어 , 장비제어 , 자동화라인 , 장비/공구 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55955841",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55955841",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55955841",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55955841",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55955841",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55955841",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55955841",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "ㆍ2차전지 활성화 장비 제작 및 현장 Set-up 지원",
-      "ㆍ설비 유지보수 및 현장 기술 대응 지원",
-      "ㆍ해외 고객사 현장 설치 및 기술 지원"
-    ],
-    "req": [
-      "ㆍ학력: 초대졸 이상(2년제, 3년제)",
-      "ㆍ경력: 신입",
-      "ㆍ 해외 출장 가능자",
-      "ㆍ기계·전기 ·전자 등 관련 분야에 대한 지식을 보유하신 분",
-      "ㆍ2차전지 산업 및 장비 분야에 높은 관심을 보유하신 분",
-      "ㆍ현장 중심의 업무 환경에 대한 적응력 및 원활한 커뮤니케이션 역량을 갖추신 분",
-      "ㆍ적극적이고 도전적인 업무 자세를 갖추신 분"
-    ],
-    "pref": [
-      "ㆍ전공: 기계공학, 전기공학, 전자공학 등 유관 공학계열",
-      "ㆍ기계 및 전기 관련 자격증을 소지하신 분",
-      "ㆍAuto CAD, SolidWorks 등 설계 Tool 활용 가능하신 분",
-      "비고",
-      "3개월 인턴십 종료 후 직무역량 및 평가 결과에 따라 정규직 전환이 가능한 [채용전환형 인턴십 프로그램] 입니다. 지원 전 해당 내용을 반드시 확인해 주시기 바랍니다.",
-      "본 포지션은 정규직 전환 후 해외 고객사 출장을 통해 현지 설비 Set-up 및 유지보수 업무를 수행할 수 있으며, 주요 출장 국가는 미국 입니다.",
-      "해외 출장 업무 수행 시 별도 인센티브 가 지급됩니다.",
-      "시화",
-      "공통자격요건",
-      "해외여행에 결격사유가 없는 자",
-      "해당부문 자격증 소지자 우대",
-      "외국어(영어 등) 능통자 우대",
-      "국가보훈대상자는 관계법령에 의거 우대"
-    ],
-    "cond": [
-      "ㆍ 근무형태 : 정규직(수습기간)- 3개월",
-      "ㆍ 근무일시 : 주 5일(월~금) 09:00~18:00",
-      "ㆍ 근무지역 : 경기도 시흥시 정왕동 2825-5, 에이프로 시화 R&D센터",
-      "제출서류",
-      "ㆍ이력서, 자기소개서"
     ]
   },
   {
@@ -2355,6 +2063,51 @@ const JOBS = [
     "cond": []
   },
   {
+    "id": "sr55969558",
+    "site": "사람인",
+    "title": "[오로스테크놀로지]Field Application Engineer 계약직 채용",
+    "company": "(주)오로스테크놀로지",
+    "group": "",
+    "location": "경기 화성시 동탄구",
+    "career": "신입",
+    "edu": "대졸↑",
+    "type": "계약직",
+    "pay": "",
+    "deadline": "~ 01/30(토)",
+    "tags": "유지보수 , 기계",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55969558",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55969558",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "고객사이트 내 Ellipsometer Application 평가 및 공정 조건 최적화 지원",
+      "고객사 JEP(Joint Evaluation Project) 수행 및 평가 결과 분석·보고",
+      "장비 Set-up, Process Test 진행 및 데이터 취합·정리",
+      "고객사 요구사항 파악 및 내부 개발·설계 부서와의 기술 이슈 협의",
+      "평가 이슈 발생 시 현장 1차 대응 및 개선안 도출 지원"
+    ],
+    "req": [],
+    "pref": [
+      "반도체 장비 또는 공정(Photo, Etch, Metrology 등) 이해도가 있는 분",
+      "데이터 분석 Tool(Python, MATLAB, Excel 등) 활용 가능자",
+      "영어 가능자 (기술 문서 작성 및 해외 고객 대응)",
+      "고객사 상주 및 이천·동탄 근무 가능자",
+      "근무지",
+      "이천",
+      "근무지",
+      "ㆍ기타 필수 사항"
+    ],
+    "cond": [
+      "ㆍ 근무형태 : 정규직(수습기간)- 3개월",
+      "ㆍ 근무일시 : 08:00~17:00",
+      "ㆍ 근무지역 : 이천"
+    ]
+  },
+  {
     "id": "sr55952929",
     "site": "사람인",
     "title": "구매팀 신입 정규직 채용",
@@ -2484,7 +2237,7 @@ const JOBS = [
     "edu": "초대졸↑",
     "type": "정규직",
     "pay": "",
-    "deadline": "~ 01/02(토)",
+    "deadline": "내일마감",
     "tags": "기계설계 , 기구설계 , 설계엔지니어 , 기술설계 , 연구원 외",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756784",
     "alts": [
@@ -2574,66 +2327,6 @@ const JOBS = [
     "pref": [],
     "cond": [
       "고용형태 : 계약직 (최종 합격자는 전문직 신분으로 입사 후 1년 후 심사를 통해 정규직으로 전환됩니다.) • 급여 : 면접 후 결정 • 근무지 : 포항"
-    ]
-  },
-  {
-    "id": "sr55721822",
-    "site": "사람인",
-    "title": "자율주행차 개조 엔지니어 (용인 근무)",
-    "company": "(주)에이스웍스코리아",
-    "group": "",
-    "location": "경기 용인시",
-    "career": "신입",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "오늘마감",
-    "tags": "기계설계 , 3D설계 , 기술엔지니어 , H/W , 기계조작원 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55721822",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55721822",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "ㆍ연구개발 목적 차량 개조 : 일반 차량을 자율주행 연구용 차량으로 개조하는",
-      "전반적인 하드웨어 작업",
-      "ㆍ자율주행 모듈 설치 : 자율주행에 필요한 각종 센서(LiDAR, Camera 등)와 제어 장치",
-      "(Actuator), 컴퓨팅 모듈 등 설치",
-      "ㆍ전장 배선 작업 : 차량 내부의 전원 공급 및 신호 전달을 위한 배선 작업(Harnessing)",
-      "ㆍ차량 시험 지원 : 개조된 차량의 하드웨어 상태 점검, 시험 운행 시 필요한",
-      "하드웨어 지원 및 결과 보고서 작성"
-    ],
-    "req": [
-      "ㆍ자동차/기계/전장 관련 업무 경험자",
-      "ㆍ차량 구조 및 전기배선에 대한 이해",
-      "ㆍ자차 출퇴근 가능자"
-    ],
-    "pref": [
-      "ㆍ전장 하네스 제작 또는 배선 작업 경험",
-      "ㆍ3D 설계 툴(SOLIDWORKS, CATIA 등) 활용 경험",
-      "ㆍ특수 차량 개조 관련 프로젝트 경험",
-      "ㆍ자작자동차 제작 경험",
-      "ㆍ전장 하네스 제작 또는 배선 작업 경험",
-      "ㆍ협업 및 현장 대응 능력"
-    ],
-    "cond": [
-      "ㆍ근무형태 : 정규직(수습기간 3개월)",
-      "ㆍ근무일시 : 주 5일(월~금)",
-      "ㆍ급여조건 : 협의 후 결정",
-      "복리후생",
-      "[ 쾌적한 근무환경 ]",
-      "[ 건강/가족지원 ]",
-      "ㆍ유연근무제 (출퇴근시간 선택)",
-      "ㆍ강남권 : 역삼역-선릉역",
-      "ㆍ원두커피와 과자, 음료수 등 간식 무제한 제공",
-      "ㆍ라운지, 수면실, 샤워실, 옥상쉼터 등",
-      "편안한 휴식공간",
-      "ㆍ외부주차장 월정기권 지원",
-      "ㆍ전동킥보드 월정기권 지원",
-      "ㆍ전직원 종합건강검진 지원"
     ]
   },
   {
@@ -2810,116 +2503,6 @@ const JOBS = [
       "[이 일을 3년 하면]",
       "발전소·연료전지 발전소 가스 설비 프로젝트 하나를 문서부터 검사까지 맡습니다",
       "P&ID·Data Sheet·PSM 자료를 읽고 고치며, 고객 코멘트와 가스안전공사 검사에 직접 대응합니다"
-    ]
-  },
-  {
-    "id": "sr55834334",
-    "site": "사람인",
-    "title": "우신특수강(주) 생산부(생산관리) 신입 모집",
-    "company": "우신특수강(주)",
-    "group": "",
-    "location": "경북 영천시",
-    "career": "신입",
-    "edu": "대졸↑",
-    "type": "정규직",
-    "pay": "4,400 만원",
-    "deadline": "오늘마감",
-    "tags": "기계설계 , 기술설계 , 생산관리 , 공정엔지니어 , 공정설계 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55834334",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55834334",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55834334",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "생산 라인 운영 및 관리",
-      "생산계획 수립 및 조정",
-      "생산 효율성 향상 조율",
-      "설비 부하 관리",
-      "작업 흐름 최적화 방안",
-      "공정별 가동율을 분석하고 개선 등..",
-      "생산부-생산관리 부서 소속으로 함께할 예정이에요."
-    ],
-    "req": [
-      "신입",
-      "대학교졸업(4년)이상, 졸업 예정자 지원가능",
-      "전공: 금속/비금속공학, 신소재/재료공학, 공학계열"
-    ],
-    "pref": [
-      "보유역량: 해당직무 인턴경력, 컴퓨터활용능력 우수, 인근거주자, 운전가능자, 차량소지자, 해당직무 근무경험, 문서작성 우수자, 엑셀 고급능력자, 지방근무 가능자",
-      "자격증: 3톤미만지게차"
-    ],
-    "cond": [
-      "고용형태 : 정규직 (수습 3개월)",
-      "급여 : 연봉 4,400만원",
-      "근무지 : 경북 영천시 영천산단로 120",
-      "근무일수/시간 : 08:30~19:00 (토요일 근무 있을수 있음)"
-    ]
-  },
-  {
-    "id": "sr55949709",
-    "site": "사람인",
-    "title": "기계·기구 개발 신입 연구원 모집",
-    "company": "(주)트라코월드",
-    "group": "",
-    "location": "경기 화성시 동탄구",
-    "career": "신입",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~ 01/28(목)",
-    "tags": "기계설계 , 기구설계 , 설계엔지니어 , 장비설계 , AutoCAD 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55949709",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55949709",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55949709",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55949709",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55949709",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "기계·기구 설계 및 도면 작성",
-      "연구소 개발제품 설계 지원",
-      "시제품 제작 및 테스트 지원",
-      "제품 개선 및 개발업무 지원"
-    ],
-    "req": [
-      "신입",
-      "학력 무관",
-      "CAD 사용 가능자",
-      "기계·기구 설계 및 제품개발에 관심이 있는 분"
-    ],
-    "pref": [
-      "AutoCAD, SolidWorks 등 설계 프로그램 사용 가능자",
-      "기계 관련 전공 또는 관련 교육 이수자",
-      "제품개발 및 제조에 관심이 많은 분",
-      "적극적으로 배우고 성장하려는 분"
-    ],
-    "cond": [
-      "근무지",
-      "경기도 화성시 동탄 연구소",
-      "고용형태",
-      "정규직 / 신입",
-      "학력",
-      "무관"
     ]
   },
   {
@@ -3321,47 +2904,60 @@ const JOBS = [
     "cond": []
   },
   {
-    "id": "sr55879470",
+    "id": "sr55953571",
     "site": "사람인",
-    "title": "디지털공급망사업센터 연구과제 업무 보조 계약직(신입) 채용",
-    "company": "(재)한국기계전기전자시험연구원",
+    "title": "자동차 차체 생산 자동화 설비 조립 및 설치 직무 채용",
+    "company": "(주)신독",
     "group": "",
-    "location": "경기 군포시",
+    "location": "경북 성주군",
     "career": "신입",
-    "edu": "초대졸↑",
-    "type": "기간제·계약직",
-    "pay": "3,480 만원",
-    "deadline": "오늘마감",
-    "tags": "기술엔지니어 , 부품설계 , 로봇엔지니어 , 연구원 , 인증심사원 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55879470",
+    "edu": "학력무관",
+    "type": "정규직",
+    "pay": "3,000 만원",
+    "deadline": "~ 01/28(목)",
+    "tags": "자동화라인 , 생산자동화 , FA(공장자동화) , 지그 , 좌식근무 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55953571",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55879470",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55953571",
         "site": "사람인"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55879470",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55953571",
         "site": "사람인"
       }
     ],
-    "kind": "미확인",
+    "kind": "중소기업",
     "duty": [
-      "케이블 분야 KC/KS인증시험 및 의뢰시험·검사 보조",
-      "관련 행정업무 지원"
+      "㈜신독 은 자동차 차체와 전기차 배터리 부품을 생산하는",
+      "'자동화 설비(FA시스템)'를 직접 설계·제작하는 35년 업력의 엔지니어링 기업입니다.",
+      "현대·기아자동차를 비롯한 국내외 완성차 및 1차 협력사에 설비를 공급하고 있습니다.",
+      "생산팀은 자동화 설비를 처음부터 끝까지 완성하는 팀입니다.",
+      "설계 도면을 바탕으로 본사 공장에서 JIG, 베이스 등 부품을 조립해 설비를 완성하고,",
+      "담당한 프로젝트가 고객사 공장에 설치될 때까지 함께 이동하여 마무리하는 '제작의 시작과 끝을 함께하는' 업무를 담당합니다.",
+      "[본사 조립] 설계 도면에 따라 JIG, 베이스 등 자동화 설비(용접·조립 로봇 라인) 사내 조립",
+      "[프로젝트 단위 진행] 신규 차종 등 프로젝트 단위로 담당 배정되어 본사에서 조립한 설비를 설치까지 참여",
+      "[현장 설치·시운전] 고객사 공장 설치 및 시운전을 통한 설비 작동 상태·품질 기준 충족 여부 확인",
+      "[양산 대응] 양산 초기 발생하는 품질·설비 문제 원인 분석 및 개선 조치",
+      "[출장 기간] 담당 프로젝트 규모·특성에 따라 출장 기간 변동 (프로젝트 종료 후 본사 복귀)",
+      "[출장 지역] 국내(대구·영천·경주·천안아산 등), 해외(미국·인도·유럽 등)"
     ],
     "req": [
-      "학력: 대졸(2,3년제) 이상",
-      "전공: 무관",
-      "경력: 무관",
-      "우대사항: KS Q ISO/IEC 17025 운영실무(시험) 자격 소지자"
+      "신입",
+      "학력무관",
+      "전문대학(2·3년제) 이상 졸업 또는 졸업예정자",
+      "국내외 현장 출장 근무 가능자",
+      "전공 무관 지원 가능"
     ],
-    "pref": [],
+    "pref": [
+      "기계·전기·자동차 관련 전공자",
+      "자동차·설비·제조업 현장 실습 또는 근무 경험 보유자",
+      "기본 영어 의사소통 가능자"
+    ],
     "cond": [
-      "고용형태 : 계약직 (기간제) 1년 (근무기간: 2027.1.1.~2027.12.31.까지)",
-      "급여 : 연봉기준 3,480만원",
-      "근무지 : 경기 군포시 흥안대로27번길 22",
-      "근무일수/시간 : 주 5일(월~금) 09:00~18:00",
-      "과제명: 비가교 올레핀계 공중합체 기반 해상풍력용 66kV 이상급 웻타입 (Wet –type) 케이블 핵심 절연소재 국산화 및 제품화 기술 개발"
+      "고용형태 : 정규직 (수습 3개월)",
+      "급여 : 연봉 3,000만원(08:00-17:10, 주 40시간 근무)",
+      "근무지 : 경북 성주군 성주읍 성주산업단지로5길 83"
     ]
   },
   {
@@ -3408,40 +3004,81 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55722232",
+    "id": "sr55955841",
     "site": "사람인",
-    "title": "[이천] 필드엔지니어 신입 채용(Scrubber)",
-    "company": "유니셈㈜",
+    "title": "[코스닥 상장] ㈜에이프로 필드엔지니어 채용 전환형 인턴 채용",
+    "company": "(주)에이프로",
     "group": "",
-    "location": "경기 이천시",
-    "career": "신입",
-    "edu": "학력무관",
+    "location": "경기 시흥시",
+    "career": "인턴",
+    "edu": "초대졸↑",
     "type": "정규직",
     "pay": "",
-    "deadline": "오늘마감",
-    "tags": "기술엔지니어 , 기계조작원 , 반도체설계 , 반도체",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55722232",
+    "deadline": "~ 01/28(목)",
+    "tags": "기술엔지니어 , 자동제어 , 장비제어 , 자동화라인 , 장비/공구 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55955841",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55722232",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55955841",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55955841",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55955841",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55955841",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55955841",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55955841",
         "site": "사람인"
       }
     ],
-    "kind": "중견기업",
+    "kind": "중소기업",
     "duty": [
-      "ㆍ반도체장비(Scrubber) Set-up 및 유지보수 ㆍ고객사(SK하이닉스) 반도체 공정 內 근무 ㆍCustomer Service 업무",
-      "[우대사항] ㆍ반도체장비 CS업무 경력자 ㆍ관련 자격증 소지자 ㆍ클린룸 및 FAB 입실 경험자 (방진복,방진마스크 착용) ㆍ본인 외 지인 등 동반 입사지원 가능 ㆍ보훈대상자",
-      "근무시간 : 08 :00 ~ 17:00(연장/야간 교대근무 있음)",
-      "상황에 따라 2차면접이 진행될 수 있습니다.",
-      "채용완료시 채용공고가 조기종료 될 수 있습니다.",
-      "ㆍ기타 필수 사항"
+      "ㆍ2차전지 활성화 장비 제작 및 현장 Set-up 지원",
+      "ㆍ설비 유지보수 및 현장 기술 대응 지원",
+      "ㆍ해외 고객사 현장 설치 및 기술 지원"
     ],
-    "req": [],
-    "pref": [],
+    "req": [
+      "ㆍ학력: 초대졸 이상(2년제, 3년제)",
+      "ㆍ경력: 신입",
+      "ㆍ 해외 출장 가능자",
+      "ㆍ기계·전기 ·전자 등 관련 분야에 대한 지식을 보유하신 분",
+      "ㆍ2차전지 산업 및 장비 분야에 높은 관심을 보유하신 분",
+      "ㆍ현장 중심의 업무 환경에 대한 적응력 및 원활한 커뮤니케이션 역량을 갖추신 분",
+      "ㆍ적극적이고 도전적인 업무 자세를 갖추신 분"
+    ],
+    "pref": [
+      "ㆍ전공: 기계공학, 전기공학, 전자공학 등 유관 공학계열",
+      "ㆍ기계 및 전기 관련 자격증을 소지하신 분",
+      "ㆍAuto CAD, SolidWorks 등 설계 Tool 활용 가능하신 분",
+      "비고",
+      "3개월 인턴십 종료 후 직무역량 및 평가 결과에 따라 정규직 전환이 가능한 [채용전환형 인턴십 프로그램] 입니다. 지원 전 해당 내용을 반드시 확인해 주시기 바랍니다.",
+      "본 포지션은 정규직 전환 후 해외 고객사 출장을 통해 현지 설비 Set-up 및 유지보수 업무를 수행할 수 있으며, 주요 출장 국가는 미국 입니다.",
+      "해외 출장 업무 수행 시 별도 인센티브 가 지급됩니다.",
+      "시화",
+      "공통자격요건",
+      "해외여행에 결격사유가 없는 자",
+      "해당부문 자격증 소지자 우대",
+      "외국어(영어 등) 능통자 우대",
+      "국가보훈대상자는 관계법령에 의거 우대"
+    ],
     "cond": [
       "ㆍ 근무형태 : 정규직(수습기간)- 3개월",
-      "ㆍ 근무일시 :",
-      "ㆍ 근무지역 : 경기도 이천시 대월면 대산로 247번길 2, 1동 2층"
+      "ㆍ 근무일시 : 주 5일(월~금) 09:00~18:00",
+      "ㆍ 근무지역 : 경기도 시흥시 정왕동 2825-5, 에이프로 시화 R&D센터",
+      "제출서류",
+      "ㆍ이력서, 자기소개서"
     ]
   },
   {
@@ -3677,6 +3314,105 @@ const JOBS = [
     ]
   },
   {
+    "id": "sr55954105",
+    "site": "사람인",
+    "title": "[한비기계(주)] 생산부 (기계 1명 / 전기 1명) 신입사원 모집",
+    "company": "한비기계(주)",
+    "group": "",
+    "location": "경기 안산시 단원구",
+    "career": "신입",
+    "edu": "초대졸↑",
+    "type": "정규직",
+    "pay": "3,600 만원",
+    "deadline": "~ 01/28(목)",
+    "tags": "기술엔지니어 , 기계조작원 , 생산관리 , 용접원 , 제관사 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55954105",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55954105",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55954105",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "1. 기계",
+      "기계 제작 및 조립",
+      "고객사 현장 기술대응 및 유지보수",
+      "기타 기계 설비 관련 업무를 담당하며 프로젝트 진행",
+      "2. 전기",
+      "전기 배선 설치 및 배전반 조립",
+      "PLC 및 자동화 설비 제어 관련 업무 지원",
+      "기타 전기 관련 업무를 담당하며 프로젝트 진행"
+    ],
+    "req": [
+      "신입",
+      "대학졸업(2,3년)이상, 졸업 예정자 지원가능"
+    ],
+    "pref": [],
+    "cond": [
+      "고용형태 : 정규직 (수습 3개월)",
+      "급여 : 연봉 3,600만원",
+      "근무지 : 경기 안산시 단원구 정왕천동로 100, 시화공단 4마 101호",
+      "근무일수/시간 :"
+    ]
+  },
+  {
+    "id": "sr55972099",
+    "site": "사람인",
+    "title": "극한 환경을 위한 로봇 구동팩/냉각 시스템 개발 (인턴십)",
+    "company": "네이버랩스(주)",
+    "group": "",
+    "location": "경기 성남시 분당구",
+    "career": "인턴",
+    "edu": "대졸↑",
+    "type": "인턴직",
+    "pay": "",
+    "deadline": "~ 01/17(일)",
+    "tags": "SE(시스템엔지니어) , 펌웨어 , 로봇엔지니어 , 로봇설계 , 구조해석/설계 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55972099",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55972099",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55972099",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55972099",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55972099",
+        "site": "사람인"
+      }
+    ],
+    "kind": "대기업",
+    "duty": [
+      "200~500W급 모터, 감속기 포함한 구동팩 설계, 제작 및 평가",
+      "모터 드라이버 설계, 제작 및 평가",
+      "워터 칠러 기반 수냉 시스템 설계, 제작 및 평가",
+      "최대 3인 팀 구성"
+    ],
+    "req": [
+      "기계·전자 관련 학부 6학기 수료 이상 (휴학생 및 졸업생, 석사과정 지원가능)",
+      "기구 설계",
+      "회로 설계",
+      "마이크로프로세서 펌웨어 개발",
+      "오실로스코프, 멀티미터 등 기본적인 연구 장비 활용 능력",
+      "AI 개발툴 활용"
+    ],
+    "pref": [],
+    "cond": [
+      "고용형태 : 인턴직 6개월, 입사일정은 개별적으로 조정할 예정이나 27년 3월~8월까지로 우선 고려하고 있습니다. • 급여 : 면접 후 결정 • 근무지 : 경기도 성남시 (1784 사옥)"
+    ]
+  },
+  {
     "id": "sr55902575",
     "site": "사람인",
     "title": "[외국계] Process Engineer 지원 인턴 (공정설계) 채용",
@@ -3795,7 +3531,7 @@ const JOBS = [
     "edu": "학력무관",
     "type": "정규직",
     "pay": "",
-    "deadline": "내일마감",
+    "deadline": "오늘마감",
     "tags": "기술엔지니어 , 공구연마 , 납땜 , 사출금형 , 조립 외",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55731767",
     "alts": [
@@ -3889,6 +3625,10 @@ const JOBS = [
       {
         "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869344",
         "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869344",
+        "site": "사람인"
       }
     ],
     "kind": "중소기업",
@@ -3931,123 +3671,48 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55969558",
+    "id": "sr55868032",
     "site": "사람인",
-    "title": "[오로스테크놀로지]Field Application Engineer 계약직 채용",
-    "company": "(주)오로스테크놀로지",
+    "title": "프론트엔드 개발자 신입 채용",
+    "company": "코닉오토메이션(주)",
     "group": "",
     "location": "경기 화성시 동탄구",
     "career": "신입",
     "edu": "대졸↑",
-    "type": "계약직",
-    "pay": "",
-    "deadline": "~ 01/30(토)",
-    "tags": "유지보수 , 기계",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55969558",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55969558",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "고객사이트 내 Ellipsometer Application 평가 및 공정 조건 최적화 지원",
-      "고객사 JEP(Joint Evaluation Project) 수행 및 평가 결과 분석·보고",
-      "장비 Set-up, Process Test 진행 및 데이터 취합·정리",
-      "고객사 요구사항 파악 및 내부 개발·설계 부서와의 기술 이슈 협의",
-      "평가 이슈 발생 시 현장 1차 대응 및 개선안 도출 지원"
-    ],
-    "req": [],
-    "pref": [
-      "반도체 장비 또는 공정(Photo, Etch, Metrology 등) 이해도가 있는 분",
-      "데이터 분석 Tool(Python, MATLAB, Excel 등) 활용 가능자",
-      "영어 가능자 (기술 문서 작성 및 해외 고객 대응)",
-      "고객사 상주 및 이천·동탄 근무 가능자",
-      "근무지",
-      "이천",
-      "근무지",
-      "ㆍ기타 필수 사항"
-    ],
-    "cond": [
-      "ㆍ 근무형태 : 정규직(수습기간)- 3개월",
-      "ㆍ 근무일시 : 08:00~17:00",
-      "ㆍ 근무지역 : 이천"
-    ]
-  },
-  {
-    "id": "sr55940162",
-    "site": "사람인",
-    "title": "서원풍력기계(주) 영업팀 사무관리직 신입 채용 공고",
-    "company": "서원풍력기계(주)",
-    "group": "",
-    "location": "경기 안양시 동안구",
-    "career": "신입",
-    "edu": "대졸↑",
     "type": "정규직",
-    "pay": "3,800 만원",
-    "deadline": "~ 01/27(수)",
-    "tags": "기술영업 , 영업관리 , 영업직 , 기계 , 기계설계",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55940162",
+    "pay": "",
+    "deadline": "~ 01/15(금)",
+    "tags": "프론트엔드 , 기계",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55868032",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55940162",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55868032",
         "site": "사람인"
       }
     ],
     "kind": "중소기업",
     "duty": [
-      "기술 영업",
-      "바이어 상담",
-      "(Technical, Commercial)",
-      "Project Managing"
+      "ㆍ플랫폼 및 웹 기반 어플리케이션 개발",
+      "ㆍ웹 기반 어플리케이션 개발 및 유지보수",
+      "ㆍEES UI/UX 개발 및 유지보수"
     ],
     "req": [
-      "학력 : 대졸(졸업예정자 가능)",
-      "경력 : 신입",
-      "기계공학 전공자"
+      "ㆍ학력 : 컴퓨터 공학 또는 관련 분야의 대졸 이상 (4년)",
+      "ㆍ해외여행에 결격사유가 없는 분",
+      "ㆍ웹 프론트엔드 개발(HTML, CSS, x-javascript)에 대한 이해가 깊으신 분",
+      "ㆍVue.js 사용 경험이 있으신 분",
+      "ㆍREST API 설계 및 WebSocket에 대한 지식을 갖추신 분"
     ],
     "pref": [
-      "영어가능자",
-      "컴퓨터활용능력 우수",
-      "운전가능자",
-      "기계공학 전공자"
+      "ㆍ반응형 디자인, 웹 접근성, 웹 표준을 고려한 개발 경험이 있으신 분",
+      "ㆍData Visualization 관련 어플리케이션 경험이 있으신 분",
+      "ㆍ3D, XR 어플리케이션 경험이 있으신 분",
+      "ㆍ데브옵스에 대한 이해가 있으신 분",
+      "마감일 및 근무지",
+      "마감일 : 2027년 01월 15일",
+      "근무지",
+      "경기 화성시 동탄구 동탄산단9길 23-12, 8층"
     ],
-    "cond": [
-      "고용형태 : 정규직 (수습 3개월)",
-      "급여 : 연봉 3,800만원",
-      "근무지 : 경기 안양시 동안구 학의로 268-1",
-      "근무일수/시간 :"
-    ]
-  },
-  {
-    "id": "sr55715148",
-    "site": "사람인",
-    "title": "[GC녹십자EM] 화순공무팀 (공조냉동,전기)",
-    "company": "(주)녹십자이엠",
-    "group": "",
-    "location": "전남광주 화순군",
-    "career": "신입",
-    "edu": "초대졸↑",
-    "type": "계약직",
-    "pay": "",
-    "deadline": "오늘마감",
-    "tags": "공조냉동기사 , 전기설비 , 시설관리 , 건설회사",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55715148",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55715148",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55715148",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중견기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
     "cond": []
   },
   {
@@ -4108,47 +3773,57 @@ const JOBS = [
     "cond": []
   },
   {
-    "id": "sr55868032",
+    "id": "sr55971157",
     "site": "사람인",
-    "title": "프론트엔드 개발자 신입 채용",
-    "company": "코닉오토메이션(주)",
+    "title": "Windows개발자 (신입)",
+    "company": "(주)페이타랩",
     "group": "",
-    "location": "경기 화성시 동탄구",
+    "location": "서울 강남구",
     "career": "신입",
     "edu": "대졸↑",
     "type": "정규직",
     "pay": "",
-    "deadline": "~ 01/15(금)",
-    "tags": "프론트엔드 , 기계",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55868032",
+    "deadline": "~ 01/29(금)",
+    "tags": "SE(시스템엔지니어) , S/W , Windows , .NET , C# 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55971157",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55868032",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55971157",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55971223",
         "site": "사람인"
       }
     ],
     "kind": "중소기업",
     "duty": [
-      "ㆍ플랫폼 및 웹 기반 어플리케이션 개발",
-      "ㆍ웹 기반 어플리케이션 개발 및 유지보수",
-      "ㆍEES UI/UX 개발 및 유지보수"
+      "신규 앱 개발 | 주문접수 앱의 기반과 MVP를 만들어요",
+      "React Native·TypeScript와 Electron을 활용해 신규 주문접수 앱의 구조와 핵심 사용자 흐름을 설계하고 MVP를 개발해요.",
+      "기능 이관 | 기존 WPF 앱의 핵심 기능을 새 환경에서 구현해요",
+      "기존 앱의 기능과 구조를 분석해 RESTful API·Socket 통신, 프린터 연동 등 매장 운영에 필요한 기능을 신규 앱으로 옮겨요. 기능별 전환 범위와 순서를 정하고 전체 기능을 단계적으로 탑재합니다.",
+      "배포·전환 | 검증을 거쳐 신규 앱으로 완전히 전환해요",
+      "MVP를 매장에 적용해 기능과 안정성을 검증하고, 적용 매장과 범위를 단계적으로 확대해요. 전환 기간에는 기존 WPF 앱과 신규 앱을 병행 운영하며 운영 영향을 최소화하고, 최종적으로 신규 앱에 완전히 안착하도록 관리합니다.",
+      "◈ 이 역할은 점주님이 매일 사용하는 주문접수 앱을 Electron 기반 React Native로 새롭게 만들고, MVP부터 기존 앱과의 공존을 거쳐 완전 전환까지 전 과정을 경험할 수 있어요."
     ],
     "req": [
-      "ㆍ학력 : 컴퓨터 공학 또는 관련 분야의 대졸 이상 (4년)",
-      "ㆍ해외여행에 결격사유가 없는 분",
-      "ㆍ웹 프론트엔드 개발(HTML, CSS, x-javascript)에 대한 이해가 깊으신 분",
-      "ㆍVue.js 사용 경험이 있으신 분",
-      "ㆍREST API 설계 및 WebSocket에 대한 지식을 갖추신 분"
+      "이 포지션에는 C#·WPF와 .NET Framework에 대한 이해뿐 아니라, React Native·TypeScript로 개발해본 경험과 RESTful API 연동·Socket 통신 기반의 응용프로그램을 직접 개발·운영한 경험이 반드시 필요해요. 기존 WPF 앱의 기능을 분석할 수 있더라도 이를 신규 환경으로 옮기거나, 공존 기간 동안 두 앱을 안정적으로 운영할 역량이 없다면 이번 포지션과…",
+      "기존 앱의 어떤 기능과 구조를 분석했는지, React Native·TypeScript 환경에서 무엇을 개발했는지, API·Socket 통신과 프린터 연동 등 핵심 기능을 어떻게 구현·운영했는지를 중심으로 소개해 주세요.",
+      "◈ 서류에서 해당 경험의 보유 여부와 깊이를 확인하기 어려운 경우, 실제 역량이 있더라도 다음 전형으로 이어지지 않을 수 있어요. 서로에게 아쉬운 결과가 생기지 않도록 관련 경험이 명확히 드러나게 작성해 주세요."
     ],
     "pref": [
-      "ㆍ반응형 디자인, 웹 접근성, 웹 표준을 고려한 개발 경험이 있으신 분",
-      "ㆍData Visualization 관련 어플리케이션 경험이 있으신 분",
-      "ㆍ3D, XR 어플리케이션 경험이 있으신 분",
-      "ㆍ데브옵스에 대한 이해가 있으신 분",
+      "① 경험·역량",
+      "C#·WPF 기반 레거시 서비스의 기능과 구조를 분석·유지보수하고, 신규 플랫폼으로 이전해보신 분",
+      "RESTful API·Socket 통신과 Thermal Printer 등 POS 연동이 필요한 응용프로그램을 직접 개발·운영해보신 분",
+      "② 마인드셋·태도",
+      "기존 WPF 앱과 신규 앱이 공존하는 기간의 안정성을 책임감 있게 관리하고, 완전 전환을 목표로 변화와 문제 해결을 주도하시는 분",
+      "③ 스킬",
+      "C# 또는 C++ 중 하나 이상의 언어에 능숙하고, .NET Framework·WPF 기반 응용프로그램을 이해하고 개발하실 수 있는 분",
+      "React Native·TypeScript·Electron 기반의 데스크톱 앱을 개발하실 수 있는 분",
       "마감일 및 근무지",
-      "마감일 : 2027년 01월 15일",
+      "마감일 : 2027년 01월 29일",
       "근무지",
-      "경기 화성시 동탄구 동탄산단9길 23-12, 8층"
+      "부산 부산진구 서면로 39, 6층 쿨리지코너부산센터 601호, 602호, 603호"
     ],
     "cond": []
   },
@@ -4348,6 +4023,10 @@ const JOBS = [
     "tags": "기계설계 , 감속기 , 기계 , 기계설비 , 기계설계 외",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55783976",
     "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55783976",
+        "site": "사람인"
+      },
       {
         "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55783976",
         "site": "사람인"
@@ -4613,54 +4292,63 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55836500",
+    "id": "sr55972028",
     "site": "사람인",
-    "title": "티아이씨(주) 연삭기개발기술팀 설계부문 모집합니다.",
-    "company": "티아이씨(주)",
+    "title": "자율주행차 개조 엔지니어 (용인 근무)",
+    "company": "(주)에이스웍스코리아",
     "group": "",
-    "location": "경남 창원시 의창구",
+    "location": "경기 용인시",
     "career": "신입",
     "edu": "초대졸↑",
     "type": "정규직",
     "pay": "",
-    "deadline": "17시마감",
-    "tags": "기계설계 , 기계 , 자동차 , 자동차부품",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836500",
+    "deadline": "~ 01/30(토)",
+    "tags": "기계설계 , 3D설계 , 기술엔지니어 , H/W , 기계조작원 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55972028",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836500",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836500",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55972028",
         "site": "사람인"
       }
     ],
-    "kind": "미확인",
+    "kind": "중소기업",
     "duty": [
-      "연삭기 기계 및 신규 장비 유니트 구조를 살펴보고 개발하며, 도면을 작성해요",
-      "2D/3D 설계 도면을 검토하고 필요한 사항을 반영해요",
-      "BOM 및 설계 변경 관리를 해요"
+      "ㆍ연구개발 목적 차량 개조 : 일반 차량을 자율주행 연구용 차량으로 개조하는",
+      "전반적인 하드웨어 작업",
+      "ㆍ자율주행 모듈 설치 : 자율주행에 필요한 각종 센서(LiDAR, Camera 등)와 제어 장치",
+      "(Actuator), 컴퓨팅 모듈 등 설치",
+      "ㆍ전장 배선 작업 : 차량 내부의 전원 공급 및 신호 전달을 위한 배선 작업(Harnessing)",
+      "ㆍ차량 시험 지원 : 개조된 차량의 하드웨어 상태 점검, 시험 운행 시 필요한",
+      "하드웨어 지원 및 결과 보고서 작성"
     ],
     "req": [
-      "신입",
-      "대학졸업(2,3년)이상, 졸업 예정자 지원가능",
-      "기계 설계 관련 학과를 전공하신 분",
-      "기계 도면을 읽고 이해하는 데 관심이 있으신 분",
-      "설계 도구를 익히며 업무에 적용할 수 있는 분",
-      "동료와 소통하며 꼼꼼하게 일할 수 있는 분",
-      "해외출장이 가능하신 분"
+      "ㆍ자동차/기계/전장 관련 업무 경험자",
+      "ㆍ차량 구조 및 전기배선에 대한 이해",
+      "ㆍ자차 출퇴근 가능자"
     ],
     "pref": [
-      "기계 설계 관련 내용을 학습해 보신 분",
-      "Auto CAD 및 3D CAD 활용 가능하신 분",
-      "공작기계 관련 실습 / 설계 경험해 보신 분"
+      "ㆍ전장 하네스 제작 또는 배선 작업 경험",
+      "ㆍ3D 설계 툴(SOLIDWORKS, CATIA 등) 활용 경험",
+      "ㆍ특수 차량 개조 관련 프로젝트 경험",
+      "ㆍ자작자동차 제작 경험",
+      "ㆍ전장 하네스 제작 또는 배선 작업 경험",
+      "ㆍ협업 및 현장 대응 능력"
     ],
     "cond": [
-      "고용형태 : 정규직 (수습 3개월)",
-      "급여 : 면접 후 결정",
-      "근무지 : 경남 창원시 의창구 차룡로 21 (티아이씨주식회사 2사업장)",
-      "근무일수/시간 :"
+      "ㆍ근무형태 : 정규직(수습기간 3개월)",
+      "ㆍ근무일시 : 주 5일(월~금)",
+      "ㆍ급여조건 : 협의 후 결정",
+      "복리후생",
+      "[ 쾌적한 근무환경 ]",
+      "[ 건강/가족지원 ]",
+      "ㆍ유연근무제 (출퇴근시간 선택)",
+      "ㆍ강남권 : 역삼역-선릉역",
+      "ㆍ원두커피와 과자, 음료수 등 간식 무제한 제공",
+      "ㆍ라운지, 수면실, 샤워실, 옥상쉼터 등",
+      "편안한 휴식공간",
+      "ㆍ외부주차장 월정기권 지원",
+      "ㆍ전동킥보드 월정기권 지원",
+      "ㆍ전직원 종합건강검진 지원"
     ]
   },
   {
@@ -4746,36 +4434,6 @@ const JOBS = [
       }
     ],
     "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "sr55796220",
-    "site": "사람인",
-    "title": "[서린바이오사이언스] 장비서비스",
-    "company": "㈜서린바이오사이언스",
-    "group": "",
-    "location": "경기 화성시 동탄구",
-    "career": "신입",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "오늘마감",
-    "tags": "기계설계 , 기구설계 , 설계엔지니어 , 장비설계 , 기술엔지니어 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55796220",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55796220",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55796220",
-        "site": "사람인"
-      }
-    ],
-    "kind": "대기업",
     "duty": [],
     "req": [],
     "pref": [],
@@ -5003,6 +4661,430 @@ const JOBS = [
       "급여 : 면접 후 결정",
       "근무지 : 충북 청주시 흥덕구 죽천로89번길 10 (주)이원그린텍",
       "주 5일(월~금) 07:00~17:00"
+    ]
+  },
+  {
+    "id": "sr55964452",
+    "site": "사람인",
+    "title": "(주)토모 반도체설비 기구설계 신입 모집",
+    "company": "(주)토모",
+    "group": "",
+    "location": "경기 평택시",
+    "career": "신입",
+    "edu": "초대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/29(금)",
+    "tags": "기계설계 , 기구설계 , 설계엔지니어 , 장비설계 , 3D설계 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55964452",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55964452",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55964452",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55964452",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55964452",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "제품 개발 및 개선 업무",
+      "기술 문서 작성 및 관리",
+      "장비 BOM 및 도면관리",
+      "AUTO CAD 및 SOLIDWORKS",
+      "연구소 부서 소속, 대리/주임/사원 직급으로 함께할 예정이에요."
+    ],
+    "req": [
+      "신입",
+      "대학졸업(2,3년)이상"
+    ],
+    "pref": [
+      "전공: 반도체공학",
+      "보유역량: 해당직무 인턴경력, 해당직무 근무경험, CAD/CAM 능숙자, 운전가능자",
+      "자격증: AutoCAD"
+    ],
+    "cond": [
+      "고용형태 : 정규직 (수습 3개월)",
+      "급여 : 면접 후 결정",
+      "근무지 : 경기 평택시 진위면 마산12로 23 주식회사 토모",
+      "근무요일/시간 : 주 5일(월~금) 08:00~17:00"
+    ]
+  },
+  {
+    "id": "sr55523168",
+    "site": "사람인",
+    "title": "[현대케미칼 상주협력사] 분석기 유지보수 및 시운전 (서산)",
+    "company": "(주)케이에이에스시스템",
+    "group": "",
+    "location": "충남 서산시",
+    "career": "신입",
+    "edu": "학력무관",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "채용시",
+    "tags": "기계설계 , 기술엔지니어 , 기계수리 , 대기환경기사 , 수질환경기사 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55523168",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55523168",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55523168",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "분석기 유지보수 및 시운전"
+    ],
+    "req": [
+      "신입",
+      "학력무관, 졸업 예정자 지원가능"
+    ],
+    "pref": [
+      "환경분야, 화공분야, 기계분야, 전기분야, 전자분야, 정보기술분야 또는 통신분야 기사 자격증 보유자"
+    ],
+    "cond": [
+      "고용형태 : 정규직",
+      "급여 : 면접 후 결정",
+      "근무지 : 충남 서산시 대산읍 평신2로 181 현대케미칼",
+      "주 5일(월~금)"
+    ]
+  },
+  {
+    "id": "sr55795493",
+    "site": "사람인",
+    "title": "미래일(주) 기구설계 신입 채용 공고",
+    "company": "미래일(주)",
+    "group": "",
+    "location": "서울 금천구",
+    "career": "신입",
+    "edu": "학력무관",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/08(금)",
+    "tags": "기계설계 , 기구설계 , 부품설계 , 구조해석/설계 , 기구설계",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55795493",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55795493",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55795493",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "기구 설계",
+      "도면 작성 및 관리",
+      "문서 이미지 제작",
+      "배선도 작성",
+      "BOM 작성",
+      "제작 업체 관리",
+      "설계 자료 관리",
+      "개발팀 부서 소속, 주임/사원 직급으로 함께할 예정이에요."
+    ],
+    "req": [
+      "신입",
+      "학력무관",
+      "관련 학과 전공자"
+    ],
+    "pref": [
+      "기계 설계 관련 자격증 소지자",
+      "SolidWorks, CATIA 숙련자",
+      "운전면허 소지자"
+    ],
+    "cond": [
+      "고용형태 : 정규직 (수습 3개월)",
+      "급여 : 면접 후 결정",
+      "근무지 : 서울 금천구 디지털로 178, 가산퍼블릭 A동 2114호",
+      "근무일수/시간 : 주 5일 (월~금) 08:30~17:30"
+    ]
+  },
+  {
+    "id": "sr55894063",
+    "site": "사람인",
+    "title": "자동화 포장기계 기술부 신입 채용",
+    "company": "(주)코팩시스템",
+    "group": "",
+    "location": "서울 마포구",
+    "career": "신입",
+    "edu": "초대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/19(화)",
+    "tags": "기계설계 , 기구설계 , 장비설계 , 자동화설계 , 기술설계 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55894063",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55894063",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55894063",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55894063",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "자격요건 및 우대사항",
+      "인원",
+      "기술부",
+      "ㆍ포장기계 수리, 설치",
+      "ㆍ자동화 포장기계 및 유지보수"
+    ],
+    "req": [
+      "ㆍ포장기계 설치/AS",
+      "ㆍ전기도면 독해 능통자",
+      "ㆍ포장장비 설치 및 유지보수 경력",
+      "ㆍ자동화설비 관련 기계 전기도면 독해 및 실무경력",
+      "이런 조건에서 근무할 예정이에요",
+      "ㆍ근무형태 : 정규직",
+      "ㆍ근무일시 : 주5일(월~금) 09:00~18:00",
+      "ㆍ급여 : 회사내규에 따름",
+      "ㆍ근무지역 :",
+      "[기술부/기술영업부] 서울시 마포구 토정로 11길 31, 리버힐빌딩3층",
+      "[보관하역/입출고/현장직원] 경기 용인시 처인구 이동읍 서리로101번길 40 (서리, 코팩시스템)",
+      "복리후생",
+      "국민연금, 고용보험, 산재보험, 건강보험,",
+      "직장인보장(단체상해)보험"
+    ],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "sr55956197",
+    "site": "사람인",
+    "title": "[DAECO] 자동화 설비 영업 신입사원 영입의 건",
+    "company": "(주)대코",
+    "group": "",
+    "location": "경기 시흥시",
+    "career": "신입",
+    "edu": "대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/28(목)",
+    "tags": "기계설계 , 장비설계 , 3D설계 , AutoCAD , 계장설계 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55956197",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55956197",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55956197",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "sr55974190",
+    "site": "사람인",
+    "title": "(주)지-플라텍 예산공장 품질보증팀 신입 채용",
+    "company": "(주)지플라텍",
+    "group": "",
+    "location": "충남 예산군",
+    "career": "신입",
+    "edu": "대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/30(토)",
+    "tags": "기계설계 , 생산관리 , 품질관리 , 품질보증 , 자동차부품",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55974190",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55974190",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [
+      "ㆍ기타 필수 사항",
+      "1종보통운전면허"
+    ],
+    "pref": [
+      "ㆍ인근거주자",
+      "업무내용",
+      "ㆍ자동차 부품 품질관리",
+      "ㆍ국내 양산차종 품질업무 대응",
+      "ㆍ고객사 품질보증/품질개선/ISIR 업무"
+    ],
+    "cond": [
+      "ㆍ 근무형태 : 정규직(수습기간)- 3개월",
+      "ㆍ 근무일시 :",
+      "ㆍ 근무지역 : 충청남도 예산군 예산읍 관작리 276-12(기숙사 제공)"
+    ]
+  },
+  {
+    "id": "sr55803817",
+    "site": "사람인",
+    "title": "(주)엔젤위드 제조 생산기술직 모집(초대졸/신입)",
+    "company": "(주)엔젤위드",
+    "group": "",
+    "location": "경기 안산시 단원구",
+    "career": "신입",
+    "edu": "초대졸↑",
+    "type": "정규직",
+    "pay": "3,090 만원",
+    "deadline": "~ 01/09(토)",
+    "tags": "기계설계 , 기술기획 , 생산기술 , 공정관리 , 전자",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803817",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803817",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803817",
+        "site": "사람인"
+      }
+    ],
+    "kind": "대기업",
+    "duty": [
+      "생산 기술",
+      "사무기기 생산용 기계기구 설계 및 유지 관리",
+      "공장 자동화 시스템 개선",
+      "생산 공정 분석을 통한 공정 개선"
+    ],
+    "req": [
+      "신입",
+      "대학졸업(2,3년)이상"
+    ],
+    "pref": [
+      "전공: 전기/전자공학, 기계/자동차/조선공학, 공학계열",
+      "보유역량: 장애인우대, 컴퓨터활용능력 우수"
+    ],
+    "cond": [
+      "고용형태 : 정규직 (수습 3개월)",
+      "급여 : 연봉 3,090만원",
+      "근무지 : 경기 안산시 단원구 시화벤처로 575 캐논코리아(주) 안산사업소 내",
+      "근무요일/시간 : 08:00~17:00"
+    ]
+  },
+  {
+    "id": "sr55949709",
+    "site": "사람인",
+    "title": "기계·기구 개발 신입 연구원 모집",
+    "company": "(주)트라코월드",
+    "group": "",
+    "location": "경기 화성시 동탄구",
+    "career": "신입",
+    "edu": "초대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/28(목)",
+    "tags": "기계설계 , 기구설계 , 설계엔지니어 , 장비설계 , AutoCAD 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55949709",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55949709",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55949709",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55949709",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55949709",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "기계·기구 설계 및 도면 작성",
+      "연구소 개발제품 설계 지원",
+      "시제품 제작 및 테스트 지원",
+      "제품 개선 및 개발업무 지원"
+    ],
+    "req": [
+      "신입",
+      "학력 무관",
+      "CAD 사용 가능자",
+      "기계·기구 설계 및 제품개발에 관심이 있는 분"
+    ],
+    "pref": [
+      "AutoCAD, SolidWorks 등 설계 프로그램 사용 가능자",
+      "기계 관련 전공 또는 관련 교육 이수자",
+      "제품개발 및 제조에 관심이 많은 분",
+      "적극적으로 배우고 성장하려는 분"
+    ],
+    "cond": [
+      "근무지",
+      "경기도 화성시 동탄 연구소",
+      "고용형태",
+      "정규직 / 신입",
+      "학력",
+      "무관"
+    ]
+  },
+  {
+    "id": "sr55891189",
+    "site": "사람인",
+    "title": "기술영업 신입 채용",
+    "company": "샘트라인터내셔널",
+    "group": "",
+    "location": "서울 금천구",
+    "career": "신입",
+    "edu": "초대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/21(목)",
+    "tags": "기계설계 , 부품설계 , 기술영업 , 장비영업 , B2B 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55891189",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55891189",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "자격요건 및 우대사항",
+      "모집인원",
+      "기술영업",
+      "ㆍ고객사 대응",
+      "ㆍ커넥터, 케이블 및 전기전자 부품 제안",
+      "ㆍ고객관리 및 영업활동",
+      "ㆍ전시회 참석 및 제품 홍보 활동",
+      "ㆍ제품 설명회 및 seminar 진행"
+    ],
+    "req": [
+      "ㆍ경력 : 신입",
+      "ㆍ학력 : 대학졸업(2,3년)이상",
+      "3명"
+    ],
+    "pref": [],
+    "cond": [
+      "ㆍ근무형태 : 정규직(수습기간 3개월)",
+      "ㆍ근무요일 : 주 5일(월~금)",
+      "ㆍ급여조건 : 면접 후 결정",
+      "ㆍ본사주소 : 서울특별시 금천구 가산디지털1로 70"
     ]
   },
   {
@@ -5353,95 +5435,53 @@ const JOBS = [
     "cond": []
   },
   {
-    "id": "sr54607467",
+    "id": "sr55974519",
     "site": "사람인",
-    "title": "각 부문 신입/경력 채용공고",
-    "company": "(주)이티에스",
+    "title": "[자비스] 2027 부문별 채용 (검사장비·자동화 라인·경영지원)",
+    "company": "(주)자비스",
     "group": "",
-    "location": "충남 아산시",
+    "location": "경기 성남시 중원구",
     "career": "신입·경력",
-    "edu": "학력무관",
+    "edu": "고졸↑",
     "type": "정규직",
     "pay": "",
-    "deadline": "오늘마감",
+    "deadline": "~ 02/28(일)",
     "tags": "기계설계 , 기구설계 , 설계엔지니어 , 장비설계 , 3D설계 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=54607467",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55974519",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=54607467",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55974519",
         "site": "사람인"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=54607467",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55974519",
         "site": "사람인"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=54607467",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55974519",
         "site": "사람인"
       }
     ],
     "kind": "중소기업",
-    "duty": [
-      "인원",
-      "채용직위",
-      "자격요건 및 우대사항",
-      "기구설계",
-      "(아산사업장)",
-      "ㆍ자율주행로봇(AMR,AGV)",
-      "표준화/모듈화 설계",
-      "ㆍ신규설비 기구설계",
-      "ㆍ2차전지 설비 기구설계",
-      "ㆍ자동화믈류 설비 설계",
-      "신입~경력"
-    ],
-    "req": [
-      "ㆍ학력 : 학력무관",
-      "ㆍ경력 : 신입, 경력 2년 이상",
-      "ㆍAuto CAD, Inventor",
-      "(2차전지/디스플레이장비)",
-      "ㆍ학력 : 학력무관",
-      "ㆍ경력 : 신입, 경력 2년 이상",
-      "ㆍAuto CAD, Inventor",
-      "(2차전지/디스플레이장비)",
-      "ㆍ본사(아산사업장)3개월",
-      "근무 후 수원사업장 이동",
-      "(배치)",
-      "수원(권선구)사업장 운영계획",
-      "ㆍ학력 : 학력무관",
-      "ㆍ경력 : 신입, 경력 2년 이상"
-    ],
+    "duty": [],
+    "req": [],
     "pref": [
-      "ㆍ경력자 우대",
-      "기구설계",
-      "(수원사업장)",
-      "ㆍ신규설비 기구설계",
-      "ㆍ2차전지 설비 기구설계",
-      "ㆍ자동화믈류 설비 설계",
-      "신입~경력",
-      "ㆍ경력자 우대",
-      "기구설계",
-      "(광주사업장)",
-      "ㆍ신규설비 기구설계",
-      "ㆍ2차전지 설비 기구설계",
-      "ㆍ자동화믈류 설비 설계",
-      "신입~경력"
+      "근무지",
+      "01 X-ray 검사장비",
+      "PLC제어 ( X-ray 검사장비)",
+      "5~20년",
+      "PLC제어 프로그램 개발 · 모션제어 및 통신 · HMI 작화 · 현장 Set-up",
+      "경력 5년 이상 ~ 20년 이하 · Mitsubishi, Siemens PLC 활용 가능자 · Mitsubishi, Siemens, Pro-face 활용 HMI 작화 가능자 · 도면해석 및 기술문서 작성 가능자",
+      "X-ray 검사장비 경험자",
+      "동탄",
+      "제조센터",
+      "기구조립 (신입·경력)",
+      "신입·경력",
+      "도면 해독 및 검사장비 기구부 조립·조정 · 조립 공구·계측기를 활용한 측정 및 기록 · 공압·전기·전자 부품 조립 (신입은 보조) · 장비 Levelling 및 정밀 셋팅 (신입은 보조) · 출하 전 점검 및 현장 셋업·시운전 지원",
+      "[신입] 학력 : 고등학교 졸업 이상 (전문대졸 우대) · [신입] 기계·메카트로닉스·전기 계열 전공, 기초 도면 해독 및 조립 공구·계측기 사용에 거부감이 없는 분 · [경력] 기구조립 또는 자동화·검사장비 조립 유경험자 · [경력] 조립 도면 이해 및 조립·조정 작업 수행 가능자 · [공통] 기초 영문 도면·부품 표기를 이해할 수 있는 분, 국내 출장 가능자",
+      "기계조립산업기사, 컴퓨터응용선반·밀링기능사, 전기기능사 자격증 보유자 · 지게차·크레인 운전 자격 보유자 · AutoCAD(2D)·3D 모델링 활용 가능자 · 해외 출장 가능자 (기초 영어 회화 우대) · [신입] 자동화·검사장비 조립·셋업 인턴·실습 경험자 · [경력] 자동화 장비·라인 현장 셋업·유지보수 경험자"
     ],
-    "cond": [
-      "근무시간",
-      "ㆍ본사 및 지점 :",
-      "09:00 ~18:00 (주 40시간)",
-      "ㆍ 해외법인 : 08:00 ~ 17:00",
-      "(주 40시간),",
-      "토요일 근무(단, 특근수당 반영)",
-      "사업장(소재지)",
-      "ㆍ본사 : 충남 아산시 음봉면 스마트 산단로 91",
-      "ㆍ지점 : 충남 아산시 음봉면 월산로 128-111",
-      "ㆍ해외법인 : 베트남 박닌 사업장",
-      "CÔNG TY TNHH ETS VINA",
-      "Địa chỉ : Lô đất CN6-2, Khu công nghiệp Yên",
-      "Phong II-C, Phường Yên Phong, Thành phố Bắc Ninh, Việt Nam.",
-      "주소 : 베트남 박닌시 옌퐁동, 옌퐁 II-C 산업단지"
-    ]
+    "cond": []
   },
   {
     "id": "sr55914865",
@@ -5538,6 +5578,84 @@ const JOBS = [
     "cond": []
   },
   {
+    "id": "sr55944160",
+    "site": "사람인",
+    "title": "㈜테스 2027년 1분기 인턴/신입/경력사원 모집",
+    "company": "㈜테스",
+    "group": "",
+    "location": "경기 용인시 처인구",
+    "career": "인턴",
+    "edu": "학력무관",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/30(토)",
+    "tags": "설비점검 , 회로설계 , 반도체설계 , 반도체 , 경영기획 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55944160",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55944160",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55944160",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55944160",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55944160",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중견기업",
+    "duty": [
+      "자격요건 및 우대사항",
+      "근무지",
+      "반도체 CVD",
+      "공정 CS",
+      "신입/경력",
+      "PECVD 공정조건 Set up 및 고객사 양산 라인 안정화 업무",
+      "양산 중 발생하는 공정 불량 및 이슈원인 분석 및 개선",
+      "계측(Metrology)및 공정 데이터를 분석하여 박막 두께, Uniformity, Etch Rate 등 공정 성능 개선",
+      "신규 공정 평가(Qualification) 및 고객사와 기술 협업을 통해 수율(Yield) 향상 기여"
+    ],
+    "req": [
+      "학력: 학사 이상",
+      "전공: 신소재, 재료, 화학, 물리, 전자, 전기공학 등 반도체 관련 전공자",
+      "경력: 신입 또는 유관업무 5년 미만 경력자",
+      "기타: 운전면허 소지 및 해외여행 결격사유 없는 자",
+      "학력: 학사 이상",
+      "전공: 신소재, 재료, 화학, 물리, 전자, 전기공학 등 반도체 관련 전공자",
+      "경력: 신입 또는 유관업무 5년 미만 경력자",
+      "기타: 운전면허 소지 및 해외여행 결격사유 없는 자",
+      "학력: 학사 이상",
+      "전공: 신소재, 재료, 화학, 물리, 전자, 전기공학 등 반도체 관련 전공자",
+      "경력: 신입 또는 유관업무 5년 미만 경력자",
+      "기타: 청주지역 주말 근무 가능자",
+      "학력: 학사 이상",
+      "전공: 신소재, 재료, 화학, 물리, 전자, 전기공학 등 반도체 관련 전공자"
+    ],
+    "pref": [
+      "PECVD 박막 증착 공정 엔지니어 경력자",
+      "공정 데이터 분석 활용 경험 및 반도체 소자/공정 지식 보유자",
+      "외국어 가능자 (영어, 중국어, 일어)",
+      "보훈대상자 또는 보훈자녀",
+      "평택",
+      "반도체",
+      "설비 CS",
+      "신입/경력",
+      "PECVD, Dry cleaning 설비 설치(Setup), 유지보수(Maintenance)",
+      "설비 예방정비 (Preventive Maintenance), 고객사 양산 지원",
+      "설비 에러 조치 (Break Maintenance), Trouble Shooting",
+      "설비 데이터 분석 및 개선 평가",
+      "설비 가동률 (Availability) 및 성능 효율 (Performance) 향상",
+      "PECVD, Dry cleaning 설비 유지보수 경력자"
+    ],
+    "cond": []
+  },
+  {
     "id": "sr55921957",
     "site": "사람인",
     "title": "[한국타이어계열사] (주)한국엔지니어링웍스 비드생산직(인턴)",
@@ -5597,32 +5715,6 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55836833",
-    "site": "사람인",
-    "title": "(주)동화뉴텍 압축기 설계/개발 채용공고",
-    "company": "(주)동화뉴텍",
-    "group": "",
-    "location": "부산 강서구",
-    "career": "인턴",
-    "edu": "대졸↑",
-    "type": "정규직·인턴직",
-    "pay": "",
-    "deadline": "오늘마감",
-    "tags": "기계설계 , 설계엔지니어 , 3D설계 , 기술설계 , 기술연구 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836833",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836833",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중견기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
     "id": "sr55941853",
     "site": "사람인",
     "title": "(주)DS단석 군산2공장 설비기술팀 채용",
@@ -5671,100 +5763,6 @@ const JOBS = [
       "근무지 : 전북 군산시 무역로 137 주식회사단석산업",
       "근무일수/시간 : 주 5일(월~금) 09:00~18:00"
     ]
-  },
-  {
-    "id": "sr55657523",
-    "site": "사람인",
-    "title": "CTR 전장사업부문 채용 (천안, 아산, 안양)",
-    "company": "(주)씨티알",
-    "group": "",
-    "location": "충남 천안시 동남구",
-    "career": "신입·경력",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "오늘마감",
-    "tags": "AutoCAD , 법인결산 , 손익관리 , 원가관리 , 채권관리 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55657523",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55657523",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55657523",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55657523",
-        "site": "사람인"
-      }
-    ],
-    "kind": "대기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "sr55728071",
-    "site": "사람인",
-    "title": "CTR Mobility (대구, 울산, 서산) 신입/경력직 채용",
-    "company": "(주)씨티알",
-    "group": "",
-    "location": "대구 달성군",
-    "career": "신입·경력",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "오늘마감",
-    "tags": "CAD , 설비OP , 불량분석 , 도면해독 , 품질분석 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55728071",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55728071",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55728071",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55728071",
-        "site": "사람인"
-      }
-    ],
-    "kind": "대기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "sr55809425",
-    "site": "사람인",
-    "title": "CTR 경력직 채용 (창원, 영산)",
-    "company": "(주)씨티알",
-    "group": "",
-    "location": "경남 창원시 성산구",
-    "career": "신입·경력",
-    "edu": "대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "오늘마감",
-    "tags": "부품설계 , 손익관리 , 원가관리 , 관세사무원 , 수출입 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809425",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809425",
-        "site": "사람인"
-      }
-    ],
-    "kind": "대기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
   },
   {
     "id": "sr55893647",
@@ -5872,84 +5870,6 @@ const JOBS = [
     "cond": []
   },
   {
-    "id": "sr55944160",
-    "site": "사람인",
-    "title": "㈜테스 2027년 1분기 인턴/신입/경력사원 모집",
-    "company": "㈜테스",
-    "group": "",
-    "location": "경기 용인시 처인구",
-    "career": "인턴",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~ 01/30(토)",
-    "tags": "설비점검 , 회로설계 , 반도체설계 , 반도체 , 경영기획 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55944160",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55944160",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55944160",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55944160",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55944160",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중견기업",
-    "duty": [
-      "자격요건 및 우대사항",
-      "근무지",
-      "반도체 CVD",
-      "공정 CS",
-      "신입/경력",
-      "PECVD 공정조건 Set up 및 고객사 양산 라인 안정화 업무",
-      "양산 중 발생하는 공정 불량 및 이슈원인 분석 및 개선",
-      "계측(Metrology)및 공정 데이터를 분석하여 박막 두께, Uniformity, Etch Rate 등 공정 성능 개선",
-      "신규 공정 평가(Qualification) 및 고객사와 기술 협업을 통해 수율(Yield) 향상 기여"
-    ],
-    "req": [
-      "학력: 학사 이상",
-      "전공: 신소재, 재료, 화학, 물리, 전자, 전기공학 등 반도체 관련 전공자",
-      "경력: 신입 또는 유관업무 5년 미만 경력자",
-      "기타: 운전면허 소지 및 해외여행 결격사유 없는 자",
-      "학력: 학사 이상",
-      "전공: 신소재, 재료, 화학, 물리, 전자, 전기공학 등 반도체 관련 전공자",
-      "경력: 신입 또는 유관업무 5년 미만 경력자",
-      "기타: 운전면허 소지 및 해외여행 결격사유 없는 자",
-      "학력: 학사 이상",
-      "전공: 신소재, 재료, 화학, 물리, 전자, 전기공학 등 반도체 관련 전공자",
-      "경력: 신입 또는 유관업무 5년 미만 경력자",
-      "기타: 청주지역 주말 근무 가능자",
-      "학력: 학사 이상",
-      "전공: 신소재, 재료, 화학, 물리, 전자, 전기공학 등 반도체 관련 전공자"
-    ],
-    "pref": [
-      "PECVD 박막 증착 공정 엔지니어 경력자",
-      "공정 데이터 분석 활용 경험 및 반도체 소자/공정 지식 보유자",
-      "외국어 가능자 (영어, 중국어, 일어)",
-      "보훈대상자 또는 보훈자녀",
-      "평택",
-      "반도체",
-      "설비 CS",
-      "신입/경력",
-      "PECVD, Dry cleaning 설비 설치(Setup), 유지보수(Maintenance)",
-      "설비 예방정비 (Preventive Maintenance), 고객사 양산 지원",
-      "설비 에러 조치 (Break Maintenance), Trouble Shooting",
-      "설비 데이터 분석 및 개선 평가",
-      "설비 가동률 (Availability) 및 성능 효율 (Performance) 향상",
-      "PECVD, Dry cleaning 설비 유지보수 경력자"
-    ],
-    "cond": []
-  },
-  {
     "id": "sr55752507",
     "site": "사람인",
     "title": "[Lab. Automation] 자율실험실을 위한 자동화 기구 개발자 채용",
@@ -5960,7 +5880,7 @@ const JOBS = [
     "edu": "대졸↑",
     "type": "정규직",
     "pay": "",
-    "deadline": "~ 01/02(토)",
+    "deadline": "내일마감",
     "tags": "기계설계 , 설계엔지니어 , 장비설계 , 자동화설계 , 로봇엔지니어 외",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55752507",
     "alts": [
@@ -5994,6 +5914,36 @@ const JOBS = [
       "경력",
       "실무 경험을 바탕으로 프로젝트의"
     ],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "sr55972092",
+    "site": "사람인",
+    "title": "(주)세종메디칼 기술연구소 연구원 모집",
+    "company": "(주)세종메디칼",
+    "group": "",
+    "location": "경기 파주시",
+    "career": "신입·경력",
+    "edu": "초대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "채용시",
+    "tags": "기계설계 , 기구설계 , 기술설계 , 기술엔지니어 , ERP 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55972092",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55972092",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55972092",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
     "req": [],
     "pref": [],
     "cond": []
@@ -6055,38 +6005,53 @@ const JOBS = [
     "cond": []
   },
   {
-    "id": "sr55944777",
+    "id": "sr55970799",
     "site": "사람인",
-    "title": "(주)야스 증착개발1팀 신입사원 채용",
-    "company": "(주)야스",
+    "title": "사세확장 조선기자재 Package sys. 개발/설계/전장/ 인재초빙",
+    "company": "엠엔에스아이(주)",
     "group": "",
-    "location": "경기 파주시",
-    "career": "경력무관",
-    "edu": "초대졸↑",
-    "type": "정규직",
+    "location": "경남 창원시 성산구",
+    "career": "인턴",
+    "edu": "학력무관",
+    "type": "정규직·인턴직",
     "pay": "",
-    "deadline": "오늘마감",
-    "tags": "기구설계 , 구조해석/설계 , 증착 , 디스플레이 , 열해석 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55944777",
+    "deadline": "채용시",
+    "tags": "기술엔지니어 , 기계조작원 , 생산설계 , 조선설계 , 전기제어 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55970799",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55944777",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55944777",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55944777",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55970799",
         "site": "사람인"
       }
     ],
     "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
+    "duty": [
+      "선박용 연료 공급 Package 개발/설계/전장/PM",
+      "조선소 고객 기술 협의/지원",
+      "개발 Package 시험 및 분석",
+      "기술문서 작성",
+      "3D ( 설계 )",
+      "설계 보조",
+      "설계팀/연구소 부서 소속으로 함께할 예정이에요."
+    ],
+    "req": [
+      "경력 무관 (신입 지원 가능)",
+      "학력무관, 졸업 예정자 지원가능"
+    ],
+    "pref": [
+      "밸브, 계장, 배관, 전장 경험자 우대",
+      "공업고등학교 설계 전공자 환영",
+      "경력 충분하지 않아도 의욕 있는 분 환영",
+      "연령 무관하게 지원 가능",
+      "병력 필 혹은 면제자",
+      "3D 설계 가능자 우대"
+    ],
+    "cond": [
+      "고용형태 : 정규직 , 인턴직",
+      "급여 : 면접 후 결정",
+      "근무지 : 경남 창원시 성산구 신촌동 192-67",
+      "근무요일/시간 : 주 5일 (월~금) 08:00~18:00"
+    ]
   },
   {
     "id": "sr55914100",
@@ -6298,47 +6263,6 @@ const JOBS = [
       "급여 : 면접 후 결정",
       "근무지 : 경기 평택시 청북읍 청북산단로 47-18",
       "근무일수/시간 :"
-    ]
-  },
-  {
-    "id": "sr55896041",
-    "site": "사람인",
-    "title": "[녹색건축인증] 신입직원 채용",
-    "company": "(사)한국환경건축연구원",
-    "group": "",
-    "location": "서울 송파구",
-    "career": "경력무관",
-    "edu": "대졸↑",
-    "type": "정규직·계약직",
-    "pay": "",
-    "deadline": "~ 01/20(수)",
-    "tags": "건축기사 , 기계기사 , 건축설비 , 건축전기 , 연구원",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55896041",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55896041",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55896041",
-        "site": "사람인"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [
-      "행정인력 : 녹색건축인증 제반 행정업무"
-    ],
-    "req": [
-      "신입 / 경력 (연수 무관)",
-      "대학교졸업(4년)이상, 졸업 예정자 지원가능",
-      "행정인력 : 컨설팅사, 설계사 경력있는 분 또는 신입"
-    ],
-    "pref": [],
-    "cond": [
-      "고용형태 : 인턴직 , 계약직 12개월(정규직 전환 가능), 정규직",
-      "급여 : 면접 후 결정",
-      "근무지 : 서울 송파구 문정동 645-2 에이치비지니스파크 D동903, 912~917",
-      "근무요일/시간 : 주 5일(월~금) 08:30~17:30"
     ]
   },
   {
@@ -6594,36 +6518,6 @@ const JOBS = [
     "cond": []
   },
   {
-    "id": "sr55972092",
-    "site": "사람인",
-    "title": "(주)세종메디칼 기술연구소 연구원 모집",
-    "company": "(주)세종메디칼",
-    "group": "",
-    "location": "경기 파주시",
-    "career": "신입·경력",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "기계설계 , 기구설계 , 기술설계 , 기술엔지니어 , ERP 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55972092",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55972092",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55972092",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
     "id": "sr55467325",
     "site": "사람인",
     "title": "로보로보 기구설계 엔지니어 모집 공고",
@@ -6634,7 +6528,7 @@ const JOBS = [
     "edu": "초대졸↑",
     "type": "기간제·계약직",
     "pay": "",
-    "deadline": "~ 01/02(토)",
+    "deadline": "내일마감",
     "tags": "기계설계 , 기구설계 , 설계엔지니어 , AutoCAD , 로봇엔지니어 외",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55467325",
     "alts": [
@@ -6736,56 +6630,6 @@ const JOBS = [
       "급여 : 면접 후 결정",
       "근무지 : 경기 안산시 단원구 목내로119번길 79 (주)에스엘씨알파",
       "근무일/시간 : 주 5일(월~금) 08:30~17:30"
-    ]
-  },
-  {
-    "id": "sr55555293",
-    "site": "사람인",
-    "title": "조선 의장 설계 신입 사원 채용 / 부산 센텀 지사",
-    "company": "한국설계기술주식회사",
-    "group": "",
-    "location": "부산 해운대구",
-    "career": "경력무관",
-    "edu": "초대졸↑",
-    "type": "정규직·계약직",
-    "pay": "3,000 만원",
-    "deadline": "오늘마감",
-    "tags": "기계설계 , 3D설계 , AutoCAD , 기술설계 , CAD 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55555293",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55555293",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55555293",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "2D 및 3D 프로그램을 활용한 설계 도면 및 도서 작성, 관리",
-      "신입 사원의 경우 실무를 병행한 직무 교육을 통해 빠른 업무 습득 가능.",
-      "CAD, AM, TRIBON 등 설계 프로그램 유 경험자 및 선박 의장 설계 경력자 우대",
-      "기계 및 조선, 해양, 자동차 등 공학 계열 전공자 (전문학사, 공학사)",
-      "전공 외 지원자는 관련 기계,조선 분야 설계 업무 경력 보유 필수",
-      "상세설계팀 부서 소속으로 함께할 예정이에요."
-    ],
-    "req": [
-      "신입 / 경력 (연수 무관)",
-      "대학졸업(2,3년)이상, 졸업 예정자 지원가능",
-      "필수 조건 : 기계 및 조선 해양, 자동차 등 공학 계열 전공 (전문 학사, 공학사)",
-      "전공 외 지원자는 관련 기계,조선 분야 설계 업무 경력 보유 필수"
-    ],
-    "pref": [
-      "전공: 공학계열",
-      "보유역량: 인근거주자, 해당직무 근무경험"
-    ],
-    "cond": [
-      "고용형태 : 정규직 (수습 3개월), 인턴직 3개월(정규직 전환 가능), 계약직 12개월(정규직 전환 가능)",
-      "급여 : 연봉 3,000만원",
-      "근무지 : 부산 해운대구 센텀중앙로 78 센텀그린타워",
-      "근무요일/시간 : 주 5일 (월~금) 08:00~18:00"
     ]
   },
   {
@@ -7042,176 +6886,6 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55715664",
-    "site": "사람인",
-    "title": "설계부 구조설계팀",
-    "company": "에이치엠이주식회사",
-    "group": "",
-    "location": "부산 기장군",
-    "career": "경력무관",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "오늘마감",
-    "tags": "기계설계 , 구조해석/설계 , CAD , AutoCAD , 전기 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55715664",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55715664",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55715664",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55715664",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "구조 설계팀 (기구 및 외형 설계)",
-      "가혹한 해상 환경(진동, 습기, 충격) 속에서 내부 전장 부품을 안전하게 보호하는 외함(케이스)을 설계합니다.",
-      "외함 기구 설계 : 배전반 외함, 콘솔, 전기 판넬 박스의 3D 모델링 및 2D 제작 도면 설계",
-      "구조 및 진동 해석 : 선박 운항 중 발생하는 진동, 충격, 방수(IP 등급) 강도 해석 및 구조적 안정성 검증",
-      "간섭 체크 : 내부 전기 부품 배치에 따른 간섭 유무 확인 및 최적의 공간 설계",
-      "제작 지원 : 공장 생산 부서와 소통하며 판금 가공 및 기구 조립을 위한 기술 지원",
-      "설계부 구조설계팀 부서 소속, 면접 후 결정 직급, 팀원 직책으로 함께할 예정이에요."
-    ],
-    "req": [
-      "경력 무관 (신입 지원 가능)",
-      "대학졸업(2,3년)이상",
-      "보유역량: 해당직무 근무경험",
-      "자격증: 2D CAD"
-    ],
-    "pref": [
-      "공학계열 전공자",
-      "영어 가능자 (글로벌 선급 검사관 및 해외 선주 대리인과의 소통 우대)",
-      "해당 직무 인턴 또는 전장품 관련 경험자",
-      "부산 기장군 및 인근 거주자"
-    ],
-    "cond": [
-      "고용형태 : 정규직",
-      "급여 : 면접 후 결정",
-      "근무지 : 부산 기장군 장안읍 장안산단로 43",
-      "근무일수/시간 : 주 5일(월~금) 08:30~18:00"
-    ]
-  },
-  {
-    "id": "sr55804796",
-    "site": "사람인",
-    "title": "기계설계 CAD 보조 (도면 수정/관리) / 군산 코스피상장사",
-    "company": "에이치알서비스(주)",
-    "group": "",
-    "location": "전북 군산시",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "계약직",
-    "pay": "",
-    "deadline": "오늘마감",
-    "tags": "기계설계 , 기구설계 , 설계엔지니어 , 장비설계 , 3D설계 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55804796",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55804796",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55804796",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55804796",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55804796",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "기존 설계 도면 수정 및 보완",
-      "간단한 기기 제작 도면 작업",
-      "자재 소요량 산출 및 관련 자료 작성",
-      "자재 발주 요청 서류 작성"
-    ],
-    "req": [
-      "초대졸 이상",
-      "AutoCAD 관련 자격증 보유자 또는 사용 가능자",
-      "관련 업무 경력 6개월 이상자 (인턴 경험 가능)"
-    ],
-    "pref": [
-      "기계설계 및 CAD 관련 실무 경험자",
-      "산업용 설비 및 제조업 도면 작업 경험자",
-      "즉시 출근 가능자",
-      "인근 거주자",
-      "책임감과 성실함을 갖춘 분"
-    ],
-    "cond": [
-      "고용형태: 파견직 1년/기업 사정 및 개인 역량에 따라 1년 연장 가능 (파견 최대 2년 근무 가능)",
-      "급여: 月 260만원 ~ 270만원 (세전) + 명절 상여 및 연말 성과급 * 식사 별도 제공",
-      "근무요일: 주 5일 (월~금) 08:00~17:00",
-      "연장근로: 매우 희박 / 발생 시 시간외수당 별도 지급",
-      "근무지: 전북 군산시",
-      "🎁 복리후생",
-      "4대보험, 연차, 연차수당, 퇴직금",
-      "연말 성과급 별도 지급",
-      "명절 상여금",
-      "하계휴가비",
-      "구내식당 제공",
-      "창립일 휴무",
-      "경조사비 및 경조휴가 지원",
-      "명절선물 지급"
-    ]
-  },
-  {
-    "id": "sr55727801",
-    "site": "사람인",
-    "title": "Autodesk 제조 솔루션엔지니어",
-    "company": "(주)에쓰씨케이",
-    "group": "",
-    "location": "부산 해운대구",
-    "career": "신입·경력",
-    "edu": "고졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "오늘마감",
-    "tags": "3D설계 , CAD , 기술영업 , 영업지원 , 솔루션기술영업 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55727801",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55727801",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55727801",
-        "site": "사람인"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [
-      "자격요건 및 우대사항",
-      "Autodesk",
-      "제조",
-      "솔루션엔지니어",
-      "[고객 기술 제안 및 Pre-Sales]",
-      "ㆍ제조 고객의 설계·개발 프로세스 및",
-      "기술 요구사항 분석",
-      "ㆍAutodesk 제조 솔루션(Inventor, Fusion 등)",
-      "기반 기술 제안",
-      "ㆍ고객 대상 제품 Demo 및 PoC(기술 검증) 수행",
-      "ㆍ영업 부서와 협업하여 기술 제안서 작성 및",
-      "기술 영업 지원",
-      "ㆍ세미나·웨비나 등 기술 발표 및 솔루션 소개",
-      "[기술 지원 및 고객 교육]"
-    ],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
     "id": "sr55951539",
     "site": "사람인",
     "title": "(주)피토 반도체 물류자동화설비 기구설계 신입/경력사원 모집",
@@ -7226,6 +6900,10 @@ const JOBS = [
     "tags": "기구설계 , 3D설계 , 2D설계 , 자동화라인 , 솔리드엣지 외",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55951539",
     "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55951539",
+        "site": "사람인"
+      },
       {
         "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55951539",
         "site": "사람인"
@@ -7266,66 +6944,6 @@ const JOBS = [
       "관련 경력 및 직무 역량에 따라 협의",
       "근무지 : 충남 아산시 음봉면 4산단로 131",
       "근무일수/시간 : 주 5일(월~금) 08:30~18:00"
-    ]
-  },
-  {
-    "id": "sr55714240",
-    "site": "사람인",
-    "title": "기술연구소 생산기술파트 직원 모집",
-    "company": "(주)경도",
-    "group": "",
-    "location": "경남 양산시",
-    "career": "경력무관",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "오늘마감",
-    "tags": "생산설계 , 생산기술 , 금속재료",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55714240",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55714240",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55714240",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "생산공정 관리 및 개선",
-      "제조기술 업무 지원",
-      "신제품 양산 준비 지원",
-      "생산기술 관련 업무 지원",
-      "지원자격 (필수)",
-      "신입 및 경력사원",
-      "병역필 또는 면제자",
-      "초대졸 이상(졸업예정자 지원 가능)",
-      "기계, 기계설계, 메카트로닉스, 산업공학 등 관련학과 전공자",
-      "2D·3D CAD(AutoCAD, SolidWorks 등) 활용 가능자",
-      "연장근로 가능자(주 52시간 이내)",
-      "홈페이지 - https://www.kyungdo.net/",
-      "신입사원은 입사 후 OJT를 통해 생산기술 실무를 체계적으로 교육하며,",
-      "경력사원은 경력 및 역량을 고려하여 업무를 배정함."
-    ],
-    "req": [
-      "경력 무관 (신입 지원 가능)",
-      "대학졸업(2,3년)이상, 졸업 예정자 지원가능 (기계공학 및 관련 전공)"
-    ],
-    "pref": [
-      "CAD 활용 능력이 우수한 자",
-      "CNC, MCT 등 기계가공 실습 또는 교육 이수자",
-      "조립 및 생산기술 관련 프로젝트 수행 경험자",
-      "공정개선, 품질관리 관련 경험(실습, 인턴 포함)",
-      "방산 및 제조업에 관심 있는 자",
-      "생산기술, 공정관리, 제조기술 관련 경력 우대"
-    ],
-    "cond": [
-      "고용형태 : 정규직 (수습 3개월)",
-      "급여 : 면접 후 결정",
-      "근무지 : 경남 양산시 상북면 석계산단2길 43",
-      "주 5일(월~금) 08:30~17:30"
     ]
   },
   {
@@ -7424,78 +7042,6 @@ const JOBS = [
     "req": [],
     "pref": [],
     "cond": []
-  },
-  {
-    "id": "sr55845403",
-    "site": "사람인",
-    "title": "[에스엔아이티㈜] 데이터센터 자동제어 설계 인원 채용",
-    "company": "에스엔아이티주식회사",
-    "group": "",
-    "location": "경기 안양시 동안구",
-    "career": "경력무관",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~ 01/14(목)",
-    "tags": "설계엔지니어 , 공정엔지니어 , 회로설계 , 자동제어 , 회로설계 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55845403",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55845403",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55845403",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55845403",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "[본사 설계 업무]",
-      "데이터센터 자동제어 설계",
-      "건축기계설비 자동제어, 전력자동제어 설계 작업 가능자",
-      "공조·냉열원·환기·위생설비 및 수배전반 등 전력시설에 대한 자동제어 설계 (계통도, I/O 리스트, 통신 인터페이스 설계)",
-      "[현장 SHOP 업무]",
-      "자동제어 SHOP 작성 / 관리",
-      "스킬 및 핵심역량",
-      "보유 스킬 : AutoCAD, 캐드 중급 이상(전공무관), 캐드 관련 교육 및 실무 경험자",
-      "기본 역량 : 운전면허, 컴퓨터활용능력",
-      "핵심 역량 : 성실성, 협동심, 계획성, 적응성, 성장지향성",
-      "필수 자격요건",
-      "학력 : 초대졸 이상 (졸업예정자 가능)",
-      "경력 : 신입·경력",
-      "건축기계설비 자동제어 또는 전력자동제어 관련 설계 경력 보유자"
-    ],
-    "req": [],
-    "pref": [
-      "자동제어(BAS/BMS) 시스템 및 DDC 또는 PLC 제어 설계 경험",
-      "데이터센터, 반도체, 플랜트, 대형 건축물 설계 경험",
-      "전공 : 기타(공학계열), 전기·전자·컴퓨터공학전공, 자동제어시스템과",
-      "관련 학과 전공자 및 관련 자격증 보유자",
-      "유관업무 경력자 (1년) 및 유관업무 경험자(인턴·알바)",
-      "컴퓨터활용능력 우수자",
-      "차량소지자 및 운전가능자",
-      "지방근무 가능자 / 장기근무 가능자",
-      "BENEFITS & WORK",
-      "복리후생 및 근무·전형 안내",
-      "구내식당 및",
-      "점심식사 제공",
-      "하계 휴가비 20만원 &",
-      "소노호텔앤리조트 콘도 이용"
-    ],
-    "cond": [
-      "정규직(수습 3개월) | 주 5일(09:00~18:00) | 급여 면접 후 결정 | 경기 안양시 동안구 엘에스로91번길 46 엠브이텍빌딩 3층(금정역 인근)",
-      "채용 전형",
-      "서류전형 ➔ 면접전형 ➔ 최종합격 | 온라인 이력서 접수 | 허위사실 발견 시 채용 취소 가능",
-      "lns=\"http://www.w3.org/2000/svg\">",
-      "SNIT",
-      "Systems",
-      "& Networks"
-    ]
   },
   {
     "id": "sr55844550",
@@ -7616,123 +7162,6 @@ const JOBS = [
     "cond": []
   },
   {
-    "id": "sr55732631",
-    "site": "사람인",
-    "title": "수술기구/수술로봇 기구설계 엔지니어",
-    "company": "(주)리브스메드",
-    "group": "",
-    "location": "경기 성남시 분당구",
-    "career": "신입·경력",
-    "edu": "대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "오늘마감",
-    "tags": "기구설계 , 3D설계 , 의공기사 , 공정설계 , 구조해석/설계 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732631",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732631",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732631",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732631",
-        "site": "사람인"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [
-      "선임 엔지니어의 지도 아래 담당 부품·모듈을 맡아 설계하고, 연차가 쌓이면 모듈 단위의 일정과",
-      "품질을 스스로 관리합니다.",
-      "기구 설계·개선",
-      "ㆍ핸들·샤프트·관절부·엔드이펙터 등 주요 구성품의 3D 모델링, 2D 도면(GD&T)·BOM 작성 및 개정",
-      "ㆍ와이어·풀리 구동 기반 관절형 소형 정밀 기구 설계 참여",
-      "ㆍ전기수술 기구의 전극·절연 구조 설계 참여",
-      "ㆍ기본 공차 분석(Tolerance Stack-up), 구조 해석(FEA) 수행·보조, 조립성·제조성(DFM/DFA)",
-      "검토",
-      "시작품 제작 및 성능 검증",
-      "ㆍ시작품 발주·조립·치수 측정, 기능·성능·내구성 시험 수행 (절삭·파지력, 관절 반복 내구,",
-      "반복 재처리 후 성능 등)",
-      "ㆍ시험 결과 정리, 불량 원인 분석 및 설계 개선",
-      "ㆍ검증·조립·검사용 지그 및 간이 장비 설계 지원",
-      "제품화 및 양산이관 지원"
-    ],
-    "req": [
-      "ㆍ기계공학, 메카트로닉스, 의공학 등 관련 전공 학사 이상 (졸업예정자 지원 가능)",
-      "ㆍ3D CAD(SolidWorks, NX, Creo 등) 사용 가능자 (사내 주력은 SolidWorks)",
-      "ㆍ기계 도면 작성·해독 및 GD&T 기초 지식",
-      "ㆍ재료역학·기계설계 등 전공 기초에 대한 이해",
-      "ㆍ금속·플라스틱 부품의 가공(절삭, 프레스, MIM, 사출 등) 및 조립·접합 공정에 대한 기초 이해",
-      "ㆍ설계 의도와 시험 결과를 문서로 정리하고 유관부서·협력사와 소통할 수 있는 분",
-      "ㆍ해외 출장에 결격 사유가 없는 분"
-    ],
-    "pref": [
-      "ㆍ설계·제작 프로젝트 경험 (졸업작품, 공모전, 로봇 동아리 등) 또는 의료기기·정밀기기 분야",
-      "인턴십·현장실습·실무 경험",
-      "ㆍ복강경 수술기구, 수술로봇 기구, 내시경 등 의료기기 설계·개발 경험",
-      "ㆍ소형 정밀 기구(링크·관절·기어·캠·와이어 구동 메커니즘) 설계 경험",
-      "ㆍ전기수술(에너지) 기구의 전극·절연 구조 설계 경험",
-      "ㆍ다회용 의료기기의 재처리(세척·멸균) 내구성 설계·검증 경험",
-      "ㆍSolidWorks 숙련자, FEA 해석 툴(ANSYS, Abaqus 등) 사용 경험",
-      "ㆍ3D 프린터, CNC 등 시작품 제작 경험 및 성능·내구성 시험 수행 경험 (DOE·통계분석 활용 시 가점)",
-      "ㆍ표면처리(코팅·열처리·텍스처링) 또는 접착·절연재 등 기능성 소재 적용 경험",
-      "ㆍ금형·사출·프레스 등 양산공정을 고려한 부품 설계 경험",
-      "ㆍISO 13485, ISO 14971, ISO 10993 등 의료기기 규제 환경에서의 개발·문서 작성 경험",
-      "ㆍ카메라 관련 기구 또는 광학부품의 장착·정렬 구조 설계 경험",
-      "ㆍ기계설계산업기사, 일반기계기사 등 관련 자격증 보유자",
-      "ㆍ영어 문서 독해·작성 및 해외 협력사 소통 가능자 (가점)"
-    ],
-    "cond": [
-      "ㆍ근무형태 : 정규직 (수습기간 3개월)",
-      "ㆍ소속 : 기계R&D실 선행1, 2, 3팀",
-      "ㆍ모집직급 : 사원~대리급",
-      "ㆍ경력 : 신입 ~ 경력 5년 미만 (졸업예정자 지원 가능)",
-      "ㆍ해외 출장 : 협력사 대응 단기 출장 있음 (연 4회 내외, 회당 1~2주)",
-      "ㆍ근무시간 : 주 5일(월~금) 10:00~19:00 (9:00~18:00로 근무 가능)",
-      "ㆍ근무지 : 리브스메드 본사",
-      "복리후생",
-      "지원금/보험",
-      "건강검진",
-      "급여제도",
-      "우수사원포상, 퇴직금, 4대 보험",
-      "선물",
-      "명절선물/귀향비, 창립일선물지급"
-    ]
-  },
-  {
-    "id": "sr55741176",
-    "site": "사람인",
-    "title": "[CJ푸드빌] 베이커리 생산기능직 채용(정규직/기숙사/신입가능)",
-    "company": "(주)에프앤비네트웍스",
-    "group": "",
-    "location": "충북 음성군",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "11,180 원",
-    "deadline": "~ 01/02(토)",
-    "tags": "기계조작원 , 단순생산직 , 생산관리 , 설비OP , 생산설계 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55741176",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55741176",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55741176",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
     "id": "sr55891887",
     "site": "사람인",
     "title": "반도체 기계, 설비 기술지원 신입사원 채용(정규직)",
@@ -7747,6 +7176,10 @@ const JOBS = [
     "tags": "설계엔지니어 , 기술엔지니어 , 고객안내 , 고객응대 , 기계수리 외",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55891887",
     "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55891887",
+        "site": "사람인"
+      },
       {
         "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55891887",
         "site": "사람인"
@@ -7965,7 +7398,7 @@ const JOBS = [
     "edu": "초대졸↑",
     "type": "정규직",
     "pay": "",
-    "deadline": "~ 01/02(토)",
+    "deadline": "내일마감",
     "tags": "AutoCAD , QA , QC , 생산설계 , 절삭가공 외",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55746032",
     "alts": [
@@ -8063,65 +7496,6 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55852495",
-    "site": "사람인",
-    "title": "루미노칩 생산부문 MCT 조작원 채용 공고",
-    "company": "루미노칩",
-    "group": "",
-    "location": "경북 칠곡군",
-    "career": "인턴",
-    "edu": "학력무관",
-    "type": "정규직·인턴직",
-    "pay": "4,500 만원",
-    "deadline": "~ 01/15(금)",
-    "tags": "기계조작원 , 단순생산직 , 절삭가공 , 3차원측정 , 금속 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55852495",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55852495",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55852495",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55852495",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "MCT 설비 조작 및 가공을 수행합니다",
-      "치수 측정 및 품질 기준을 확인합니다",
-      "공구 교체 및 설비 일상점검을 수행합니다",
-      "작업 실적 기록 및 현장 정리를 합니다"
-    ],
-    "req": [
-      "경력 무관 (신입 지원 가능)",
-      "학력무관",
-      "MCT 장비 조작 업무 가능하신 분",
-      "기본 측정 가능하신 분",
-      "안전수칙 준수하며 근무 가능하신 분",
-      "교대 또는 야간근무 대응 가능하신 분",
-      "자차 출퇴근 가능하신분",
-      "이제 막 시작하는 회사와 함께 호흡을 맞추며 유연하게 적응하실 수 있는 분",
-      "월화목금 연장근무2시간 / 토요일 특근"
-    ],
-    "pref": [
-      "CNC 가공 및 공구 관리 경험 있으신 분",
-      "품질 검사 및 불량 대응 경험 있으신 분",
-      "마스터캠 가능자 우대",
-      "경력자는 경력에 따라 임금 협의"
-    ],
-    "cond": [
-      "고용형태 : 정규직 (수습 3개월), 인턴직",
-      "급여 : 연봉 4,500만원",
-      "근무지 : 경북 칠곡군 가산면 학하5길 10",
-      "근무일수/시간 :"
-    ]
-  },
-  {
     "id": "sr55828126",
     "site": "사람인",
     "title": "(주)엠디엑스 서비스로봇시스템 R&D 신입 채용 공고",
@@ -8185,103 +7559,358 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55964452",
+    "id": "sr55896638",
     "site": "사람인",
-    "title": "(주)토모 반도체설비 기구설계 신입 모집",
-    "company": "(주)토모",
+    "title": "[화성] 자율주행 플랫폼 기구 설계 엔지니어 (신입)",
+    "company": "(주)라이드플럭스",
     "group": "",
-    "location": "경기 평택시",
+    "location": "경기 화성시 만세구",
     "career": "신입",
     "edu": "초대졸↑",
-    "type": "정규직",
+    "type": "정규직·계약직",
     "pay": "",
-    "deadline": "~ 01/29(금)",
-    "tags": "기구설계 , 기계설계 , 3D설계 , 설계엔지니어 , 장비설계 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55964452",
+    "deadline": "채용시",
+    "tags": "기술엔지니어 , 부품설계 , 기술지원 , 자율주행 , H/W 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55896638",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55964452",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55896638",
         "site": "사람인"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55964452",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55896638",
         "site": "사람인"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55964452",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55896638",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55896638",
         "site": "사람인"
       }
     ],
-    "kind": "중소기업",
-    "duty": [
-      "제품 개발 및 개선 업무",
-      "기술 문서 작성 및 관리",
-      "장비 BOM 및 도면관리",
-      "AUTO CAD 및 SOLIDWORKS",
-      "연구소 부서 소속, 대리/주임/사원 직급으로 함께할 예정이에요."
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "sr55661429",
+    "site": "사람인",
+    "title": "[코스피 상장사] 변압기 해외영업 신입사원 모집",
+    "company": "산일전기(주)",
+    "group": "",
+    "location": "경기 안산시 단원구",
+    "career": "신입",
+    "edu": "대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "채용시",
+    "tags": "해외영업 , 해외영업관리 , 해외영업지원 , 전기설비",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55661429",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55661429",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55661429",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55661429",
+        "site": "사람인"
+      }
     ],
-    "req": [
-      "신입",
-      "대학졸업(2,3년)이상"
-    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
     "pref": [
-      "전공: 반도체공학",
-      "보유역량: 해당직무 인턴경력, 해당직무 근무경험, CAD/CAM 능숙자, 운전가능자",
-      "자격증: AutoCAD"
+      "ㆍ스페인어(중남미) 회화 가능자",
+      "ㆍ무역 관련 자격증 보유자",
+      "ㆍ (국제무역사, 무역영어 등)",
+      "ㆍ 해외 거주 ·유학 경험자",
+      "ㆍ무역 회사 ·제조업 해외영업 인턴 경험자",
+      "ㆍ해외 전력 ·에너지 시장 관련 지식 보유자",
+      "0명"
     ],
     "cond": [
-      "고용형태 : 정규직 (수습 3개월)",
-      "급여 : 면접 후 결정",
-      "근무지 : 경기 평택시 진위면 마산12로 23 주식회사 토모",
-      "근무요일/시간 : 주 5일(월~금) 08:00~17:00"
+      "ㆍ고용형태 : 정규직 (수습6개월)",
+      "ㆍ근무요일 : 주 5일",
+      "ㆍ근무시간 : 8시 30분~17시30분",
+      "ㆍ급 여 : 회사내규에 따름 (경력에 따라 면접 후 결정)",
+      "대졸 초임 연봉 4,300만원 (4년제 군필자 기준)",
+      "ㆍ근 무 지",
+      "1공장(본사) : 경기도 안산시 단원구 시화벤처로 481",
+      "2공장 : 경기도 안산시 단원구 번영2로 118"
     ]
   },
   {
-    "id": "sr55795493",
+    "id": "sr55896041",
     "site": "사람인",
-    "title": "미래일(주) 기구설계 신입 채용 공고",
-    "company": "미래일(주)",
+    "title": "[녹색건축인증] 신입직원 채용",
+    "company": "(사)한국환경건축연구원",
     "group": "",
-    "location": "서울 금천구",
-    "career": "신입",
-    "edu": "학력무관",
-    "type": "정규직",
+    "location": "서울 송파구",
+    "career": "경력무관",
+    "edu": "대졸↑",
+    "type": "정규직·계약직",
     "pay": "",
-    "deadline": "~ 01/08(금)",
-    "tags": "기구설계 , 기계설계 , 부품설계 , 구조해석/설계 , 기구설계",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55795493",
+    "deadline": "~ 01/20(수)",
+    "tags": "건축기사 , 기계기사 , 건축설비 , 건축전기 , 연구원",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55896041",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55795493",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55896041",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55896041",
+        "site": "사람인"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [
+      "행정인력 : 녹색건축인증 제반 행정업무"
+    ],
+    "req": [
+      "신입 / 경력 (연수 무관)",
+      "대학교졸업(4년)이상, 졸업 예정자 지원가능",
+      "행정인력 : 컨설팅사, 설계사 경력있는 분 또는 신입"
+    ],
+    "pref": [],
+    "cond": [
+      "고용형태 : 인턴직 , 계약직 12개월(정규직 전환 가능), 정규직",
+      "급여 : 면접 후 결정",
+      "근무지 : 서울 송파구 문정동 645-2 에이치비지니스파크 D동903, 912~917",
+      "근무요일/시간 : 주 5일(월~금) 08:30~17:30"
+    ]
+  },
+  {
+    "id": "sr55794740",
+    "site": "사람인",
+    "title": "전기 관련 신입 및 경력자를 모집합니다.(초보가능)",
+    "company": "(주)켐텍",
+    "group": "",
+    "location": "울산 울주군",
+    "career": "경력무관",
+    "edu": "초대졸↑",
+    "type": "계약직",
+    "pay": "3,000 만원",
+    "deadline": "~ 01/08(금)",
+    "tags": "기술연구 , 메뉴개발 , 기계 , 기계설계 , CAD·CAM",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794740",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794740",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794740",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794740",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794740",
         "site": "사람인"
       }
     ],
     "kind": "중소기업",
     "duty": [
-      "기구 설계",
-      "도면 작성 및 관리",
-      "문서 이미지 제작",
-      "배선도 작성",
-      "BOM 작성",
-      "제작 업체 관리",
-      "설계 자료 관리",
-      "개발팀 부서 소속, 주임/사원 직급으로 함께할 예정이에요."
+      "반도체 소재 가공 공정에 사용되는 주변기기(장비) 개발",
+      "신제품·장비의 전기 회로 및 제어부 설계 (배선도, 판넬 구성, 부품 선정)",
+      "PLC, 모터·센서 제어 로직 개발 및 시운전",
+      "시제품 제작, 조립, 성능·신뢰성 시험 및 개선",
+      "기구 설계팀과 협업하여 전장부 배치·인터페이스 검토",
+      "설계 도면, 시험 보고서, 기술 문서 작성 및 관리"
     ],
     "req": [
-      "신입",
-      "학력무관",
-      "관련 학과 전공자"
+      "학력: 무관",
+      "경력: 신입 지원 가능 (전기 분야 실무 경력 [2]년 이하 포함)",
+      "전기 관련 실무 경험 보유 — 현장 경력, 인턴, 산학 프로젝트, 공모전 등 형태 무관",
+      "전기 도면 판독 및 기본 회로 설계 가능자",
+      "남성의 경우 병역필 또는 면제자",
+      "해외여행에 결격사유가 없는 자"
     ],
     "pref": [
-      "기계 설계 관련 자격증 소지자",
-      "SolidWorks, CATIA 숙련자",
-      "운전면허 소지자"
+      "전기기사, 전기산업기사, 전기공사(산업)기사 등 관련 자격증 소지자",
+      "PLC(LS, Mitsubishi, Siemens 등) 프로그래밍 경험자",
+      "산업용 장비 제작·시운전 또는 설비 유지보수 경험자",
+      "기계 설계(3D CAD) 기본 이해 보유자",
+      "인근 거주자"
+    ],
+    "cond": []
+  },
+  {
+    "id": "sr55870460",
+    "site": "사람인",
+    "title": "Google Workspace 기술지원 실무 담당자 채용",
+    "company": "넷킬러(주)",
+    "group": "",
+    "location": "경기 성남시 수정구",
+    "career": "경력무관",
+    "edu": "초대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "상시채용",
+    "tags": "기술지원 , 데이터엔지니어 , 보안컨설팅 , 유지보수 , 정보보안 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55870460",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55870460",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "1. Google Workspace 및 GCP 기술 지원/컨설팅",
+      "기업 고객의 Google Workspace 환경 구축 및 Google Cloud Platform(GCP) 관련 컨설팅을 지원합니다.",
+      "서비스 연동, 데이터 이전(마이그레이션), 기술 문제 해결 업무를 수행합니다.",
+      "국내외 고객사를 대상으로 원격 또는 현장 기술 지원과 컨설팅을 제공합니다.",
+      "2. 자동화 업무 개발",
+      "JavaScript, Java, Google API 등을 활용해 반복 업무를 자동화합니다.",
+      "최신 AI 서비스(Gemini Ultra, Claude Code 등)를 업무에 적극 활용합니다.",
+      "고객 환경에 맞는 효율적인 업무 프로세스를 함께 만들어갑니다.",
+      "3. 보안 서비스 운영 역량 확대 및 보안 제품 기획",
+      "ISO 규정 기반 고객의 Google Workspace 보안 환경을 점검하고, MSSP 전문 보안 관제 및 위협 대응 체계를 구축하고 관련 보안 제품을 기획합니다.",
+      "기술 경험을 바탕으로 서비스 운영 방향이나 개선 방안을 기획합니다.",
+      "4. AI를 통한 업무 고도화 및 프로젝트 참여",
+      "Google Cloud Gemini 및 Claud, 사내 AI 환경을 활용해 실무 프로세스 및 자동화를 고도화하는 프로젝트에 참여합니다.",
+      "다양한 기술과 인프라를 활용해 실제 업무 문제를 해결하는 경험을 쌓습니다."
+    ],
+    "req": [
+      "이메일 로직 및 서버와 클라이언트가 어떻게 동작하는지 기본적인 이해가 있는 분이면 좋습니다. 복잡한 수준의 전문 지식보다는 시스템의 전체적인 흐름을 이해하는 것을 중요하게 생각합니다.",
+      "JavaScript 또는 Java에 대한 기본적인 이해가 필요합니다. 이 포지션은 단순한 개발 업무보다는 Google API를 활용해 시스템을 연결하고 • 반복 업무를 자동화하는 일이 포함되어 있어 관련 기초 역량이 필요합니다.",
+      "영어로 기본적인 소통이 가능하신 분이면 좋습니다. 글로벌 팀이나 해외 고객사와 업무상 커뮤니케이션이 필요한 경우가 있습니다.",
+      "해외 출장에 결격사유가 없는 분을 찾고 있습니다. 연간 1~3개월 이내의 해외 일정이 발생할 수 있습니다.",
+      "클라우드 및 협업툴에 대한 기본 이해 - Google Workspace 또는 클라우드 서비스 활용에 거부감이 없고 빠르게 습득할 수 있는 분",
+      "AI 및 자동화 도구 활용 관심 - Gemini, Claude 등 최신 AI/자동화 도구를 적극적으로 활용해 업무 효율을 높이고자 하는 의지가 있는 분"
+    ],
+    "pref": [
+      "Google Workspace(GWS) 관련 자격증 보유자 또는 관련 직무에서 인턴 및 실무 경험이 있으신 분",
+      "GCP(Google Cloud Platform)를 활용한 프로젝트 진행 경험 및 Azure/Active Directory(AD) 운영 또는 마이그레이션 경험이 있으신 분",
+      "MSSP 전문 보안 관제 운영, 보안 환경 점검 및 보안 제품 기획에 대한 경험이나 높은 관심이 있으신 분",
+      "AI 기반 업무 프로세스 최적화 및 자동화(Gemini, Vertex AI, Claude 등 최신 AI 도구 활용)에 흥미가 있고 직접 도전해보고 싶은 분",
+      "문제를 그냥 넘기지 않고, 더 나은 방식으로 개선해보고 싶은 분 — 시스템을 스스로 개선하고, 코드를 통해 문제를 해결하는 과정에서 재미와 보람을 느끼시는 분과 잘 맞습니다.",
+      "장기적으로 커리어를 넓혀가고 싶은 분 — 기술 지원과 자동화 업무를 넘어, 보안·제품 기획·기술 보안 컨설팅 분야로 성장하고 싶은 분이라면 더욱 좋습니다."
     ],
     "cond": [
-      "고용형태 : 정규직 (수습 3개월)",
+      "고용형태 : 정규직 (수습 2개월)",
       "급여 : 면접 후 결정",
-      "근무지 : 서울 금천구 디지털로 178, 가산퍼블릭 A동 2114호",
-      "근무일수/시간 : 주 5일 (월~금) 08:30~17:30"
+      "근무지 : 경기 성남시 수정구 창업로40번길 20 판교 소프트웨어 드림센터",
+      "근무일수/시간 : 주 5일(월~금) 08:00~17:00"
+    ]
+  },
+  {
+    "id": "sr55756207",
+    "site": "사람인",
+    "title": "양구공공하수 소규모 종합시운전 (환경,기계,전기)",
+    "company": "(주)에코이에스",
+    "group": "",
+    "location": "강원 양구군",
+    "career": "경력무관",
+    "edu": "학력무관",
+    "type": "기간제·계약직",
+    "pay": "",
+    "deadline": "~ 01/04(월)",
+    "tags": "공조냉동기사 , 기계기사 , 기전기사 , 수질환경기사 , 전기기사 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756207",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756207",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756207",
+        "site": "사람인"
+      }
+    ],
+    "kind": "대기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "sr55585684",
+    "site": "사람인",
+    "title": "휴머노이드 로봇 액추에이터·드론 전기추진시스템 R&D 및 사업",
+    "company": "이파워트레인코리아",
+    "group": "",
+    "location": "경북 구미시",
+    "career": "경력무관",
+    "edu": "학력무관",
+    "type": "정규직·계약직",
+    "pay": "",
+    "deadline": "~ 01/15(금)",
+    "tags": "로봇엔지니어 , 항공",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55585684",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55585684",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55585684",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55585684",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "1. 휴머노이드 로봇 액추에이터 개발",
+      "휴머노이드 로봇 관절용 액추에이터 설계 및 개발",
+      "BLDC/PMSM 모터 전자기 설계",
+      "고토크·고출력밀도 모터 설계",
+      "모터·감속기·베어링·센서를 통합한 액추에이터 구조설계",
+      "액추에이터 하우징 및 기계부품 설계",
+      "토크·속도·효율·열특성 최적화",
+      "모터 열유동 및 구조해석",
+      "액추에이터 시제품 제작 및 성능시험",
+      "감속기 및 구동계 인터페이스 설계",
+      "2. 드론·무인항공기 전기추진시스템 개발",
+      "드론 및 UAV용 고출력밀도 전기모터 설계",
+      "전기덕티드팬용 모터 설계",
+      "추진용 BLDC/PMSM 모터 전자기 설계"
+    ],
+    "req": [
+      "경력 무관 (신입 지원 가능)",
+      "학력무관",
+      "전기추진·모터 기본이론 이해하신 분",
+      "R&D 실험 설계 및 검증 가능하신 분",
+      "회로·기구 협업 개발 경험 있으신 분",
+      "시험장비 운용 및 데이터 처리 가능하신 분",
+      "기술문서 작성 및 이슈관리 가능하신 분"
+    ],
+    "pref": [
+      "방산 관련 전장 개발 유경험자 우대함",
+      "BLDC 또는 PMSM 설계 경험자 우대함",
+      "Motor-CAD, Maxwell, JMAG 등 모터해석 경험자 우대함",
+      "SIEMENS NX 사용 가능자 우대함",
+      "SIMCENTER 기반 CAE 경험자 우대함",
+      "FEA 전자기·구조·열해석 경험자 우대함",
+      "휴머노이드 로봇 또는 로봇 액추에이터 개발 경험자 우대함",
+      "드론·UAV·UAM 추진시스템 개발 경험자 우대함",
+      "ESC 및 FOC 제어 경험자 우대함",
+      "PCB 및 임베디드시스템 개발 경험자 우대함",
+      "정부 R&D 과제 수행 경험자 우대함",
+      "회사 기술·사업 환경",
+      "국제품질인증 ISO 9001, ISO 14001, ISO 45001 인증기업임",
+      "방위사업청 항공우주방산 국제 품질인증 AS9100 획득 지원기업 선정 이력"
+    ],
+    "cond": [
+      "고용형태 : 정규직 , 계약직",
+      "급여 : 면접 후 결정",
+      "근무지 : 경북 구미시 공단동 293-4",
+      "근무일수/시간 :"
     ]
   },
   {
@@ -8377,78 +8006,6 @@ const JOBS = [
       "근무지 : 대전 유성구 테크노8로 54",
       "근무일수/시간 :"
     ]
-  },
-  {
-    "id": "sr55453715",
-    "site": "사람인",
-    "title": "기구설계 신입 정규직 채용",
-    "company": "(주)남전사",
-    "group": "",
-    "location": "경남 김해시",
-    "career": "신입",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "오늘마감",
-    "tags": "기구설계 , 제품설계 , 연구원 , 제조업 회사본사",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55453715",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55453715",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "제품설계 및 시험",
-      "설계변경 이력관리",
-      "상세설계 도면화"
-    ],
-    "req": [
-      "신입",
-      "대학졸업(2,3년)이상"
-    ],
-    "pref": [],
-    "cond": [
-      "고용형태 : 정규직",
-      "급여 : 면접 후 결정",
-      "근무지 : 경남 김해시 김해대로2635번길 12",
-      "근무요일/시간 : 09:00~18:00"
-    ]
-  },
-  {
-    "id": "sr55896638",
-    "site": "사람인",
-    "title": "[화성] 자율주행 플랫폼 기구 설계 엔지니어 (신입)",
-    "company": "(주)라이드플럭스",
-    "group": "",
-    "location": "경기 화성시 만세구",
-    "career": "신입",
-    "edu": "초대졸↑",
-    "type": "정규직·계약직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "부품설계 , 기술지원 , 자율주행 , H/W , 기술엔지니어 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55896638",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55896638",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55896638",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55896638",
-        "site": "사람인"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
   },
   {
     "id": "sr55831102",
@@ -8563,140 +8120,6 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55831889",
-    "site": "사람인",
-    "title": "생산직 채용 (조립, 검사, 포장)",
-    "company": "(주)인텔리안테크놀로지스",
-    "group": "",
-    "location": "경기 평택시",
-    "career": "신입",
-    "edu": "고졸↑",
-    "type": "정규직",
-    "pay": "255 만원",
-    "deadline": "오늘마감",
-    "tags": "조립 , 포장 , 기구설계 , 회로설계 , 자동제어 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831889",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831889",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "ㆍ위성통신 안테나 제품 조립 업무",
-      "ㆍ제품 외관 검사 및 품질 검사",
-      "ㆍ위성통신 안테나 제품 포장 업무"
-    ],
-    "req": [
-      "신입",
-      "고등학교졸업이상",
-      "ㆍMS Office 프로그램 활용이 가능하신 분",
-      "ㆍ원활한 커뮤니케이션 능력을 보유하신 분",
-      "ㆍ책임감 있고 성실하게 업무를 수행하실 수 있는 분",
-      "ㆍ적극적인 자세로 업무에 임하실 수 있는 분"
-    ],
-    "pref": [],
-    "cond": [
-      "고용형태 : 정규직 (수습 3개월)",
-      "급여 : 월 기본급 255만원 (OT 수당 별도 지급)",
-      "근무지 : 경기 평택시 진위면 진위산단로 18-7",
-      "근무일수/시간 :"
-    ]
-  },
-  {
-    "id": "sr55831876",
-    "site": "사람인",
-    "title": "PCBA생산팀 생산직 채용(SMT OP,기능검사,AOI)",
-    "company": "(주)인텔리안테크놀로지스",
-    "group": "",
-    "location": "경기 평택시",
-    "career": "신입",
-    "edu": "고졸↑",
-    "type": "정규직",
-    "pay": "255 만원",
-    "deadline": "오늘마감",
-    "tags": "PCB , 생산 , 기구설계 , 회로설계 , 자동제어 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831876",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831876",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "SMT OP, 기능 검사, AOI"
-    ],
-    "req": [
-      "신입",
-      "고등학교졸업이상",
-      "ㆍMS Office 프로그램 활용이 가능하신 분",
-      "ㆍ원활한 커뮤니케이션 능력을 보유하신 분",
-      "ㆍ책임감 있고 성실하게 업무를 수행하실 수 있는 분",
-      "ㆍ적극적인 자세로 업무에 임하실 수 있는 분"
-    ],
-    "pref": [],
-    "cond": [
-      "고용형태 : 정규직 (수습 3개월)",
-      "급여 : 월 기본급 255만원 (OT 수당 별도 지급)",
-      "근무지 : 경기 평택시 진위면 마산11로 30",
-      "근무일수/시간 :"
-    ]
-  },
-  {
-    "id": "sr55960231",
-    "site": "사람인",
-    "title": "(주)프로퓨지오 광학 연구개발 모집 Zemax",
-    "company": "(주)프로퓨지오",
-    "group": "",
-    "location": "서울 서대문구",
-    "career": "신입",
-    "edu": "대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~ 01/29(금)",
-    "tags": "광학설계 , 정밀광학",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55960231",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55960231",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "주식회사 프로퓨지오는 광학 영상 검사 기술 솔루션 스타트업입니다.",
-      "AI와 광학을 이용하여 검사 기술의 혁신을 이끌어갑니다.",
-      "렌즈 및 광학계 설계",
-      "광학 성능 시뮬레이션 수행",
-      "시제품 평가 및 성능 검증",
-      "설계 문서화 및 이슈 대응",
-      "프로퓨지오와 함께 역동적으로 성장해나갈 인재를 모십니다."
-    ],
-    "req": [
-      "신입",
-      "대학교졸업(4년)이상",
-      "광학계 설계 기본지식 보유하신 분",
-      "광학 시뮬레이션 활용 가능하신 분",
-      "실험 데이터 분석 역량 있으신 분",
-      "협업 기반 R&D 수행 가능하신 분",
-      "Zemax 광학 시뮬레이션 가능하신 분"
-    ],
-    "pref": [
-      "광학 측정장비 운용 가능하신 분",
-      "기술문서 작성 역량 갖추신 분",
-      "영어 소통 가능하신 분",
-      "3D 설계 툴로 광학계 기구물 설계 가능하신분"
-    ],
-    "cond": [
-      "고용형태 : 정규직 (수습 3개월)",
-      "급여 : 면접 후 결정",
-      "근무지 : 서울 서대문구 연세로 50, 공학원 212비호",
-      "근무일수/시간 : 주 5일(월~금) 09:00~18:00"
-    ]
-  },
-  {
     "id": "sr55859167",
     "site": "사람인",
     "title": "제품디자인 신입사원 채용",
@@ -8725,51 +8148,6 @@ const JOBS = [
     "req": [],
     "pref": [],
     "cond": []
-  },
-  {
-    "id": "sr55940894",
-    "site": "사람인",
-    "title": "[ 에쓰티씨 ] 기술개발 직원을 모집 합니다. (신입)",
-    "company": "에쓰티씨(주)",
-    "group": "",
-    "location": "경기 시흥시",
-    "career": "신입",
-    "edu": "고졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~ 01/27(수)",
-    "tags": "기구설계 , 기계설계 , CAD·CAM , 자동차 , 자동차부품",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55940894",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55940894",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55940894",
-        "site": "사람인"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [
-      "설계 / 개발 업무 등",
-      "2D, 3D 업무",
-      "제작 사양 협의 및 설계 기준서 작성",
-      "개발/설계 부서 소속, 사원 직급으로 함께할 예정이에요."
-    ],
-    "req": [
-      "신입",
-      "고등학교졸업이상, 졸업 예정자 지원가능"
-    ],
-    "pref": [
-      "보유역량: 인근거주자, 해당직무 근무경험, 문서작성 우수자, CAD/CAM 능숙자, 엑셀 사용 가능자"
-    ],
-    "cond": [
-      "고용형태 : 정규직 (수습 3개월)",
-      "급여 : 면접 후 결정",
-      "근무지 : 경기 시흥시 매화산단로 107 에쓰티씨(주)",
-      "근무요일/시간 : 주 5일(월~금) 08:30~17:30"
-    ]
   },
   {
     "id": "sr55771535",
@@ -8814,107 +8192,6 @@ const JOBS = [
       "급여 : 면접 후 결정",
       "근무지 : 경기 평택시 현곡산단로93번길 6",
       "근무일수/시간 : 08:30~17:30"
-    ]
-  },
-  {
-    "id": "sr55894063",
-    "site": "사람인",
-    "title": "자동화 포장기계 기술부 신입 채용",
-    "company": "(주)코팩시스템",
-    "group": "",
-    "location": "서울 마포구",
-    "career": "신입",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~ 01/19(화)",
-    "tags": "기구설계 , 기계설계 , 장비설계 , 자동화설계 , 기술설계 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55894063",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55894063",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55894063",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "자격요건 및 우대사항",
-      "인원",
-      "기술부",
-      "ㆍ포장기계 수리, 설치",
-      "ㆍ자동화 포장기계 및 유지보수"
-    ],
-    "req": [
-      "ㆍ포장기계 설치/AS",
-      "ㆍ전기도면 독해 능통자",
-      "ㆍ포장장비 설치 및 유지보수 경력",
-      "ㆍ자동화설비 관련 기계 전기도면 독해 및 실무경력",
-      "이런 조건에서 근무할 예정이에요",
-      "ㆍ근무형태 : 정규직",
-      "ㆍ근무일시 : 주5일(월~금) 09:00~18:00",
-      "ㆍ급여 : 회사내규에 따름",
-      "ㆍ근무지역 :",
-      "[기술부/기술영업부] 서울시 마포구 토정로 11길 31, 리버힐빌딩3층",
-      "[보관하역/입출고/현장직원] 경기 용인시 처인구 이동읍 서리로101번길 40 (서리, 코팩시스템)",
-      "복리후생",
-      "국민연금, 고용보험, 산재보험, 건강보험,",
-      "직장인보장(단체상해)보험"
-    ],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "sr55833913",
-    "site": "사람인",
-    "title": "전장설계 및 제어(신입)",
-    "company": "(주)씨앤지마이크로웨이브",
-    "group": "",
-    "location": "대전 유성구",
-    "career": "신입",
-    "edu": "대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~ 01/13(수)",
-    "tags": "기구설계 , 설계엔지니어 , 장비설계 , 제품설계 , 기술설계 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833913",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833913",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833913",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "모션 제어기의 제어/개발 업무(PMAC, UMAC, PLC등)",
-      "모터 셋업/제어/튜닝",
-      "전장 설계/제작/배선"
-    ],
-    "req": [
-      "신입",
-      "대학교졸업(4년)이상, 졸업 예정자 지원가능",
-      "전문학사(2,3년) 이상",
-      "전기/제어/메카트로닉스 관련 전공자"
-    ],
-    "pref": [
-      "운전가능자",
-      "전기/전자 등 관련분야 자격증 소지자",
-      "모션 컨트롤에 대한 기본 이해",
-      "C/C++ 프로그래밍 가능자",
-      "전장 설게(Auto CAD)"
-    ],
-    "cond": [
-      "고용형태 : 정규직",
-      "급여 : 면접 후 결정",
-      "근무지 : 대전 유성구 테크노8로 54",
-      "근무일수/시간 :"
     ]
   },
   {
@@ -9025,7 +8302,7 @@ const JOBS = [
     "edu": "초대졸↑",
     "type": "정규직",
     "pay": "",
-    "deadline": "~ 01/02(토)",
+    "deadline": "내일마감",
     "tags": "기구설계 , 기계설계 , 3D설계 , AutoCAD , CAD 외",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55742662",
     "alts": [
@@ -9076,7 +8353,7 @@ const JOBS = [
     "edu": "초대졸↑",
     "type": "정규직",
     "pay": "",
-    "deadline": "내일마감",
+    "deadline": "오늘마감",
     "tags": "반도체설계 , 반도체 , PCB",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55457792",
     "alts": [
@@ -9260,112 +8537,6 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55523168",
-    "site": "사람인",
-    "title": "[현대케미칼 상주협력사] 분석기 유지보수 및 시운전 (서산)",
-    "company": "(주)케이에이에스시스템",
-    "group": "",
-    "location": "충남 서산시",
-    "career": "신입",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "기계설계 , 기계수리 , 기술엔지니어 , 대기환경기사 , 수질환경기사 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55523168",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55523168",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "분석기 유지보수 및 시운전"
-    ],
-    "req": [
-      "신입",
-      "학력무관, 졸업 예정자 지원가능"
-    ],
-    "pref": [
-      "환경분야, 화공분야, 기계분야, 전기분야, 전자분야, 정보기술분야 또는 통신분야 기사 자격증 보유자"
-    ],
-    "cond": [
-      "고용형태 : 정규직",
-      "급여 : 면접 후 결정",
-      "근무지 : 충남 서산시 대산읍 평신2로 181 현대케미칼",
-      "주 5일(월~금)"
-    ]
-  },
-  {
-    "id": "sr55803817",
-    "site": "사람인",
-    "title": "(주)엔젤위드 제조 생산기술직 모집(초대졸/신입)",
-    "company": "(주)엔젤위드",
-    "group": "",
-    "location": "경기 안산시 단원구",
-    "career": "신입",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "3,090 만원",
-    "deadline": "~ 01/09(토)",
-    "tags": "기계설계 , 기술기획 , 생산기술 , 공정관리 , 전자",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803817",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803817",
-        "site": "사람인"
-      }
-    ],
-    "kind": "대기업",
-    "duty": [
-      "생산 기술",
-      "사무기기 생산용 기계기구 설계 및 유지 관리",
-      "공장 자동화 시스템 개선",
-      "생산 공정 분석을 통한 공정 개선"
-    ],
-    "req": [
-      "신입",
-      "대학졸업(2,3년)이상"
-    ],
-    "pref": [
-      "전공: 전기/전자공학, 기계/자동차/조선공학, 공학계열",
-      "보유역량: 장애인우대, 컴퓨터활용능력 우수"
-    ],
-    "cond": [
-      "고용형태 : 정규직 (수습 3개월)",
-      "급여 : 연봉 3,090만원",
-      "근무지 : 경기 안산시 단원구 시화벤처로 575 캐논코리아(주) 안산사업소 내",
-      "근무요일/시간 : 08:00~17:00"
-    ]
-  },
-  {
-    "id": "sr55607793",
-    "site": "사람인",
-    "title": "웨더피아 전문연구요원 인재채용",
-    "company": "(주)웨더피아",
-    "group": "",
-    "location": "서울 영등포구",
-    "career": "신입",
-    "edu": "대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "오늘마감",
-    "tags": "기술설계 , 데이터엔지니어 , 백엔드/서버개발 , 웹개발 , 빅데이터 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55607793",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55607793",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
     "id": "sr55964052",
     "site": "사람인",
     "title": "자동화 장비 조립 . 설치 . CS",
@@ -9471,7 +8642,7 @@ const JOBS = [
     "edu": "대졸↑",
     "type": "정규직",
     "pay": "",
-    "deadline": "내일마감",
+    "deadline": "오늘마감",
     "tags": "연구원 , R&D , R&D기획 , 기술연구 , 기구설계 외",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55453335",
     "alts": [
@@ -9523,6 +8694,58 @@ const JOBS = [
     "req": [],
     "pref": [],
     "cond": []
+  },
+  {
+    "id": "sr55960231",
+    "site": "사람인",
+    "title": "(주)프로퓨지오 광학 연구개발 모집 Zemax",
+    "company": "(주)프로퓨지오",
+    "group": "",
+    "location": "서울 서대문구",
+    "career": "신입",
+    "edu": "대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/29(금)",
+    "tags": "광학설계 , 정밀광학",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55960231",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55960231",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "주식회사 프로퓨지오는 광학 영상 검사 기술 솔루션 스타트업입니다.",
+      "AI와 광학을 이용하여 검사 기술의 혁신을 이끌어갑니다.",
+      "렌즈 및 광학계 설계",
+      "광학 성능 시뮬레이션 수행",
+      "시제품 평가 및 성능 검증",
+      "설계 문서화 및 이슈 대응",
+      "프로퓨지오와 함께 역동적으로 성장해나갈 인재를 모십니다."
+    ],
+    "req": [
+      "신입",
+      "대학교졸업(4년)이상",
+      "광학계 설계 기본지식 보유하신 분",
+      "광학 시뮬레이션 활용 가능하신 분",
+      "실험 데이터 분석 역량 있으신 분",
+      "협업 기반 R&D 수행 가능하신 분",
+      "Zemax 광학 시뮬레이션 가능하신 분"
+    ],
+    "pref": [
+      "광학 측정장비 운용 가능하신 분",
+      "기술문서 작성 역량 갖추신 분",
+      "영어 소통 가능하신 분",
+      "3D 설계 툴로 광학계 기구물 설계 가능하신분"
+    ],
+    "cond": [
+      "고용형태 : 정규직 (수습 3개월)",
+      "급여 : 면접 후 결정",
+      "근무지 : 서울 서대문구 연세로 50, 공학원 212비호",
+      "근무일수/시간 : 주 5일(월~금) 09:00~18:00"
+    ]
   },
   {
     "id": "sr55864474",
@@ -9609,53 +8832,90 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55715723",
+    "id": "sr55940894",
     "site": "사람인",
-    "title": "자동화설비 설계 (신입) 모집",
-    "company": "(주)와이엠케이",
+    "title": "[ 에쓰티씨 ] 기술개발 직원을 모집 합니다. (신입)",
+    "company": "에쓰티씨(주)",
     "group": "",
-    "location": "경기 평택시",
+    "location": "경기 시흥시",
     "career": "신입",
-    "edu": "초대졸↑",
+    "edu": "고졸↑",
     "type": "정규직",
     "pay": "",
-    "deadline": "오늘마감",
-    "tags": "기구설계 , 기계설계 , 장비설계 , 자동화설계 , 기계 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55715723",
+    "deadline": "~ 01/27(수)",
+    "tags": "기구설계 , 기계설계 , CAD·CAM , 자동차 , 자동차부품",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55940894",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55715723",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55940894",
         "site": "사람인"
-      },
+      }
+    ],
+    "kind": "미확인",
+    "duty": [
+      "설계 / 개발 업무 등",
+      "2D, 3D 업무",
+      "제작 사양 협의 및 설계 기준서 작성",
+      "개발/설계 부서 소속, 사원 직급으로 함께할 예정이에요."
+    ],
+    "req": [
+      "신입",
+      "고등학교졸업이상, 졸업 예정자 지원가능"
+    ],
+    "pref": [
+      "보유역량: 인근거주자, 해당직무 근무경험, 문서작성 우수자, CAD/CAM 능숙자, 엑셀 사용 가능자"
+    ],
+    "cond": [
+      "고용형태 : 정규직 (수습 3개월)",
+      "급여 : 면접 후 결정",
+      "근무지 : 경기 시흥시 매화산단로 107 에쓰티씨(주)",
+      "근무요일/시간 : 주 5일(월~금) 08:30~17:30"
+    ]
+  },
+  {
+    "id": "sr55833913",
+    "site": "사람인",
+    "title": "전장설계 및 제어(신입)",
+    "company": "(주)씨앤지마이크로웨이브",
+    "group": "",
+    "location": "대전 유성구",
+    "career": "신입",
+    "edu": "대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/13(수)",
+    "tags": "기구설계 , 설계엔지니어 , 장비설계 , 제품설계 , 기술설계 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833913",
+    "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55715723",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833913",
         "site": "사람인"
-      },
-      {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50461067",
-        "site": "잡코리아"
       }
     ],
     "kind": "중소기업",
     "duty": [
-      "반도체/디스플레이 자동화 장비 기계 설계 및 관련 업무"
+      "모션 제어기의 제어/개발 업무(PMAC, UMAC, PLC등)",
+      "모터 셋업/제어/튜닝",
+      "전장 설계/제작/배선"
     ],
     "req": [
       "신입",
-      "대학졸업(2,3년)이상",
-      "autoCAD, inventor(3D) 설계 가능자",
-      "해외 여행에 결결사유 없는 자",
-      "기숙사 제공"
+      "대학교졸업(4년)이상, 졸업 예정자 지원가능",
+      "전문학사(2,3년) 이상",
+      "전기/제어/메카트로닉스 관련 전공자"
     ],
     "pref": [
-      "전공: 전기/전자공학, 컴퓨터/시스템공학, 공학계열",
-      "보유역량: 자동화설비 경험"
+      "운전가능자",
+      "전기/전자 등 관련분야 자격증 소지자",
+      "모션 컨트롤에 대한 기본 이해",
+      "C/C++ 프로그래밍 가능자",
+      "전장 설게(Auto CAD)"
     ],
     "cond": [
       "고용형태 : 정규직",
       "급여 : 면접 후 결정",
-      "근무지 : 경기 평택시 청북읍 현곡산단로 29",
-      "근무요일/시간 : 주 5일 (월~금)"
+      "근무지 : 대전 유성구 테크노8로 54",
+      "근무일수/시간 :"
     ]
   },
   {
@@ -10284,32 +9544,6 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55665572",
-    "site": "사람인",
-    "title": "각 부문별 신입·경력 채용(펌웨어(F/W), 회로설계(H/W), 열유체 시스템 설계개발, 반도체영업, 디스플레이영업, 반도체 장비 제어, PC제어, 기구설계, 전기, 회계, 사업계획, 수출입관리 ,경영진단, 보안관리)",
-    "company": "(주)디엠에스",
-    "group": "",
-    "location": "경기 용인시 기흥구",
-    "career": "신입·경력",
-    "edu": "대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "오늘마감",
-    "tags": "기구설계 , 기계설계 , 3D설계 , 설계엔지니어 , 장비설계 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55665572",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55665572",
-        "site": "사람인"
-      }
-    ],
-    "kind": "대기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
     "id": "sr55796692",
     "site": "사람인",
     "title": "설계·시운전/기구설계/현장 기술지원(거제) 부문 채용",
@@ -10384,159 +9618,6 @@ const JOBS = [
       "자녀 대학 학자금, 자녀양육수당 지원",
       "휴가비 지원",
       "가족 종합검진 지원"
-    ]
-  },
-  {
-    "id": "sr55709687",
-    "site": "사람인",
-    "title": "PM / PLC / R&D 개발 및 PLC 및 기구설계 채용",
-    "company": "(주)윤성에프앤씨",
-    "group": "",
-    "location": "경기 안성시",
-    "career": "신입·경력",
-    "edu": "초대졸↑",
-    "type": "정규직·계약직",
-    "pay": "",
-    "deadline": "오늘마감",
-    "tags": "기구설계 , 기계설계 , 설계엔지니어 , 부품설계 , 기술설계 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55709687",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55709687",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "자격요건 및 우대사항",
-      "인원",
-      "PM",
-      "(2차전지)",
-      "(정규직 및 계약직)",
-      "ㆍ국내 및 해외 프로젝트 관리",
-      "ㆍ프로젝트 운영 및 리스크 관리",
-      "(Cost, Schedule, Progress, Risk 등)",
-      "ㆍ고객사 및 협력사, 사내 유관 부서 업무",
-      "조율 및 커뮤니케이션",
-      "ㆍ현장 설치 및 공사 관리 (설비/배관/전기)",
-      "ㆍ현장 시운전 수행",
-      "채용조건",
-      "ㆍ정규직 및 계약직"
-    ],
-    "req": [
-      "ㆍ경력 : 3년 이상",
-      "ㆍ학력 : 초대졸 이상",
-      "ㆍ신입 또는 경력 (1년 이상)",
-      "ㆍ학력 : 초대졸 이상",
-      "ㆍ기계/설비/플랜트",
-      "관련 업무에 관심이 있는자",
-      "ㆍ경력 : 8년 이상",
-      "ㆍ경력 : 5년 이상",
-      "ㆍ학력 : 대졸 이상",
-      "ㆍ경력 : 경력 3년 이상",
-      "ㆍ학력 : 대졸 이상",
-      "ㆍ경력 : 경력 3년 이상",
-      "ㆍ신입 및 경력 (1년 이상)",
-      "ㆍ대졸 이상"
-    ],
-    "pref": [
-      "ㆍB1 비자 소지자",
-      "ㆍ영어 회화 가능자",
-      "ㆍ해외 출장 가능자",
-      "ㆍ운전 가능자",
-      "근무지",
-      "ㆍ안성 및 해외 Site",
-      "0명",
-      "PM",
-      "(제약/바이오)",
-      "(계약직 1년)",
-      "(계약직 종료 후",
-      "정규직 전환 검토)",
-      "ㆍ프로젝트 PM 업무 전반",
-      "ㆍ일정/원가/진행현황/Risk 관리"
-    ],
-    "cond": [
-      "ㆍ근무지 : 본사 (안성) / 서울 / 미국 / 해외 Site",
-      "ㆍ근무시간 : 주 5일 (월~금) / 08시 30분 ~ 17시 20분",
-      "ㆍ급여조건 : 기존 연봉 대비 상향 조정",
-      "ㆍ전 직군 수습기간 3개월 적용 (급여 100% 지급)",
-      "채용은 이렇게 진행합니다!",
-      "3 STEP : 서류전형 → 면접전형 → 최종합격",
-      "STEP 01",
-      "서류전형",
-      "STEP 02",
-      "면접전형",
-      "STEP 03",
-      "최종합격",
-      "전형별 합격자에 한하여 개별 통보드립니다.",
-      "제출서류"
-    ]
-  },
-  {
-    "id": "sr55901857",
-    "site": "사람인",
-    "title": "제닉스로보틱스(주) 기구설계2팀 채용",
-    "company": "제닉스로보틱스(주)",
-    "group": "",
-    "location": "충남 천안시 서북구",
-    "career": "신입·경력",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~ 01/13(수)",
-    "tags": "기구설계 , 3D설계 , 장비설계 , AutoCAD , 자동화설계 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55901857",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55901857",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "sr55666162",
-    "site": "사람인",
-    "title": "로체시스템즈(주) 반도체/디스플레이 Module 장비 기구설계 채용",
-    "company": "로체시스템즈(주)",
-    "group": "",
-    "location": "경기 용인시 처인구",
-    "career": "신입·경력",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "오늘마감",
-    "tags": "기구설계 , 기계설계 , 3D설계 , 설계엔지니어 , 장비설계 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55666162",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55666162",
-        "site": "사람인"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [
-      "반도체 장비 기구설계",
-      "디스플레이 장비 기구설계",
-      "연구소 부서 소속, 연구원/선임연구원/책임연구원 직급으로 함께할 예정이에요."
-    ],
-    "req": [
-      "신입 / 경력 4년 이상 ~ 10년 이하",
-      "대학졸업(2,3년)이상"
-    ],
-    "pref": [
-      "전공: 공학계열",
-      "보유역량: 해당직무 근무경험"
-    ],
-    "cond": [
-      "고용형태 : 정규직 (수습 3개월)",
-      "급여 : 면접 후 결정",
-      "근무지 : 경기 용인시 처인구 남사읍 완장천로 448-34",
-      "근무요일/시간 : 주 5일(월~금)"
     ]
   },
   {
@@ -10627,45 +9708,34 @@ const JOBS = [
     "cond": []
   },
   {
-    "id": "sr55490130",
+    "id": "sr55797332",
     "site": "사람인",
-    "title": "자동화장비 · 검사장비 기구설계/기계설계 정규직 채용",
-    "company": "(주)윈텍오토메이션",
+    "title": "[신입/경력] RF시스템 및 방산 기구설계 연구원 채용",
+    "company": "알에프에이치아이씨(주)",
     "group": "",
-    "location": "경기 수원시 영통구",
-    "career": "경력무관",
-    "edu": "대졸↑",
+    "location": "경기 과천시",
+    "career": "신입·경력",
+    "edu": "초대졸↑",
     "type": "정규직",
     "pay": "",
-    "deadline": "~ 01/04(월)",
+    "deadline": "~ 01/08(금)",
     "tags": "기구설계 , 기계설계 , 3D설계 , 설계엔지니어 , 장비설계 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55490130",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797332",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55490130",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797332",
         "site": "사람인"
+      },
+      {
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50513039",
+        "site": "잡코리아"
       }
     ],
     "kind": "중소기업",
-    "duty": [
-      "자동화 장비 기구/기계설계",
-      "인서트 제조 자동화 양산 설비 및 자동화 검사 설비"
-    ],
-    "req": [
-      "경력 무관 (신입 지원 가능)",
-      "대학교졸업(4년)이상"
-    ],
-    "pref": [
-      "전공: 기계/자동차/조선공학, 공학계열",
-      "보유역량: 운전가능자, CAD/CAM 능숙자, 인벤터(INVENTOR) 가능자",
-      "산업용 설비/공작기계/자동화/반도체설비 관련 경험"
-    ],
-    "cond": [
-      "고용형태 : 정규직 (수습 3개월)",
-      "급여 : 면접 후 결정",
-      "근무지 : 경기 수원시 영통구 영통로200번길 71",
-      "근무요일/시간 : 주 5일(월~금) 08:30~17:30"
-    ]
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
   },
   {
     "id": "sr55774952",
@@ -10700,36 +9770,6 @@ const JOBS = [
       "ㆍ근무일시 : 주 5일(월~금) 08:00~17:40 ( 2026년 12월 근무 기준)",
       "ㆍ근무지역 : (18623) 경기 화성시 향남읍 발안공단로 98-14"
     ]
-  },
-  {
-    "id": "sr55797332",
-    "site": "사람인",
-    "title": "[신입/경력] RF시스템 및 방산 기구설계 연구원 채용",
-    "company": "알에프에이치아이씨(주)",
-    "group": "",
-    "location": "경기 과천시",
-    "career": "신입·경력",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~ 01/08(금)",
-    "tags": "기구설계 , 기계설계 , 3D설계 , 설계엔지니어 , 장비설계 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797332",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797332",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50513039",
-        "site": "잡코리아"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
   },
   {
     "id": "sr55923987",
@@ -10813,6 +9853,55 @@ const JOBS = [
     ]
   },
   {
+    "id": "sr55920124",
+    "site": "사람인",
+    "title": "[12~1월/신입경력/수원] 기구설계 개발자 채용",
+    "company": "에스디바이오센서(주)",
+    "group": "",
+    "location": "경기 수원시",
+    "career": "신입·경력",
+    "edu": "초대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/03(일)",
+    "tags": "기구설계 , CAD , 모델링 , 의료기기연구 , 사출금형 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55920124",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55920124",
+        "site": "사람인"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [
+      "체외진단 의료기기 및 진단 카트리지 기구 설계",
+      "제품 구조 설계 및 3D 모델링, 2D 도면 작성 및 개정 관리",
+      "사출, 프레스, 고무 부품 등 금형 제작 검토 및 금형 승인 업무",
+      "시제품 제작, 설계 검증 및 문제점 개선",
+      "생산 이관 문서 작성 및 품질 개선, 설계 변경 관리 업무"
+    ],
+    "req": [
+      "[학력 및 경력]",
+      "전문학사 이상",
+      "기계설계, 금형설계 등 관련 전공",
+      "경력 10년 이하",
+      "[필수사항]",
+      "의료기기, 전자제품 등의 기구설계 및 양산 이관 경험자",
+      "2D/3D CAD를 활용한 기구설계 및 도면 작성 가능자",
+      "플라스틱 사출 부품 설계 가능자",
+      "운전면허 보유자 (운전 가능자)",
+      "① 포트폴리오(PPT 발표자료) 필수 첨부",
+      "② 서류 전형 진행 시 별도 사전 과제 진행 (대상자에 한해 개인 메일로 전달 예정)",
+      "해외여행에 결격 사유가 없는자",
+      "당사 취업규칙에 따른 결격사유가 없는자",
+      "군필자 또는 군면제자 (남성 지원자의 경우)"
+    ],
+    "pref": [],
+    "cond": [
+      "고용형태 : 정규직 (수습 3개월) • 급여 : 면접 후 결정 • 근무지 : 수원"
+    ]
+  },
+  {
     "id": "sr55940164",
     "site": "사람인",
     "title": "기구설계·생산기술·품질관리 신입 및 경력사원 채용",
@@ -10889,136 +9978,746 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55949913",
+    "id": "sr55819764",
     "site": "사람인",
-    "title": "기구설계 담당자 채용",
-    "company": "원텍시스템",
+    "title": "덕일산업(주) 기구설계팀 연구원 채용",
+    "company": "덕일산업(주)",
     "group": "",
-    "location": "경기 수원시 권선구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~ 02/27(토)",
-    "tags": "기구설계 , 장비설계 , 자동화설계 , 부품설계 , 제품설계 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55949913",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55949913",
-        "site": "사람인"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [
-      "1.솔리드웍스 3D모델링 2D 도면 변환 업무",
-      "2.디스플레이 패널 JIG 설계"
-    ],
-    "req": [
-      "신입 / 경력 (연수 무관)",
-      "학력무관"
-    ],
-    "pref": [],
-    "cond": [
-      "고용형태 : 정규직",
-      "급여 : 면접 후 결정",
-      "근무지 : 경기 수원시 권선구 산업로 198 수원델타원 421호",
-      "근무일수/시간 : 주 5일(월~금) 09:00~06:00"
-    ]
-  },
-  {
-    "id": "sr55960291",
-    "site": "사람인",
-    "title": "[시스템 및 지그] 장비 및 기구설계 / 신입 및 경력 사원 모집",
-    "company": "(주)디엠씨",
-    "group": "",
-    "location": "경기 수원시 권선구",
+    "location": "경기 화성시",
     "career": "신입·경력",
     "edu": "초대졸↑",
     "type": "정규직",
     "pay": "",
-    "deadline": "~ 01/29(금)",
-    "tags": "기구설계 , 기계설계 , 장비설계 , 자동화설계 , 제품설계 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55960291",
+    "deadline": "~ 01/10(일)",
+    "tags": "R&D , 자동차부품",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819764",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55960291",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819764",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중견기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "sr55920100",
+    "site": "사람인",
+    "title": "기구설계/판금설계 사원채용",
+    "company": "(주)바맥스",
+    "group": "",
+    "location": "경기 평택시",
+    "career": "신입·경력",
+    "edu": "초대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/23(토)",
+    "tags": "기구설계 , 기계설계 , 설계엔지니어 , 장비설계 , 부품설계 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55920100",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55920100",
         "site": "사람인"
       }
     ],
     "kind": "중소기업",
     "duty": [
-      "자동화장비 및 시스템 설계",
-      "기구 및 지그 설계",
-      "기술 요구사항 분석",
-      "프로젝트 일정 관리",
-      "설계 검토 및 수정",
-      "문서화 작업 수행",
-      "연구소 내 시스템설계 및 지그설계팀 부서 소속으로 함께할 예정이에요."
+      "자격요건 및 우대사항",
+      "인원",
+      "기구설계/ 판금설계",
+      "ㆍ기구설계 (CAD,CAM)",
+      "ㆍ판금설계 (CAD,CAM)"
     ],
     "req": [
-      "신입 / 경력 3년 이상",
-      "대학졸업(2,3년)이상",
-      "사용툴 솔리드웍스, 솔리드엣지 중급 이상 사용 가능자"
+      "ㆍAUTO-CAD 사용 가능 (필수)",
+      "ㆍSOLID WORKS 사용 (우대)"
     ],
     "pref": [
-      "전공: 공학계열",
-      "보유역량: 해당직무 근무경험, 3D SOLID WORKS 가능자",
-      "자격증: 기계설계산업기사"
+      "ㆍ동종 업무 유 경험자 우대",
+      "ㆍ남성의 경우 군필자 우대",
+      "0명"
+    ],
+    "cond": [
+      "01",
+      "근무형태",
+      "02",
+      "근무지",
+      "03",
+      "근무요일/시간",
+      "04",
+      "급여",
+      "정규직",
+      "경기 평택시 청북읍 오금길",
+      "14-41 (주)바맥스",
+      "주 5일 (월~금) /",
+      "08:30~17:30",
+      "면접 후 결정"
+    ]
+  },
+  {
+    "id": "sr55828691",
+    "site": "사람인",
+    "title": "[신입/경력] 기구설계 모집",
+    "company": "유정시스템(주)",
+    "group": "",
+    "location": "경기 화성시",
+    "career": "경력무관",
+    "edu": "초대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 02/12(금)",
+    "tags": "기구설계 , 반도체",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55828691",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55828691",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "기구 설계 및 개발"
+    ],
+    "req": [
+      "경력 : 무관(신입도 지원 가능)",
+      "AUTOCADS, SOLIDWORKS 가능자",
+      "경력 무관 (신입 지원 가능)",
+      "대학졸업(2,3년)이상"
+    ],
+    "pref": [
+      "자동화 장비 개발 경험자",
+      "공학계역 전공자",
+      "운전 가능자"
+    ],
+    "cond": [
+      "고용형태 : 정규직",
+      "급여 : 면접 후 결정",
+      "근무지 : 경기 화성시 병점동 538",
+      "근무일수/시간 :"
+    ]
+  },
+  {
+    "id": "sr55584044",
+    "site": "사람인",
+    "title": "[아이스트로] 연구소 기구설계 기간제 채용",
+    "company": "(주)아이스트로",
+    "group": "",
+    "location": "인천 검단구",
+    "career": "경력무관",
+    "edu": "대졸↑",
+    "type": "기간제·계약직",
+    "pay": "",
+    "deadline": "~ 01/15(금)",
+    "tags": "기구설계 , 기계설계 , R&D , 솔리드웍스 , 기계설비",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55584044",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55584044",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "제빙기 기구설계",
+      "아이스크림기 기구설계",
+      "슬러시 기구설계",
+      "설계 부품의 검증, 승인"
+    ],
+    "req": [
+      "경력 무관 (신입 지원 가능)",
+      "대학교졸업(4년)이상 (기계공학(냉동공학))",
+      "기계공학 또는 기계설계 관련 학과 전공자",
+      "기간제: 경력 무관, 신입 지원 가능",
+      "3D CAD 프로그램 사용 가능자",
+      "(SolidWorks, Creo, Inventor, CATIA 등)",
+      "2D CAD(AutoCAD) 활용 가능자"
+    ],
+    "pref": [
+      "경력 우대",
+      "냉동·공조, 가전제품 설계 경험자",
+      "Sheet Metal(판금) 설계 경험자",
+      "양산제품 개발 ,품질개선 및 금형 검토 경험자"
+    ],
+    "cond": [
+      "계약직 12개월(기간제)",
+      "근무지 : 인천 검단구 검단로54번길 7 (주)아이스트로",
+      "근무요일/시간 : 주 5일(월~금) 08:00~17:00"
+    ]
+  },
+  {
+    "id": "sr55913260",
+    "site": "사람인",
+    "title": "[가전제조업체] 연구소(기구설계, 전자회로설계) 신규 인력 채용",
+    "company": "(주)비.엘.아이",
+    "group": "",
+    "location": "경기 파주시",
+    "career": "경력무관",
+    "edu": "초대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/22(금)",
+    "tags": "기구설계 , 회로설계 , 펌웨어 , 가전제품",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55913260",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55913260",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "[기구설계]",
+      "정수기·공기청정기 제품 기구 설계 (외관, 내부 구조, 사출 부품)",
+      "3D 모델링 및 2D 도면 작성·관리",
+      "목업·시제품 제작 및 검증",
+      "금형·부품 협력업체 대응",
+      "양산 이관 및 설계 변경 대응, BOM 작성",
+      "[전자회로설계]",
+      "정수기·공기청정기 제어보드(PCB) 회로설계 및 Artwork 관리",
+      "부품 선정, 회로 시험·검증",
+      "시제품 평가, 양산 이관 및 양산 불량 분석",
+      "전기안전·EMC 등 인증 시험 대응"
+    ],
+    "req": [
+      "[공통]",
+      "경력 무관 (신입 지원 가능)",
+      "대학졸업(2,3년)이상",
+      "[기구설계]",
+      "기계·기계설계 관련 전공 또는 동등 경력",
+      "3D CAD 활용 가능자 (Creo, SolidWorks, CATIA 등)",
+      "[전자회로설계]",
+      "전기·전자 관련 전공 또는 동등 경력",
+      "회로설계 툴 활용 가능자 (OrCAD, PADS, Altium 등)"
+    ],
+    "pref": [
+      "[기구설계]",
+      "생활가전 기구설계 경력",
+      "사출·금형 이해도 보유",
+      "정수기 유로(수배관) 설계 경험",
+      "[전자회로설계]",
+      "생활가전 제어보드 설계 경력",
+      "MCU 펌웨어 개발 가능자",
+      "KC 인증 대응 경험"
     ],
     "cond": [
       "고용형태 : 정규직 (수습 3개월)",
       "급여 : 면접 후 결정",
-      "근무지 : 경기 수원시 권선구 산업로155번길 280-46 (주)디엠씨",
-      "근무일수/시간 : 주 5일(월~금) 09:00~18:00"
+      "근무지 : 경기 파주시 탄현면 웅지로 76-66",
+      "근무일수/시간 : 주 5일 (월~금) 09:00~18:00"
     ]
   },
   {
-    "id": "sr55920124",
+    "id": "sr55665897",
     "site": "사람인",
-    "title": "[12~1월/신입경력/수원] 기구설계 개발자 채용",
-    "company": "에스디바이오센서(주)",
+    "title": "에이치앤이루자 CVD 기구설계(사원~과장) 담당자 채용",
+    "company": "(주)에이치앤이루자",
     "group": "",
-    "location": "경기 수원시",
+    "location": "충남 아산시",
+    "career": "경력무관",
+    "edu": "대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/24(일)",
+    "tags": "기구설계 , CVD , 디스플레이 , OLED , 디스플레이",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55665897",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55665897",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중견기업",
+    "duty": [
+      "디스플레이 진공장비(CVD) 설계",
+      "Project 관리 및 Trouble Shooting, 관련 부품 개발",
+      "고객사 요구사항 협의 및 설계도면 작성·출도",
+      "3D CAD를 활용한 장비 및 주요 구성품 설계",
+      "제작·조립 과정의 설계 이슈 대응 및 유관부서 협업"
+    ],
+    "req": [
+      "경력 무관 (신입 지원 가능)",
+      "대학교졸업(4년) 이상",
+      "기계공학, 기계설계 관련 학과",
+      "설계 경력 4~12년(대리, 과장급) 우대",
+      "3D CAD 기반 기구설계 및 2D 도면 작성·출도 경험"
+    ],
+    "pref": [
+      "동종업계 경력 우대(디스플레이 공정, 진공 장비 이해)"
+    ],
+    "cond": [
+      "고용형태 : 정규직",
+      "급여 : 면접 후 결정",
+      "근무지 : 충남 아산시 둔포면 아산밸리북로 110(주)이루자",
+      "근무일수/시간 : 주 5일(월~금) 08:30~17:30"
+    ]
+  },
+  {
+    "id": "sr55901857",
+    "site": "사람인",
+    "title": "제닉스로보틱스(주) 기구설계2팀 채용",
+    "company": "제닉스로보틱스(주)",
+    "group": "",
+    "location": "충남 천안시 서북구",
     "career": "신입·경력",
     "edu": "초대졸↑",
     "type": "정규직",
     "pay": "",
-    "deadline": "~ 01/03(일)",
-    "tags": "기구설계 , CAD , 모델링 , 의료기기연구 , 사출금형 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55920124",
+    "deadline": "~ 01/13(수)",
+    "tags": "기구설계 , 3D설계 , 장비설계 , AutoCAD , 자동화설계 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55901857",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55920124",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55901857",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "sr55659378",
+    "site": "사람인",
+    "title": "기구설계 채용",
+    "company": "(주)세기",
+    "group": "",
+    "location": "경기 부천시 오정구",
+    "career": "신입·경력",
+    "edu": "초대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/23(토)",
+    "tags": "기구설계 , 기계설계 , 펌프설계 , 열해석 , 솔리드엣지 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55659378",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55659378",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "1. 기구설계 | 경력 1명 · 신입 1명",
+      "하우징·부품 설계와 배치 검토, 설계도면·기술문서 작성 및 관리",
+      "시제품 제작 지원, 시험을 통한 설계 검증 및 개선 업무",
+      "전자제어 등 유관 담당자와 협업하여 제품 개발 진행",
+      "신입은 설계·도면 작성, 시제품 제작·시험 지원 업무부터 참여합니다."
+    ],
+    "req": [
+      "신입 / 경력 3년 이상",
+      "대학졸업(2,3년)이상"
+    ],
+    "pref": [],
+    "cond": [
+      "고용형태 : 정규직 (수습 3개월)",
+      "급여 : 면접 후 결정",
+      "근무지 : 경기 부천시 오정구 오정로39번길 24-17(삼정동)",
+      "근무일수/시간 : 주 5일 (월~금)"
+    ]
+  },
+  {
+    "id": "sr55632319",
+    "site": "사람인",
+    "title": "(주)제이스로보틱스 기구설계(신입/경력) 채용",
+    "company": "(주)제이스로보틱스",
+    "group": "",
+    "location": "충남 아산시",
+    "career": "경력무관",
+    "edu": "초대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "채용시",
+    "tags": "기구설계 , 기계설계 , 3D설계 , 설계엔지니어 , 장비설계 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55632319",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55632319",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중견기업",
+    "duty": [],
+    "req": [
+      "ㆍ2년제 전문대학 졸업 이상",
+      "ㆍ기계학과, 설계학과, 메카트로닉스학과 졸업자",
+      "ㆍ경력자의 경우 동종경력 3년 이상"
+    ],
+    "pref": [
+      "ㆍ3D (Inventor), 2D (AutoCAD) 사용가능자",
+      "ㆍ2차전지, AMR, AGV 설비 설계 유경험자 우대",
+      "ㆍ설비 이상점을 예측하는 설비 지능화 & 품질 모니터링 기술 개발 가능자 우대",
+      "ㆍ인근거주자 또는 차량소지자",
+      "아산"
+    ],
+    "cond": [
+      "ㆍ고용형태 : 정규직 (수습기간 2~3개월)",
+      "ㆍ근무형태 : 주 5일 근무 (근무시간 : 08:00~17:00 [휴게시간 1시간 포함])",
+      "ㆍ임금수준 : 회사내규에따름",
+      "ㆍ근무지 : [본사] 충청남도 아산시 음봉면 산동로 433-15 제이스로보틱스 아산사업장",
+      "복리후생",
+      "근무환경",
+      "ㆍ4대 보험, 퇴직연금 가입",
+      "ㆍ자율복장 근무",
+      "ㆍ사원증 지급",
+      "ㆍ입사자 웰컴키트 제공",
+      "ㆍ중식·석식 제공",
+      "ㆍ사내 카페테리아·체육시설·수면실",
+      "ㆍ유연근무(시차출퇴근, 탄력근무)",
+      "ㆍ기숙사 운영 보상제도"
+    ]
+  },
+  {
+    "id": "sr55796987",
+    "site": "사람인",
+    "title": "[개발팀] 기구설계 엔지니어 채용공고",
+    "company": "(주)메가센",
+    "group": "",
+    "location": "충남 천안시 동남구",
+    "career": "신입·경력",
+    "edu": "학력무관",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/08(금)",
+    "tags": "기구설계 , 제품설계 , 디스플레이 , 반도체 , 반도체 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55796987",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55796987",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중견기업",
+    "duty": [
+      "반도체 제조 및 검사장비의 기구설계",
+      "3D CAD를 활용한 설계 및 도면화",
+      "장비 개발을 위한 구조 해석 및 최적화",
+      "인벤터 활용자",
+      "개발팀 부서 소속, 면접 후 결정 직급으로 함께할 예정이에요."
+    ],
+    "req": [
+      "경력 3년 이상 ~ 15년 이하",
+      "학력무관"
+    ],
+    "pref": [
+      "전공: 기계/자동차/조선공학, 반도체공학",
+      "보유역량: 해당직무 근무경험"
+    ],
+    "cond": [
+      "고용 형태 : 정규직 (수습 3개월)",
+      "급여 : 면접 후 결정",
+      "근무지 : 충남 천안시 동남구 풍세산단로 7",
+      "근무요일/시간 : 주 5일(월~금) 08:30~17:30"
+    ]
+  },
+  {
+    "id": "sr55847804",
+    "site": "사람인",
+    "title": "[코스닥 상장사]나래나노텍 기구설계 채용",
+    "company": "(주)나래나노텍",
+    "group": "",
+    "location": "경기 용인시 처인구",
+    "career": "신입·경력",
+    "edu": "초대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/14(목)",
+    "tags": "기구설계 , 기계설계 , 3D설계 , 설계엔지니어 , 장비설계 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55847804",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55847804",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "1. 디스플레이·반도체·공정 자동화 설비 기구 설계 (Coater, VCD/HVCD, 열처리/Wet 설비 등)",
+      "2. 기구 파트 상세 설계, BOM 구성 및 제작/조립 사양 검토",
+      "3. 양산 라인 셋업 및 개선 기술 지원"
+    ],
+    "req": [
+      "신입 / 경력 3년 이상 ~ 10년 이하",
+      "대학졸업(2,3년)이상",
+      "1. 3D, 2D 설계 Tool 활용 가능자",
+      "Creo, Solid Works, Solid Edge, NX UG, Auto CAD 등",
+      "2. FPD/반도체 공정장비 설계 유경험자"
+    ],
+    "pref": [
+      "1. Creo(Pro/E), AutoCAD 활용 가능자",
+      "2. 구조해석(CAE) 수행 경험자",
+      "3. PDM / ERP 시스템 사용 경험자",
+      "4. FPD/공정장비 현장 Set-up 및 고객사 대응 유경험자"
+    ],
+    "cond": [
+      "고용형태 : 정규직 (수습 3개월)",
+      "급여 : 면접 후 결정 (업계 상위)",
+      "근무지 : 경기 용인시 처인구 이동읍 백옥대로 250 (주)나래나노텍",
+      "근무요일/시간 : 주 5일(월~금) 08:30~17:30"
+    ]
+  },
+  {
+    "id": "sr55908282",
+    "site": "사람인",
+    "title": "[테스콤] 신입 기구설계 엔지니어 채용",
+    "company": "(주)테스콤",
+    "group": "",
+    "location": "경기 고양시 일산동구",
+    "career": "신입·경력",
+    "edu": "초대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/21(목)",
+    "tags": "기구설계 , 기계설계 , 3D설계 , 2D설계 , 솔리드엣지 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55908282",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55908282",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "무선통신용 장비외 기구설계 및 개발"
+    ],
+    "req": [
+      "2D 및 3D 설계 프로그램 사용 가능자",
+      "필수 제출서류 : 포트폴리오, 성적증명서(편입 전 포함)",
+      "근무지 : 경기 고양시 일산동구 숲속마을2로 57-1",
+      "근무요일/시간 : 주 5일(월~금) 09:00~18:00",
+      "(시차출퇴근 가능- 출근 7시 ~10시까지 1시간 단위)"
+    ],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "sr55798378",
+    "site": "사람인",
+    "title": "[오킨스전자] 반도체 테스트 소켓 기구설계 엔지니어 채용",
+    "company": "(주)오킨스전자",
+    "group": "",
+    "location": "경기 의왕시",
+    "career": "경력무관",
+    "edu": "초대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/08(금)",
+    "tags": "기구설계 , 반도체 , 기구설계",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55798378",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55798378",
         "site": "사람인"
       }
     ],
     "kind": "미확인",
     "duty": [
-      "체외진단 의료기기 및 진단 카트리지 기구 설계",
-      "제품 구조 설계 및 3D 모델링, 2D 도면 작성 및 개정 관리",
-      "사출, 프레스, 고무 부품 등 금형 제작 검토 및 금형 승인 업무",
-      "시제품 제작, 설계 검증 및 문제점 개선",
-      "생산 이관 문서 작성 및 품질 개선, 설계 변경 관리 업무"
+      "해외 고객의 패키지 도면과 시험 조건을 바탕으로 소켓의 설계 사양을 정합니다.",
+      "Creo로 패키지 가이드와 가압 구조를 설계하고 부품도·조립도를 작성합니다.",
+      "시제품에 패키지가 잘 안착하는지, 반복 작동해도 접촉이 안정적인지 평가합니다.",
+      "평가 결과와 고객 의견을 설계에 반영하고, 승인된 도면을 생산 부서에 이관합니다.",
+      "자격요건 및 우대사항"
     ],
     "req": [
-      "[학력 및 경력]",
-      "전문학사 이상",
-      "기계설계, 금형설계 등 관련 전공",
-      "경력 10년 이하",
-      "[필수사항]",
-      "의료기기, 전자제품 등의 기구설계 및 양산 이관 경험자",
-      "2D/3D CAD를 활용한 기구설계 및 도면 작성 가능자",
-      "플라스틱 사출 부품 설계 가능자",
-      "운전면허 보유자 (운전 가능자)",
-      "① 포트폴리오(PPT 발표자료) 필수 첨부",
-      "② 서류 전형 진행 시 별도 사전 과제 진행 (대상자에 한해 개인 메일로 전달 예정)",
-      "해외여행에 결격 사유가 없는자",
-      "당사 취업규칙에 따른 결격사유가 없는자",
-      "군필자 또는 군면제자 (남성 지원자의 경우)"
+      "전문대졸 이상 (졸업예정자 포함)",
+      "신입·경력 모두 지원 가능"
     ],
-    "pref": [],
+    "pref": [
+      "Creo, AutoCAD 활용에 능숙한 분",
+      "구조·기구설계 경력 3년 이상인 분",
+      "해외 출장이 가능한 분",
+      "인원",
+      "2명",
+      "02 근무 조건",
+      "근무지 경기 의왕시 오전공업길 13 벽산선영테크노피아",
+      "근무시간 월~금 08:30~17:30",
+      "고용형태 정규직(수습 3개월)",
+      "직책·직급 팀원 · 직급은 면접 후 결정",
+      "급여 면접 후 결정",
+      "03 복리후생",
+      "▪ 건강과 생활",
+      "연간 건강검진 지원"
+    ],
+    "cond": []
+  },
+  {
+    "id": "sr55836515",
+    "site": "사람인",
+    "title": "세종기술(주) 2차전지 기구설계 신입 및 경력직 모집",
+    "company": "세종기술(주)",
+    "group": "",
+    "location": "충남 아산시",
+    "career": "경력무관",
+    "edu": "학력무관",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "채용시",
+    "tags": "기구설계 , 장비설계 , 제품설계 , 기계",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836515",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836515",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "2차전지 자동화설비의 기구설계",
+      "CAD INVENTOR Vault 등 사용",
+      "설계팀 부서 소속으로 함께할 예정이에요."
+    ],
+    "req": [
+      "경력 무관 (신입 지원 가능)",
+      "학력무관"
+    ],
+    "pref": [
+      "전공: 전기/전자공학, 기계/자동차/조선공학",
+      "보유역량: 인근거주자, 운전가능자, 차량소지자, 해당직무 근무경험, CAD/CAM 능숙자, 설계",
+      "자격증: 전산응용기계제도기능사, 전산응용기계제도기능사2급"
+    ],
     "cond": [
-      "고용형태 : 정규직 (수습 3개월) • 급여 : 면접 후 결정 • 근무지 : 수원"
+      "고용형태 : 정규직 (수습 3개월)",
+      "급여 : 면접 후 결정",
+      "근무지 : 충남 아산시 둔포면 아산밸리동로 7-9",
+      "근무요일/시간 : 주 5일(월~금) 09:00~18:00"
+    ]
+  },
+  {
+    "id": "sr55888646",
+    "site": "사람인",
+    "title": "디스플레이 장비 기구설계 정규직 채용",
+    "company": "(주)에스엔에프",
+    "group": "",
+    "location": "경기 화성시",
+    "career": "신입·경력",
+    "edu": "초대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 02/19(금)",
+    "tags": "기구설계 , 기계설계 , 3D설계 , 자동화설계 , 기타제조업",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55888646",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55888646",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "2D, 3D 기구설계",
+      "제품 개발 및 개선 작업",
+      "기술 문서 작성 및 관리",
+      "프로젝트 일정 조율 및 관리",
+      "팀원 간 협업 및 소통",
+      "디스플레이사업부 부서 소속, 대리/과장/차장 직급으로 함께할 예정이에요."
+    ],
+    "req": [
+      "신입 / 경력 3년 이상 ~ 10년 이하",
+      "대학졸업(2,3년)이상"
+    ],
+    "pref": [
+      "보유역량: 해당직무 근무경험, CAD/CAM 능숙자"
+    ],
+    "cond": [
+      "고용형태 : 정규직",
+      "급여 : 면접 후 결정",
+      "근무지 : 경기 화성시 정남면 정남산단3길 32 에스엔에프",
+      "근무일수/시간 : 주 5일(월~금) 08:30~17:30"
+    ]
+  },
+  {
+    "id": "sr55917234",
+    "site": "사람인",
+    "title": "반도체 및 디스플레이 장비 [기구설계] 신입/경력사원 채용",
+    "company": "양전자시스템",
+    "group": "",
+    "location": "경기 평택시",
+    "career": "신입·경력",
+    "edu": "초대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/22(금)",
+    "tags": "기구설계 , LCD , 디스플레이 , 반도체 , 디스플레이",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55917234",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55917234",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "반도체 및 LCD장비 기구 설계"
+    ],
+    "req": [
+      "신입/경력 3년 이상",
+      "대학졸업(2,3년)이상"
+    ],
+    "pref": [
+      "반도체 LCD 장비 설계 관련자",
+      "동종업계 및 자동화 장비 설계 관련 경력자"
+    ],
+    "cond": [
+      "고용형태 : 정규직 (수습 3개월)",
+      "급여는 수습기간 중에도 100% 지급합니다.",
+      "급여 : 면접 후 결정",
+      "근무지 : 경기 평택시 진위산단로 53-37",
+      "🚀 복리후생",
+      "4대 보험(국민연금, 고용보험, 산재보험, 건강보험)",
+      "휴무, 휴가 : 연차, 정기 휴가(미사용 연차 현금보상)",
+      "보상 제도 : 정기 보너스 외 년말 성과금 지급",
+      "건강관리 지원 : 정기 건강검진 실시",
+      "생활편의 지원 : 기숙사 운영 및 차량유류비, 문화 보조비 지급",
+      "경조사 지원 : 각 경조금, 경조휴가제",
+      "교육 지원 : 외국어 교육 지원"
+    ]
+  },
+  {
+    "id": "sr55855669",
+    "site": "사람인",
+    "title": "(주)큐리오텍 기술연구소 기계설계/기구설계 신입/경력 채용",
+    "company": "(주)큐리오텍",
+    "group": "",
+    "location": "경기 파주시",
+    "career": "경력무관",
+    "edu": "초대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/15(금)",
+    "tags": "기구설계 , 기계설계 , 3D설계 , AutoCAD , CAD 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55855669",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55855669",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "산업용 계측기(로드셀) 설계 및 개발",
+      "CAD, SolidWorks를 활용한 도면 작성 및 수정",
+      "양산 도면 관리",
+      "샘플 TEST",
+      "기술연구소 개발팀 부서 소속, 면접 후 결정 직급으로 함께할 예정이에요."
+    ],
+    "req": [
+      "경력 무관 (신입 지원 가능)",
+      "대학졸업(2,3년)이상, 졸업 예정자 지원가능"
+    ],
+    "pref": [
+      "전공: 공학계열",
+      "보유역량: CAD/CAM 능숙자",
+      "자격증: 전산응용기계제도기능사, 기계설계산업기사"
+    ],
+    "cond": [
+      "고용형태 : 정규직 (수습 3개월)",
+      "급여 : 면접 후 결정",
+      "근무지 : 경기 파주시 광탄면 581-1",
+      "근무일수/시간 : 주 5일(월~금) 09:00~18:00"
     ]
   },
   {
@@ -11036,6 +10735,10 @@ const JOBS = [
     "tags": "기구설계 , 장비설계 , 자동화설계 , 기구설계",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55525258",
     "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55525258",
+        "site": "사람인"
+      },
       {
         "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55525258",
         "site": "사람인"
@@ -11105,133 +10808,6 @@ const JOBS = [
     "cond": []
   },
   {
-    "id": "sr55794740",
-    "site": "사람인",
-    "title": "전기 관련 신입 및 경력자를 모집합니다.(초보가능)",
-    "company": "(주)켐텍",
-    "group": "",
-    "location": "울산 울주군",
-    "career": "경력무관",
-    "edu": "초대졸↑",
-    "type": "계약직",
-    "pay": "3,000 만원",
-    "deadline": "~ 01/08(금)",
-    "tags": "기술연구 , 메뉴개발 , 기계 , 기계설계 , CAD·CAM",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794740",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794740",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794740",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794740",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "반도체 소재 가공 공정에 사용되는 주변기기(장비) 개발",
-      "신제품·장비의 전기 회로 및 제어부 설계 (배선도, 판넬 구성, 부품 선정)",
-      "PLC, 모터·센서 제어 로직 개발 및 시운전",
-      "시제품 제작, 조립, 성능·신뢰성 시험 및 개선",
-      "기구 설계팀과 협업하여 전장부 배치·인터페이스 검토",
-      "설계 도면, 시험 보고서, 기술 문서 작성 및 관리"
-    ],
-    "req": [
-      "학력: 무관",
-      "경력: 신입 지원 가능 (전기 분야 실무 경력 [2]년 이하 포함)",
-      "전기 관련 실무 경험 보유 — 현장 경력, 인턴, 산학 프로젝트, 공모전 등 형태 무관",
-      "전기 도면 판독 및 기본 회로 설계 가능자",
-      "남성의 경우 병역필 또는 면제자",
-      "해외여행에 결격사유가 없는 자"
-    ],
-    "pref": [
-      "전기기사, 전기산업기사, 전기공사(산업)기사 등 관련 자격증 소지자",
-      "PLC(LS, Mitsubishi, Siemens 등) 프로그래밍 경험자",
-      "산업용 장비 제작·시운전 또는 설비 유지보수 경험자",
-      "기계 설계(3D CAD) 기본 이해 보유자",
-      "인근 거주자"
-    ],
-    "cond": []
-  },
-  {
-    "id": "sr55585684",
-    "site": "사람인",
-    "title": "휴머노이드 로봇 액추에이터·드론 전기추진시스템 R&D 및 사업",
-    "company": "이파워트레인코리아",
-    "group": "",
-    "location": "경북 구미시",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직·계약직",
-    "pay": "",
-    "deadline": "~ 01/15(금)",
-    "tags": "로봇엔지니어 , 항공",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55585684",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55585684",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55585684",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "1. 휴머노이드 로봇 액추에이터 개발",
-      "휴머노이드 로봇 관절용 액추에이터 설계 및 개발",
-      "BLDC/PMSM 모터 전자기 설계",
-      "고토크·고출력밀도 모터 설계",
-      "모터·감속기·베어링·센서를 통합한 액추에이터 구조설계",
-      "액추에이터 하우징 및 기계부품 설계",
-      "토크·속도·효율·열특성 최적화",
-      "모터 열유동 및 구조해석",
-      "액추에이터 시제품 제작 및 성능시험",
-      "감속기 및 구동계 인터페이스 설계",
-      "2. 드론·무인항공기 전기추진시스템 개발",
-      "드론 및 UAV용 고출력밀도 전기모터 설계",
-      "전기덕티드팬용 모터 설계",
-      "추진용 BLDC/PMSM 모터 전자기 설계"
-    ],
-    "req": [
-      "경력 무관 (신입 지원 가능)",
-      "학력무관",
-      "전기추진·모터 기본이론 이해하신 분",
-      "R&D 실험 설계 및 검증 가능하신 분",
-      "회로·기구 협업 개발 경험 있으신 분",
-      "시험장비 운용 및 데이터 처리 가능하신 분",
-      "기술문서 작성 및 이슈관리 가능하신 분"
-    ],
-    "pref": [
-      "방산 관련 전장 개발 유경험자 우대함",
-      "BLDC 또는 PMSM 설계 경험자 우대함",
-      "Motor-CAD, Maxwell, JMAG 등 모터해석 경험자 우대함",
-      "SIEMENS NX 사용 가능자 우대함",
-      "SIMCENTER 기반 CAE 경험자 우대함",
-      "FEA 전자기·구조·열해석 경험자 우대함",
-      "휴머노이드 로봇 또는 로봇 액추에이터 개발 경험자 우대함",
-      "드론·UAV·UAM 추진시스템 개발 경험자 우대함",
-      "ESC 및 FOC 제어 경험자 우대함",
-      "PCB 및 임베디드시스템 개발 경험자 우대함",
-      "정부 R&D 과제 수행 경험자 우대함",
-      "회사 기술·사업 환경",
-      "국제품질인증 ISO 9001, ISO 14001, ISO 45001 인증기업임",
-      "방위사업청 항공우주방산 국제 품질인증 AS9100 획득 지원기업 선정 이력"
-    ],
-    "cond": [
-      "고용형태 : 정규직 , 계약직",
-      "급여 : 면접 후 결정",
-      "근무지 : 경북 구미시 공단동 293-4",
-      "근무일수/시간 :"
-    ]
-  },
-  {
     "id": "sr55820103",
     "site": "사람인",
     "title": "[창원/소속전환O/복지최상] 대기업 두산에너빌리티 설계보조채용",
@@ -11280,6 +10856,14 @@ const JOBS = [
     "tags": "기구설계 , 기계설계 , 3D설계 , 장비설계 , AutoCAD 외",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55646662",
     "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55646662",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55646662",
+        "site": "사람인"
+      },
       {
         "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55646662",
         "site": "사람인"
@@ -11365,6 +10949,10 @@ const JOBS = [
       {
         "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55591479",
         "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55591479",
+        "site": "사람인"
       }
     ],
     "kind": "중소기업",
@@ -11430,6 +11018,14 @@ const JOBS = [
     "tags": "자동화설계 , 자동화라인 , 조립 , 도면해독 , 기계",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55901569",
     "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55901569",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55901569",
+        "site": "사람인"
+      },
       {
         "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55901569",
         "site": "사람인"
@@ -11511,6 +11107,10 @@ const JOBS = [
     "tags": "재고관리 , 창고관리 , 출고/출하 , 기계",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869337",
     "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869337",
+        "site": "사람인"
+      },
       {
         "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869337",
         "site": "사람인"
@@ -11625,6 +11225,173 @@ const JOBS = [
     ]
   },
   {
+    "id": "sr55907350",
+    "site": "사람인",
+    "title": "반도체자동화설비 Maintenance 채용",
+    "company": "크린팩토메이션(주)",
+    "group": "",
+    "location": "경기 이천시",
+    "career": "인턴",
+    "edu": "고졸↑",
+    "type": "정규직·인턴직",
+    "pay": "",
+    "deadline": "~ 01/21(목)",
+    "tags": "기계 , A/S기사 , 기계조작원 , 설비OP , 장비제어 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55907350",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55907350",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중견기업",
+    "duty": [
+      "반도체 및 FPD 공정에 설치된 자사 장비가 원활히 작동될 수 있도록",
+      "상시적 모니터링 및 PM(사전점검), Recovery 등의 Maintenance 업무 수행",
+      "근무형태",
+      "고객사 Fab내에 상주하며, 교대근무(4조2교대, 3조2교대) 혹은 오피스 근무로 진행"
+    ],
+    "req": [
+      "학력 : 고졸 또는 초대졸(2,3년)",
+      "직무와 관련된 경력이 있거나, 교육기관 수료자는 우대합니다.",
+      "채용구분 : 신입사원 채용 (경력의 경우, 3년이하)",
+      "해외여행에 결격사유가 없는 자 (남성의 경우, 병역필 또는 면제)"
+    ],
+    "pref": [],
+    "cond": [
+      "고용형태 : 인턴직 3개월(정규직 전환 가능)",
+      "급여 : 면접 후 결정",
+      "근무일수/시간 :"
+    ]
+  },
+  {
+    "id": "sr55744202",
+    "site": "사람인",
+    "title": "㈜우진플라임 부문별 인재채용",
+    "company": "(주)우진플라임",
+    "group": "",
+    "location": "충북 보은군",
+    "career": "신입·경력",
+    "edu": "학력무관",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "오늘마감",
+    "tags": "기계 , 기계설비 , 기계설계 , 게임개발 , 데이터분석가 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55744202",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55744202",
+        "site": "사람인"
+      }
+    ],
+    "kind": "대기업",
+    "duty": [
+      "ㆍ사출성형기 제어보드 회로설계",
+      "ㆍ전원부, 디지털·아날로그 입출력 회로 개발",
+      "ㆍ기존 회로 개선 및 부품 대체 검토",
+      "ㆍPCB 제작, 시제품 시험 및 양산 적용",
+      "ㆍ회로 불량 및 현장 문제 원인 분석",
+      "ㆍ직교로봇 기구설계 및 신규 모델 개발",
+      "ㆍ직교로봇 양산 기술 대응 및 설계 품질 개선",
+      "ㆍ고객 맞춤형 옵션 기구설계 및 제품 개선",
+      "ㆍ로봇 구조 및 구동 메커니즘 설계",
+      "ㆍ사출성형기 해외영업 및 무역 실무",
+      "ㆍ해외 거래처 관리 및 신규 고객 발굴",
+      "ㆍ해외 시장 조사 및 영업전략 수립",
+      "ㆍ수출입 관련 무역업무",
+      "ㆍ해외 고객사 및 파트너사 커뮤니케이션"
+    ],
+    "req": [
+      "ㆍ학력 : 4년제 대졸이상(관련학과 전공)",
+      "ㆍ경력 : 전기기사 2년이상 또는 전기산업기사 4년이상",
+      "ㆍ전기도면 해독 가능자",
+      "ㆍ기타 시설관리업무 가능자",
+      "ㆍ학력 : 4년제 대졸이상(관련학과 전공)",
+      "ㆍ경력 : 산업안전기사 5년이상 또는 산업안전산업기사 7년이상",
+      "ㆍ학력 : 4년제 대졸이상 전기·전자공학 및 관련 전공",
+      "ㆍ경력 : 신입 또는 경력 8년 이하",
+      "ㆍ전기·전자 회로에 대한 기본 지식",
+      "ㆍ회로도 작성 및 해석 능력",
+      "ㆍ전자부품 및 계측기 사용 능력",
+      "ㆍ학력 : 전문학사(2·3년제) 이상(공학계열)",
+      "ㆍ경력 : 신입 또는 경력 5년 이하",
+      "ㆍ산업용 로봇 및 자동화 설비에 대한 기본 이해"
+    ],
+    "pref": [
+      "ㆍ유관업무 경력자",
+      "본사",
+      "(충북 보은)",
+      "[중대재해 전담인력]",
+      "ㆍ중대재해처벌법 및 산업안전보건법 관련 업무",
+      "ㆍ산업안전보건 관리체계 운영 및 실무",
+      "ㆍ안전보건 관련 법령 및 규정 검토·관리",
+      "ㆍ사업장 안전보건 관련 업무 전반",
+      "ㆍ제조업 중대재해처벌법 관련 업무 경험자",
+      "ㆍ제조업 중대재해처벌법 관련 업무 경험자",
+      "ㆍ중대재해처벌법 및 산업안전보건법 실무 경험자",
+      "ㆍ사업장 안전보건관리체계 구축 및 운영 경험자",
+      "부설연구소",
+      "[H/W 설계]"
+    ],
+    "cond": []
+  },
+  {
+    "id": "sr55903993",
+    "site": "사람인",
+    "title": "㈜켐트로닉스 각 부문별 신입/경력직 채용",
+    "company": "(주)켐트로닉스",
+    "group": "",
+    "location": "경기 평택시",
+    "career": "신입·경력",
+    "edu": "고졸↑",
+    "type": "정규직·계약직",
+    "pay": "",
+    "deadline": "~ 01/17(일)",
+    "tags": "전자 , 석유화학 , 화학 , SE(시스템엔지니어) , AI(인공지능) 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55903993",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55903993",
+        "site": "사람인"
+      }
+    ],
+    "kind": "대기업",
+    "duty": [],
+    "req": [
+      "ㆍ경력 : 2년 이상 ~ 7년 이하 (주임~대리급)",
+      "ㆍ학력 : 전문학사 이상",
+      "필요역량",
+      "ㆍ산업안전보건법, 중대재해처벌법에 대한 이해",
+      "ㆍMS office 활용 능력",
+      "ㆍ경력 : 8년 ~ 15년 (과장 ~ 차장급)",
+      "ㆍ학력 : 학사 이상",
+      "필요 역량",
+      "ㆍ해당 직무 수행 경험",
+      "ㆍ보고서 작성 능력",
+      "ㆍ경력 : 8년 이상 ~ 15년 이하(과장~차장급)",
+      "ㆍ학력 : 학사 이상",
+      "ㆍ필요역량",
+      "품질보증 분야 경력 8년 이상 (과장~차장급)"
+    ],
+    "pref": [
+      "ㆍ관련 자격증(위험물, 가스, 보일러, 온실가스,",
+      "에너지 등)",
+      "ㆍ플랜트 오퍼레이션, 엔지니어링 경험(설비, P&ID)",
+      "ㆍ안전진단, 컨설팅 경험",
+      "ㆍISO45001 운영 경험,PSM 대응 경험",
+      "ㆍAI 활용, C, JAVA 등 IT, 개발 경험",
+      "전략기획",
+      "(기획실_전략",
+      "기획팀)",
+      "ㆍ중장기 사업계획 및 성장전략 수립,",
+      "사업 포트폴리오 관리",
+      "ㆍ전사 KPI 수립 및 실적 관리",
+      "ㆍ신사업 기획, 사업성 분석, 업계 동향 분석",
+      "ㆍ전사 업무 프로세스 분석, 개선, 관리"
+    ],
+    "cond": []
+  },
+  {
     "id": "sr55950037",
     "site": "사람인",
     "title": "(주)월덱스 각 부문 신입/경력 공개채용",
@@ -11711,197 +11478,22 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55703990",
+    "id": "sr55504529",
     "site": "사람인",
-    "title": "2026년 4분기 분야별 공개채용",
-    "company": "극동건설(주)",
+    "title": "강림중공업, 강림인슈 신입/경력 채용",
+    "company": "강림중공업(주)",
     "group": "",
-    "location": "전국",
-    "career": "신입·경력",
-    "edu": "초대졸↑",
-    "type": "정규직·계약직",
-    "pay": "",
-    "deadline": "오늘마감",
-    "tags": "건설회사 , 건설현장 , 건축 , 데이터엔지니어 , 백엔드/서버개발 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703990",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703990",
-        "site": "사람인"
-      }
-    ],
-    "kind": "대기업",
-    "duty": [],
-    "req": [
-      "ㆍ원도급 직무 경험 5년 이상",
-      "ㆍ교통시설 시공 20년 또는 교통시설대리인 6년 이상",
-      "ㆍ단지/택지 시공 20년 또는 단지/택지대리인 6년 이상",
-      "ㆍ항만(계류시설) 현장대리인 3년 이상, 시공 6년 이상",
-      "ㆍ고속도로 시공 현장대리인 5년 이상, 시공 7년 이상",
-      "ㆍ토목현장 공무 유경험자",
-      "공무",
-      "대리",
-      "부장",
-      "정규직/",
-      "계약직",
-      "경기,",
-      "군산,",
-      "울산"
-    ],
-    "pref": [
-      "ㆍ토목시공기술사 소지자",
-      "ㆍ종심제 현장대리인 자격자 우대",
-      "ㆍ항만, 기타토목, 교통시설 현장대리인 유경험자",
-      "ㆍ교통시설 시공 20년 또는 교통시설대리인 6년",
-      "현장",
-      "대리인",
-      "차장",
-      "부장",
-      "정규직",
-      "국내현장",
-      "전지역",
-      "[직무내용]",
-      "ㆍ현장대리인",
-      "ㆍ토목시공기술사 소지자"
-    ],
-    "cond": []
-  },
-  {
-    "id": "sr55137080",
-    "site": "사람인",
-    "title": "바이오플러스㈜ 2026년 하반기 각 부문별 채용",
-    "company": "바이오플러스(주)",
-    "group": "",
-    "location": "서울 송파구",
+    "location": "경남 창원시",
     "career": "신입·경력",
     "edu": "학력무관",
     "type": "정규직·계약직",
     "pay": "",
-    "deadline": "오늘마감",
-    "tags": "바이오 , 데이터분석가 , 데이터엔지니어 , 데이터라벨링 , 데이터마이닝 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55137080",
+    "deadline": "~ 01/14(목)",
+    "tags": "기타제조업 , 백엔드/서버개발 , 정보보안 , SE(시스템엔지니어) , 네트워크 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55504529",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55137080",
-        "site": "사람인"
-      }
-    ],
-    "kind": "대기업",
-    "duty": [
-      "ㆍ스킨부스터, 필러, 보톡스, 화장품 등",
-      "핵심 국가 및 거래처 직접 담당,",
-      "대형 독점 계약 체결 및 수익성",
-      "중심의 가격 전략 수립을 통한",
-      "매출 견인",
-      "ㆍ국가별 실행 로드맵 수립, 인허가",
-      "기반의 시장 진입 전략 검토 및",
-      "정교한 매출 Forecast와 KPI 관리",
-      "ㆍ해외영업 조직의 목표 설정 및 성과",
-      "관리 체계 구축, 인력 육성을 통한",
-      "조직 전반의 영업 전문성 및",
-      "실행력 제고",
-      "ㆍ글로벌 학회·전시회 기반의 바이어",
-      "네트워크 확장, 현지 KOL 관리 및"
-    ],
-    "req": [
-      "ㆍ스킨부스터, 필러, 보톡스, 화장품",
-      "등의 해외영업 경력",
-      "ㆍ해외영업은 영어 비즈니스 협상",
-      "가능 수준",
-      "ㆍ에스테틱 제품 글로벌Distributor",
-      "네트워크 보유",
-      "ㆍ해외 출장에 결격 사유가 없는 자",
-      "ㆍ경력과 역량에 상응하는 경쟁력 있는",
-      "보상을 제공",
-      "10년 이상",
-      "ㆍ4년제 대졸",
-      "ㆍ의료기기 해외영업 경력자",
-      "ㆍ제2외국어 가능자",
-      "송파"
-    ],
-    "pref": [
-      "근무지",
-      "에스테틱",
-      "해외영업",
-      "근무지",
-      "생산(DP)",
-      "ㆍ무균공정 충전 및 포장 업무 일체",
-      "ㆍ무균의약품(주사제) 경력 5년 이상",
-      "5년 이상",
-      "ㆍGMP 가이드라인에 대한",
-      "이해도가 높은자",
-      "ㆍ제약 및 의료기기 산업 경력자",
-      "ㆍ바이알(액상/동결건조) 및 PFS",
-      "충전 라인 공정 업무 수행 가능자",
-      "ㆍGMP 관련 문서 작성 가능자"
-    ],
-    "cond": []
-  },
-  {
-    "id": "sr55907350",
-    "site": "사람인",
-    "title": "반도체자동화설비 Maintenance 채용",
-    "company": "크린팩토메이션(주)",
-    "group": "",
-    "location": "경기 이천시",
-    "career": "인턴",
-    "edu": "고졸↑",
-    "type": "정규직·인턴직",
-    "pay": "",
-    "deadline": "~ 01/21(목)",
-    "tags": "기계 , A/S기사 , 기계조작원 , 설비OP , 장비제어 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55907350",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55907350",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중견기업",
-    "duty": [
-      "반도체 및 FPD 공정에 설치된 자사 장비가 원활히 작동될 수 있도록",
-      "상시적 모니터링 및 PM(사전점검), Recovery 등의 Maintenance 업무 수행",
-      "근무형태",
-      "고객사 Fab내에 상주하며, 교대근무(4조2교대, 3조2교대) 혹은 오피스 근무로 진행"
-    ],
-    "req": [
-      "학력 : 고졸 또는 초대졸(2,3년)",
-      "직무와 관련된 경력이 있거나, 교육기관 수료자는 우대합니다.",
-      "채용구분 : 신입사원 채용 (경력의 경우, 3년이하)",
-      "해외여행에 결격사유가 없는 자 (남성의 경우, 병역필 또는 면제)"
-    ],
-    "pref": [],
-    "cond": [
-      "고용형태 : 인턴직 3개월(정규직 전환 가능)",
-      "급여 : 면접 후 결정",
-      "근무일수/시간 :"
-    ]
-  },
-  {
-    "id": "sr55959945",
-    "site": "사람인",
-    "title": "아진산업(주) 안전보건팀 안전관리자 채용 (채용연계형인턴)",
-    "company": "아진산업(주)",
-    "group": "",
-    "location": "경북 경산시",
-    "career": "인턴",
-    "edu": "대졸↑",
-    "type": "정규직·계약직",
-    "pay": "6,200 만원",
-    "deadline": "~ 01/05(화)",
-    "tags": "자동차부품 , 생산관리 , 금형설계 , 생산설계 , 안전보건관리자 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55959945",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55959945",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55959945",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55959945",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55504529",
         "site": "사람인"
       }
     ],
@@ -11909,62 +11501,6 @@ const JOBS = [
     "duty": [],
     "req": [],
     "pref": [],
-    "cond": []
-  },
-  {
-    "id": "sr55903993",
-    "site": "사람인",
-    "title": "㈜켐트로닉스 각 부문별 신입/경력직 채용",
-    "company": "(주)켐트로닉스",
-    "group": "",
-    "location": "경기 평택시",
-    "career": "신입·경력",
-    "edu": "고졸↑",
-    "type": "정규직·계약직",
-    "pay": "",
-    "deadline": "~ 01/17(일)",
-    "tags": "전자 , 석유화학 , 화학 , SE(시스템엔지니어) , AI(인공지능) 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55903993",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55903993",
-        "site": "사람인"
-      }
-    ],
-    "kind": "대기업",
-    "duty": [],
-    "req": [
-      "ㆍ경력 : 2년 이상 ~ 7년 이하 (주임~대리급)",
-      "ㆍ학력 : 전문학사 이상",
-      "필요역량",
-      "ㆍ산업안전보건법, 중대재해처벌법에 대한 이해",
-      "ㆍMS office 활용 능력",
-      "ㆍ경력 : 8년 ~ 15년 (과장 ~ 차장급)",
-      "ㆍ학력 : 학사 이상",
-      "필요 역량",
-      "ㆍ해당 직무 수행 경험",
-      "ㆍ보고서 작성 능력",
-      "ㆍ경력 : 8년 이상 ~ 15년 이하(과장~차장급)",
-      "ㆍ학력 : 학사 이상",
-      "ㆍ필요역량",
-      "품질보증 분야 경력 8년 이상 (과장~차장급)"
-    ],
-    "pref": [
-      "ㆍ관련 자격증(위험물, 가스, 보일러, 온실가스,",
-      "에너지 등)",
-      "ㆍ플랜트 오퍼레이션, 엔지니어링 경험(설비, P&ID)",
-      "ㆍ안전진단, 컨설팅 경험",
-      "ㆍISO45001 운영 경험,PSM 대응 경험",
-      "ㆍAI 활용, C, JAVA 등 IT, 개발 경험",
-      "전략기획",
-      "(기획실_전략",
-      "기획팀)",
-      "ㆍ중장기 사업계획 및 성장전략 수립,",
-      "사업 포트폴리오 관리",
-      "ㆍ전사 KPI 수립 및 실적 관리",
-      "ㆍ신사업 기획, 사업성 분석, 업계 동향 분석",
-      "ㆍ전사 업무 프로세스 분석, 개선, 관리"
-    ],
     "cond": []
   },
   {
@@ -12341,7 +11877,7 @@ const JOBS = [
     "edu": "학력무관",
     "type": "정규직",
     "pay": "2,600 이상 (면접 후 협의)",
-    "deadline": "~ 01/02(토)",
+    "deadline": "내일마감",
     "tags": "건축설계 , AutoCAD , CAD , 토목회사",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55744253",
     "alts": [
@@ -12758,57 +12294,6 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55935199",
-    "site": "사람인",
-    "title": "자동화 설비 시스템(PLC & 설계) 신입 모집 공고(김해)",
-    "company": "(주)재원이엔아이",
-    "group": "",
-    "location": "경남 김해시",
-    "career": "신입",
-    "edu": "고졸↑",
-    "type": "정규직",
-    "pay": "3,600 만원",
-    "deadline": "~ 01/25(월)",
-    "tags": "전장설계 , 자동제어 , 전기제어 , 전기설계 , PLC 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55935199",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55935199",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55935199",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "전기회로 설계(Auto 2D CAD)",
-      "전기제어 설계(PLC & Touch & HMI)",
-      "전기공사 설계(전기덕트 구조설계 및 Interconnection 설계)",
-      "공장자동화 설비 시운전",
-      "문서화 및 기록 관리"
-    ],
-    "req": [
-      "신입",
-      "고등학교졸업이상",
-      "전기공사 및 공사산업기사 이상 우대"
-    ],
-    "pref": [],
-    "cond": [
-      "고용형태 : 정규직 (수습 2개월)",
-      "급여 : 신입 연봉 3,600만원",
-      "(아래의 수당은 연봉에서 제외. 별도 지급)",
-      "경력지원 가능 급여는 협의~",
-      "근무지 : 경남 김해시 월산로 162, 3동 202호 (부곡동)",
-      "🎁 수당",
-      "국내출장 : 일 4만원",
-      "해외출장 : 일 6만원",
-      "주말근무 : 임금일 + 150% 지급",
-      "자격증 수당 : 산업기사이상 급여 외 별도 30만원 지급 (최초 등록자 마감시까지.)"
-    ]
-  },
-  {
     "id": "sr55697517",
     "site": "사람인",
     "title": "(주)디엠씨종합건축사사무소 공개채용",
@@ -12850,45 +12335,6 @@ const JOBS = [
       "급여 : 면접 후 결정",
       "근무지 : 서울 강남구 선릉로76길 25 진범빌딩",
       "근무일수/시간 :"
-    ]
-  },
-  {
-    "id": "sr55858961",
-    "site": "사람인",
-    "title": "사무관리/문서작성/도면편집",
-    "company": "미래기술",
-    "group": "",
-    "location": "대전 유성구",
-    "career": "신입",
-    "edu": "대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "오늘마감",
-    "tags": "문서작성 , 사무보조 , 서류관리 , 인/허가 , 설계·CAD",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55858961",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55858961",
-        "site": "사람인"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [
-      "한글, 엑셀, 파워포인트 등을 활용한 문서편집"
-    ],
-    "req": [
-      "신입",
-      "대학교졸업(4년)이상, 졸업 예정자 지원가능"
-    ],
-    "pref": [
-      "엑셀, 한글 숙련자",
-      "장기근무 가능자"
-    ],
-    "cond": [
-      "고용형태 : 정규직 (수습 3개월)",
-      "급여 : 면접 후 결정",
-      "근무지 : 대전 유성구 도안북로 85-15, 301호",
-      "근무일수/시간 : 주 5일(월~금) 09:00~18:00"
     ]
   },
   {
@@ -13052,49 +12498,6 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55681100",
-    "site": "사람인",
-    "title": "토목안전진단 신입직원 채용공고",
-    "company": "(주)기산엔지니어링",
-    "group": "",
-    "location": "대전 서구",
-    "career": "신입",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "16시마감",
-    "tags": "건축구조설계 , CAD , 토목공학 , 토목기술자 , 토목회사 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55681100",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55681100",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "토목구조, 시설물 안전진단 · CAD"
-    ],
-    "req": [
-      "신입 / 대학졸업(2,3년)이상",
-      "토목기사 자격증 소지자 우대",
-      "토목구조물 안전진단 업무 진행 (안전점검, 안전진단)"
-    ],
-    "pref": [
-      "전공: 건축/토목/도시공학, 공학계열",
-      "보유역량: 해당직무 근무경험",
-      "자격증: 토목기사"
-    ],
-    "cond": [
-      "고용형태 : 정규직",
-      "급여 : 면접 후 결정",
-      "근무지 : 대전 서구 월평로 48 기산엔지니어링 (월평동 914)",
-      "근무요일/시간 : 주 5일(월~금) 09:00~18:00",
-      "연장근로시 근로기준법에 따라 시간외수당 지급",
-      "자유로운 연차사용"
-    ]
-  },
-  {
     "id": "sr55895471",
     "site": "사람인",
     "title": "수자원 설계분야 신입 채용공고",
@@ -13136,7 +12539,7 @@ const JOBS = [
     "edu": "고졸↑",
     "type": "정규직",
     "pay": "",
-    "deadline": "내일마감",
+    "deadline": "오늘마감",
     "tags": "2D설계 , 전기설계 , 설계엔지니어 , 통신설계 , AutoCAD 외",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55734143",
     "alts": [
@@ -13304,45 +12707,6 @@ const JOBS = [
       "고용형태 : 정규직 (수습 6개월)",
       "급여 : 면접 후 결정",
       "근무지 : 충남 천안시 서북구 2공단3로 96-6"
-    ]
-  },
-  {
-    "id": "sr55713898",
-    "site": "사람인",
-    "title": "(주)제이엘구조 2026년 건축 안전진단 신입 모집",
-    "company": "(주)제이엘구조",
-    "group": "",
-    "location": "서울 송파구",
-    "career": "인턴",
-    "edu": "초대졸↑",
-    "type": "정규직·인턴직",
-    "pay": "",
-    "deadline": "오늘마감",
-    "tags": "건축구조설계 , CAD , 건축기사 , 건축설계·CAD",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713898",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713898",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713898",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [
-      "ㆍ건축관련 학과 졸업",
-      "ㆍ건축기사",
-      "ㆍ운전가능자 1명"
-    ],
-    "cond": [
-      "고용형태 ㆍ 정규직 , 인턴직 1개월(정규직 전환 가능)",
-      "급여 ㆍ면접 후 결정",
-      "근무지 ㆍ서울 송파구 송파대로 167, 문정역 테라타워 B동 607호",
-      "근무요일/시간 ㆍ주 5일(월~금) 08:30~17:30"
     ]
   },
   {
@@ -13871,6 +13235,48 @@ const JOBS = [
     ]
   },
   {
+    "id": "sr55808353",
+    "site": "사람인",
+    "title": "[세니온] 전력시스템팀 시스템 QC 엔지니어 신입 정규직 채용",
+    "company": "(주)세니온",
+    "group": "",
+    "location": "인천 검단구",
+    "career": "신입",
+    "edu": "대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "채용시",
+    "tags": "QC , 전기기술",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808353",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808353",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "변전소 자동화 운영시스템 SA 개발 품질검증 및 엔지니어링",
+      "보호계전기·변전소자동화 운영시스템 SA 개발 QC",
+      "전력시스템팀 SA파트 부서 소속, 주임연구원 직급, 팀원 직책으로 함께할 예정이에요."
+    ],
+    "req": [
+      "신입",
+      "대학교졸업(4년)이상, 졸업 예정자 지원가능",
+      "운전면허증 소지자",
+      "4년제 학사 이상"
+    ],
+    "pref": [
+      "관련 학과 전공자 (전기, 전자, 통신), 관련 자격증 보유자"
+    ],
+    "cond": [
+      "고용형태 : 정규직",
+      "급여 : 면접 후 결정",
+      "근무지 : 인천 검단구 검단로114번길 13",
+      "근무일수/시간 : 주 5일 (월~금) 09:00~06:00"
+    ]
+  },
+  {
     "id": "sr55714751",
     "site": "사람인",
     "title": "공조설비(클린룸) 설계 및 현장관리-신입",
@@ -14189,48 +13595,6 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55730482",
-    "site": "사람인",
-    "title": "HIMEC [전기본부] 건축 전기/통신설계 신입 모집",
-    "company": "주식회사 하이멕",
-    "group": "",
-    "location": "서울 영등포구",
-    "career": "신입",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "오늘마감",
-    "tags": "전기설계 , 통신설계 , 건축설계·CAD",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55730482",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55730482",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "건축 전기/통신 설계 업무",
-      "전기 본부 부서 소속, 면접 후 결정 직급으로 함께할 예정이에요."
-    ],
-    "req": [
-      "신입",
-      "관련 분야 대학졸업(2,3년)이상, 졸업 예정자 지원가능"
-    ],
-    "pref": [
-      "전공 : 전기/전자 공학, 공학계열",
-      "보유역량 : 영어 가능자, 일본어 가능자, CAD 및 BIM 가능자",
-      "자격증 : 전기통신분야 자격증 보유자",
-      "기타 : 인근거주자, 해당직무 근무경험"
-    ],
-    "cond": [
-      "고용형태 : 정규직",
-      "급여 : 면접 후 결정",
-      "근무지 : 서울 영등포구 양산로 53, 8층",
-      "근무요일/시간 : 주 5일(월~금) 09:00~18:00"
-    ]
-  },
-  {
     "id": "sr55742609",
     "site": "사람인",
     "title": "토목시설물 안전진단 신입 채용 (부산)",
@@ -14241,7 +13605,7 @@ const JOBS = [
     "edu": "고졸↑",
     "type": "정규직",
     "pay": "",
-    "deadline": "~ 01/02(토)",
+    "deadline": "내일마감",
     "tags": "토목공학 , 토목기술자 , 건설 , 건축설계·CAD",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55742609",
     "alts": [
@@ -14286,6 +13650,10 @@ const JOBS = [
     "tags": "전장설계 , 자동제어 , 전기제어 , 전기설계 , PLC 외",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808872",
     "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808872",
+        "site": "사람인"
+      },
       {
         "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808872",
         "site": "사람인"
@@ -14368,32 +13736,6 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55758509",
-    "site": "사람인",
-    "title": "토목 분야 도로 단지 상하수도 신입사원 모집",
-    "company": "(주)이음엔지니어링종합건축사사무소",
-    "group": "",
-    "location": "서울 양천구",
-    "career": "신입",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "오늘마감",
-    "tags": "토목설계 , 토목공학 , 건설회사",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758509",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758509",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
     "id": "sr55768521",
     "site": "사람인",
     "title": "주식회사 앤트 (설계, 품질, 생산 신입 모집 각 00명)",
@@ -14446,6 +13788,32 @@ const JOBS = [
     ]
   },
   {
+    "id": "sr55758454",
+    "site": "사람인",
+    "title": "드론 기업(드론개발)",
+    "company": "(주)아쎄따",
+    "group": "",
+    "location": "대전 유성구",
+    "career": "신입",
+    "edu": "학력무관",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/03(일)",
+    "tags": "제품설계 , 기타제조업",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758454",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758454",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
     "id": "sr55754934",
     "site": "사람인",
     "title": "드론 전문기업(드론개발)",
@@ -14462,6 +13830,157 @@ const JOBS = [
     "alts": [
       {
         "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55754934",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "sr55582408",
+    "site": "사람인",
+    "title": "[신입] 친환경 건축물 계획/인증 및 교육환경평가",
+    "company": "(주)이지컨설턴트",
+    "group": "",
+    "location": "경기 용인시 기흥구",
+    "career": "신입",
+    "edu": "초대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/15(금)",
+    "tags": "도시설계 , 환경설계 , 조경설계 , 친환경건축 , 환경영향평가 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55582408",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55582408",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "ㆍ 녹색건축인증",
+      "ㆍ 제로에너지건축물인증",
+      "ㆍ 친환경 설계 컨설팅",
+      "ㆍ 각종 건축물 성능 평가등"
+    ],
+    "req": [
+      "ㆍ경력 : 신입",
+      "ㆍ기타 필수 사항"
+    ],
+    "pref": [
+      "ㆍ건축/토목/조경/도시공학",
+      "ㆍ건축설비기사, 건축기사, LEED AP",
+      "ㆍCAD/CAM 능숙자, 해당직무 근무경험, 문서작성 우수자"
+    ],
+    "cond": [
+      "ㆍ 근무형태 : 정규직",
+      "ㆍ 근무일시 : 08:30~17:30",
+      "ㆍ 근무지역 : (16954) 경기 용인시 기흥구 흥덕1로 13 흥덕IT밸리 타워동 1203호(영덕동)"
+    ]
+  },
+  {
+    "id": "sr55912437",
+    "site": "사람인",
+    "title": "자동 제어 판넬 설계제작 (랩뷰, 컨트롤 판넬 제작, Labview)",
+    "company": "(주)켐리시스",
+    "group": "",
+    "location": "경기 안양시 동안구",
+    "career": "신입",
+    "edu": "학력무관",
+    "type": "정규직",
+    "pay": "3,200 만원",
+    "deadline": "~ 01/22(금)",
+    "tags": "전기설계 , 자동제어 , 전기제어 , 장비제어 , 전자제어 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55912437",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55912437",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [
+      "ㆍ경력 : 신입",
+      "업무내용",
+      "ㆍLabview 설계 / 제작",
+      "ㆍ프로그램 자동제어 설계 및 시운전",
+      "ㆍ컨트롤판넬 (Control Panel) 설계 및 제작",
+      "ㆍ컨트롤판넬 결선 작업 외"
+    ],
+    "pref": [
+      "ㆍLabview가능",
+      "ㆍAuto CAD 가능",
+      "ㆍ전기기능사",
+      "(사원급)",
+      "ㆍ기타 필수 사항"
+    ],
+    "cond": [
+      "ㆍ 근무형태 : 정규직(수습기간)- 2개월",
+      "ㆍ 근무일시 : 08:30~17:30",
+      "ㆍ 근무지역 : (14059) 경기 안양시 동안구 흥안대로427번길 16, 101호,1013호,1014호 - 서울 4호선 평촌 에서 1km 이내"
+    ]
+  },
+  {
+    "id": "sr55743874",
+    "site": "사람인",
+    "title": "[2027년]안전진단/구조설계 신입 직원 모집",
+    "company": "㈜한구조엔지니어링",
+    "group": "",
+    "location": "서울 영등포구",
+    "career": "신입",
+    "edu": "대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "내일마감",
+    "tags": "건축기사 , 안전진단 , 안전점검 , 건축",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743874",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743874",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "ㆍ건축물 안전점검/안전진단/구조설계/구조검토"
+    ],
+    "req": [
+      "ㆍ경력 : 신입",
+      "ㆍ기타 필수 사항",
+      "건축공학과 졸업자, 건축기사소유자",
+      "( 건축기사자격증 수당 지급)"
+    ],
+    "pref": [
+      "ㆍ운전가능자, CAD/CAM 능숙자"
+    ],
+    "cond": [
+      "ㆍ 근무형태 : 정규직 (수습3개월)",
+      "탄력출퇴근제 (8:00~17:00,8:30~17:30,9:00~18:00,9:30~18:30) 점심시간 11:45~13:00 (★중식 제공★)",
+      "ㆍ 근무일시 :",
+      "ㆍ 근무지역 : (07217) 서울 영등포구 당산로41길 11 당산 SK V1 center(당산동4가) - 서울 9호선 당산 에서 500m 이내"
+    ]
+  },
+  {
+    "id": "sr55690366",
+    "site": "사람인",
+    "title": "토목(철도)설계 신입사원 모집",
+    "company": "(주)렉스이엔씨",
+    "group": "",
+    "location": "서울 송파구",
+    "career": "신입",
+    "edu": "초대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/26(화)",
+    "tags": "R&D , 건축가 , 토목설계 , 조경설계 , AutoCAD 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55690366",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55690366",
         "site": "사람인"
       }
     ],
@@ -14526,6 +14045,51 @@ const JOBS = [
       "ㆍ무균의약품 제조소 환경, 용수 모니터링"
     ],
     "cond": []
+  },
+  {
+    "id": "sr55970677",
+    "site": "사람인",
+    "title": "태양광 행정파트 채용 공고",
+    "company": "(주)하이브쏠라",
+    "group": "",
+    "location": "강원 원주시",
+    "career": "경력무관",
+    "edu": "학력무관",
+    "type": "정규직·기간제",
+    "pay": "",
+    "deadline": "채용시",
+    "tags": "2D설계 , 전기설계 , 건축설계 , 건축구조설계 , CAD 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55970677",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55970677",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55970677",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "에너지공단 설비확인 제출,보완",
+      "한전 수급계약",
+      "기타 행정 보조",
+      "행정팀 부서 소속, 사원/인턴/수습 직급으로 함께할 예정이에요."
+    ],
+    "req": [
+      "경력 무관 (신입 지원 가능)",
+      "학력무관",
+      "같이 일하게될 파트는 주로 20~30대로 구성되어있고,",
+      "경력자 지원도 환영하지만 열정 가득한 신입 지원자도 환영합니다."
+    ],
+    "pref": [],
+    "cond": [
+      "고용형태 : 정규직 (수습 3개월), 계약직 (정규직 전환 가능, 기간제)",
+      "급여 : 면접 후 결정",
+      "근무지 : 강원 원주시 섬밭들1길 10-6",
+      "근무일수/시간 : 주 5일 (월~금) 09:00~18:00"
+    ]
   },
   {
     "id": "sr55950554",
@@ -14604,51 +14168,6 @@ const JOBS = [
       "급여 : 면접 후 결정",
       "근무지 : 서울 성북구 정릉동 897-34 유펙타워 2층",
       "근무요일/시간 : 주 5일(월~금) 09:00~18:00"
-    ]
-  },
-  {
-    "id": "sr55970677",
-    "site": "사람인",
-    "title": "태양광 행정파트 채용 공고",
-    "company": "(주)하이브쏠라",
-    "group": "",
-    "location": "강원 원주시",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직·기간제",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "2D설계 , 전기설계 , 건축설계 , 건축구조설계 , CAD 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55970677",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55970677",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55970677",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "에너지공단 설비확인 제출,보완",
-      "한전 수급계약",
-      "기타 행정 보조",
-      "행정팀 부서 소속, 사원/인턴/수습 직급으로 함께할 예정이에요."
-    ],
-    "req": [
-      "경력 무관 (신입 지원 가능)",
-      "학력무관",
-      "같이 일하게될 파트는 주로 20~30대로 구성되어있고,",
-      "경력자 지원도 환영하지만 열정 가득한 신입 지원자도 환영합니다."
-    ],
-    "pref": [],
-    "cond": [
-      "고용형태 : 정규직 (수습 3개월), 계약직 (정규직 전환 가능, 기간제)",
-      "급여 : 면접 후 결정",
-      "근무지 : 강원 원주시 섬밭들1길 10-6",
-      "근무일수/시간 : 주 5일 (월~금) 09:00~18:00"
     ]
   },
   {
@@ -14771,6 +14290,60 @@ const JOBS = [
     ]
   },
   {
+    "id": "sr55742190",
+    "site": "사람인",
+    "title": "[신입환영] 네트워크·보안 솔루션 구축 및 운영 엔지니어 채용",
+    "company": "(주)무솔",
+    "group": "",
+    "location": "서울 금천구",
+    "career": "경력무관",
+    "edu": "학력무관",
+    "type": "정규직·계약직",
+    "pay": "",
+    "deadline": "내일마감",
+    "tags": "H/W , 유지보수 , SE(시스템엔지니어) , 기술지원 , 정보보안 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55742190",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55742190",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "기업 고객사 네트워크 및 보안 장비 구축/운영 (L2~L7)",
+      "DRM/NAC , DB접근제어 망연계솔루션 등 보안 솔루션 장비구축",
+      "방화벽(Fortinet, Secui, SonicWall 등) 정책 관리 및 트러블슈팅",
+      "VLAN, Routing, VPN, NAC 등 인프라 구성 및 장애 대응",
+      "신규 프로젝트 설계 및 기술 제안서 작성",
+      "사내 전산/서버/네트워크 환경 유지보수",
+      "개발사업본부 부서 소속, 인턴/수습 직급으로 함께할 예정이에요."
+    ],
+    "req": [
+      "경력 무관 (신입 지원 가능)",
+      "학력무관, 졸업 예정자 지원가능",
+      "네트워크, 정보보안, 전산 관련 전공자 또는 동등한 지식 보유자",
+      "TCP/IP, VLAN, 서브넷 등 기본 네트워크 개념 이해자",
+      "리눅스/윈도우 서버 환경에 대한 기본 이해",
+      "꼼꼼하고 문제 해결에 흥미가 있는 분",
+      "새로운 기술을 배우는 데 적극적인 분"
+    ],
+    "pref": [
+      "소프트캠프 DRM 구축 또는 운영 , 또는 DRM 관련 운영 경험자",
+      "CCNA, 정보처리기사, 네트워크관리사 등 관련 자격증 취득(예정)자",
+      "정보통신공사 수첩 초급,중급 이상자",
+      "보안 솔루션 제품 구축 설치 가능자",
+      "개인 실습 환경(패킷트레이서, 가상머신 등) 경험자",
+      "기술 블로그, 포트폴리오, 학교 프로젝트 경험자",
+      "장기적으로 네트워크/보안 엔지니어로 성장하고 싶은 분"
+    ],
+    "cond": [
+      "고용형태 : 정규직 (수습 3개월), 계약직",
+      "급여 : 면접 후 결정",
+      "근무지 : 서울 금천구 가산동 60-26 가산퍼블릭 A동 8층 830-31호"
+    ]
+  },
+  {
     "id": "sr55902291",
     "site": "사람인",
     "title": "[본사근무]/ 목구조 설계/목구조/CAD/스케치업/3D설계",
@@ -14816,32 +14389,6 @@ const JOBS = [
       "근무지 : 인천 서구 건지로284번길 112(인천가좌역 도보3분거리)",
       "근무요일/시간 : 주 5일(월~금) 08:00~18:00"
     ]
-  },
-  {
-    "id": "sr55670128",
-    "site": "사람인",
-    "title": "한국콘크리트산업(주) 현장 공사/공무 신입사원 모집",
-    "company": "한국콘크리트산업(주)",
-    "group": "",
-    "location": "경기 안양시 동안구",
-    "career": "경력무관",
-    "edu": "초대졸↑",
-    "type": "정규직·계약직",
-    "pay": "",
-    "deadline": "~ 01/24(일)",
-    "tags": "AutoCAD , CAD , 현장관리자 , 공무 , 안전관리자 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55670128",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55670128",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
   },
   {
     "id": "sr55803352",
@@ -15233,32 +14780,6 @@ const JOBS = [
       "임신/출산 지원 자녀교육비",
       "유연근무제"
     ]
-  },
-  {
-    "id": "sr55716063",
-    "site": "사람인",
-    "title": "부엌,수납가구 가구 및 공간설계 부문 신입, 경력사원 모집",
-    "company": "프리모",
-    "group": "",
-    "location": "부산 금정구",
-    "career": "경력무관",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "오늘마감",
-    "tags": "CAD , 가구디자인 , 스케치업 , 홈인테리어 , 인테리어 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55716063",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55716063",
-        "site": "사람인"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
   },
   {
     "id": "sr55908232",
@@ -15697,41 +15218,6 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55807127",
-    "site": "사람인",
-    "title": "[인턴] AI Researcher (Physical AI)",
-    "company": "(주)엔닷라이트",
-    "group": "",
-    "location": "경기 성남시 분당구",
-    "career": "인턴",
-    "edu": "석사↑",
-    "type": "인턴직",
-    "pay": "",
-    "deadline": "오늘마감",
-    "tags": "로봇설계 , 로봇엔지니어 , AI(인공지능) , AI(인공지능) , AIX 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55807127",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55807127",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "분야 1. World Model 및 Robot Foundation Model 연구 및 개발",
-      "분야 2. AI 기반 3D Asset(CAD) 생성 및 물리 시뮬레이션 연구",
-      "분야 3. 로봇 시뮬레이션 및 학습, 검증, 평가 연구"
-    ],
-    "req": [
-      "기계공학 및 컴퓨터, 인공지능(AI) 분야 석사 학위 이상 소지자 (졸업 예정자 포함)",
-      "학회 혹은 저널 1저자 논문 게재 경험"
-    ],
-    "pref": [],
-    "cond": [
-      "고용형태 : 인턴직 6개월(정규직 전환가능) • 급여 : 면접 후 결정 • 근무지 : 경기 성남시 분당구 성남대로331번길 8, 1802호"
-    ]
-  },
-  {
     "id": "sr55731034",
     "site": "사람인",
     "title": "공간디자인 스튜디오 쇼메이커스 기획팀 신입/경력 채용",
@@ -15742,7 +15228,7 @@ const JOBS = [
     "edu": "초대졸↑",
     "type": "정규직",
     "pay": "",
-    "deadline": "내일마감",
+    "deadline": "오늘마감",
     "tags": "기획 , 브랜딩 , 디자인회사 , 설계·CAD , 전시·공간디자인",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55731034",
     "alts": [
@@ -15834,6 +15320,47 @@ const JOBS = [
     ]
   },
   {
+    "id": "sr55780503",
+    "site": "사람인",
+    "title": "Autodesk 제조 솔루션엔지니어",
+    "company": "(주)에쓰씨케이",
+    "group": "",
+    "location": "부산 해운대구",
+    "career": "신입·경력",
+    "edu": "고졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/30(토)",
+    "tags": "2D설계 , CAD , 3D설계 , 기술영업 , 영업지원 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55780503",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55780503",
+        "site": "사람인"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [
+      "자격요건 및 우대사항",
+      "Autodesk",
+      "제조",
+      "솔루션엔지니어",
+      "[고객 기술 제안 및 Pre-Sales]",
+      "ㆍ제조 고객의 설계·개발 프로세스 및",
+      "기술 요구사항 분석",
+      "ㆍAutodesk 제조 솔루션(Inventor, Fusion 등)",
+      "기반 기술 제안",
+      "ㆍ고객 대상 제품 Demo 및 PoC(기술 검증) 수행",
+      "ㆍ영업 부서와 협업하여 기술 제안서 작성 및",
+      "기술 영업 지원",
+      "ㆍ세미나·웨비나 등 기술 발표 및 솔루션 소개",
+      "[기술 지원 및 고객 교육]"
+    ],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
     "id": "sr55852532",
     "site": "사람인",
     "title": "[신입] 골프프렌드 인테리어 공사 관리 담당자 채용",
@@ -15909,62 +15436,6 @@ const JOBS = [
       "근무지 : 울산 울주군 언양읍 반천산업로 13 금강창호기공",
       "근무요일/시간 : 08:30~18:00"
     ]
-  },
-  {
-    "id": "sr55854259",
-    "site": "사람인",
-    "title": "[CAD Operator] 글로벌 우량 기업(삼성역) CAD사무 채용",
-    "company": "(주)핀커스코리아",
-    "group": "",
-    "location": "서울 강남구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "계약직",
-    "pay": "",
-    "deadline": "오늘마감",
-    "tags": "2D설계 , AutoCAD , CAD , 3D설계 , 캐드원 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55854259",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55854259",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "제품 및 시스템의 CAD 도면작업",
-      "영업 담당자와 협력하는 시스템 제안서 관련 업무",
-      "온라인 및 오프라인을 통해 기술 서비스 담당자를 지원",
-      "📋 급여 및 복지",
-      "연봉 : 30,900,000 원",
-      "점심식대 지원 (식권대장/점심무료제공), 명절상품권 지급 (설날 100,000원 / 추석 100,000원)",
-      "6개월 초과 근무시 여름휴가 (유급) 4일 지급 / 연차사용 / 4대보험 / 퇴직금",
-      "📋 근무형태 및 조건",
-      "근무기간 : 1년(우선 1년 계약) + 1년(상호간의 협의에 따른 추가계약) = 총 24개월 (이후 계약만료에 따른 합법적인 실업급여 수급대상자) = 파견계약직",
-      "근무시간 : 08:00 ~ 17:00 ( 주 5 일 _ 월 ~ 금 )",
-      "근무위치 : 서울 강남구 테헤란로 (2 호선 삼성역 100m 이내 )",
-      "제품 및 시스템의 CAD 도면작업",
-      "영업 담당자와 협력하는 시스템 제안서 관련 업무",
-      "온라인 및 오프라인을 통해 기술 서비스 담당자를 지원"
-    ],
-    "req": [
-      "경력 무관 (신입 지원 가능)",
-      "학력무관, 성별무관",
-      "CAD 관련 전공자 또는 CAD 관련 업무 유경험자",
-      "📋 우대사항 ( 아래는 우대사항이며 , 필수는 아님 )",
-      "건축관련 전공자",
-      "건축관련 업무 유경험자",
-      "숙련된 CAD 운영자, 건축지식 보유자",
-      "건축디자인 사무소 또는 인테리어 디자인 사무소에서 1년 이상 근무자",
-      "유관업무 경력자 우대 (인턴, 알바, 계약직, 정규직 모두 포함)",
-      "친절하고 성격이 밝고, 인성이 우수하신 분",
-      "긍정적, 꼼꼼함, 커뮤니케이션에 능하신 분",
-      "리프레시 : 연차, 여름휴가",
-      "조직 문화 : 무제한 연차",
-      "급여제도 : 퇴직금, 4대 보험"
-    ],
-    "pref": [],
-    "cond": []
   },
   {
     "id": "sr55768788",
@@ -16063,34 +15534,72 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55742325",
+    "id": "sr55845403",
     "site": "사람인",
-    "title": "26년 하반기 제품설계 담당자 채용",
-    "company": "주식회사 레보록스",
+    "title": "[에스엔아이티㈜] 데이터센터 자동제어 설계 인원 채용",
+    "company": "에스엔아이티주식회사",
     "group": "",
-    "location": "경기 화성시 만세구",
+    "location": "경기 안양시 동안구",
     "career": "경력무관",
     "edu": "초대졸↑",
     "type": "정규직",
     "pay": "",
-    "deadline": "오늘마감",
-    "tags": "자동화설계 , 플랜트설계 , 반도체설계 , 기계설계 , 공정설계 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55742325",
+    "deadline": "~ 01/14(목)",
+    "tags": "회로설계 , 설계엔지니어 , 자동제어 , 공정엔지니어 , 회로설계 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55845403",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55742325",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55845403",
         "site": "사람인"
       },
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55742325",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55845403",
         "site": "사람인"
       }
     ],
     "kind": "중소기업",
-    "duty": [],
+    "duty": [
+      "[본사 설계 업무]",
+      "데이터센터 자동제어 설계",
+      "건축기계설비 자동제어, 전력자동제어 설계 작업 가능자",
+      "공조·냉열원·환기·위생설비 및 수배전반 등 전력시설에 대한 자동제어 설계 (계통도, I/O 리스트, 통신 인터페이스 설계)",
+      "[현장 SHOP 업무]",
+      "자동제어 SHOP 작성 / 관리",
+      "스킬 및 핵심역량",
+      "보유 스킬 : AutoCAD, 캐드 중급 이상(전공무관), 캐드 관련 교육 및 실무 경험자",
+      "기본 역량 : 운전면허, 컴퓨터활용능력",
+      "핵심 역량 : 성실성, 협동심, 계획성, 적응성, 성장지향성",
+      "필수 자격요건",
+      "학력 : 초대졸 이상 (졸업예정자 가능)",
+      "경력 : 신입·경력",
+      "건축기계설비 자동제어 또는 전력자동제어 관련 설계 경력 보유자"
+    ],
     "req": [],
-    "pref": [],
-    "cond": []
+    "pref": [
+      "자동제어(BAS/BMS) 시스템 및 DDC 또는 PLC 제어 설계 경험",
+      "데이터센터, 반도체, 플랜트, 대형 건축물 설계 경험",
+      "전공 : 기타(공학계열), 전기·전자·컴퓨터공학전공, 자동제어시스템과",
+      "관련 학과 전공자 및 관련 자격증 보유자",
+      "유관업무 경력자 (1년) 및 유관업무 경험자(인턴·알바)",
+      "컴퓨터활용능력 우수자",
+      "차량소지자 및 운전가능자",
+      "지방근무 가능자 / 장기근무 가능자",
+      "BENEFITS & WORK",
+      "복리후생 및 근무·전형 안내",
+      "구내식당 및",
+      "점심식사 제공",
+      "하계 휴가비 20만원 &",
+      "소노호텔앤리조트 콘도 이용"
+    ],
+    "cond": [
+      "정규직(수습 3개월) | 주 5일(09:00~18:00) | 급여 면접 후 결정 | 경기 안양시 동안구 엘에스로91번길 46 엠브이텍빌딩 3층(금정역 인근)",
+      "채용 전형",
+      "서류전형 ➔ 면접전형 ➔ 최종합격 | 온라인 이력서 접수 | 허위사실 발견 시 채용 취소 가능",
+      "lns=\"http://www.w3.org/2000/svg\">",
+      "SNIT",
+      "Systems",
+      "& Networks"
+    ]
   },
   {
     "id": "sr55859601",
@@ -16178,6 +15687,441 @@ const JOBS = [
     ]
   },
   {
+    "id": "sr55493540",
+    "site": "사람인",
+    "title": "코리아엔텍(주) 설계 담당자 채용.",
+    "company": "코리아엔텍(주)",
+    "group": "",
+    "location": "경기 수원시 권선구",
+    "career": "경력무관",
+    "edu": "학력무관",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/04(월)",
+    "tags": "환경플랜트 , 수질환경기사 , 상하수도 , 폐수처리 , 플랜트 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55493540",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55493540",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55493540",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "캐드 활용",
+      "Solidworks를 통한 3D모델링",
+      "부품도 및 조립도 등 제작도면 작성",
+      "장비 제작을 위한 도면 검토 및 수정",
+      "장비 성능 개선을 위한 설계 변경 및 개량",
+      "제작,조립 과정에서 발생하는 설계이슈 대응",
+      "관련 부서와의 기술협업 및 설계자료 관리"
+    ],
+    "req": [
+      "경력 무관(신입지원 가능)",
+      "이공계 전공자",
+      "1종보통 운전면허",
+      "급여",
+      "연봉 : 면접후 결정",
+      "경력 무관 (신입 지원 가능)",
+      "학력무관"
+    ],
+    "pref": [
+      "전공: 공학계열",
+      "보유역량: 인근거주자, 해당직무 근무경험"
+    ],
+    "cond": [
+      "고용형태 : 정규직 (수습 3개월)",
+      "급여 : 면접 후 결정",
+      "근무지 : 경기 수원시 권선구 권선로 308-18 수원종합공구단지 지원상가동 408호",
+      "근무요일/시간 : 주 5일(월~금) 09:00~18:00"
+    ]
+  },
+  {
+    "id": "sr55769240",
+    "site": "사람인",
+    "title": "[경력] 건축구조설계 / 안전진단 사원 모집",
+    "company": "(주)명성구조기술사사무소",
+    "group": "",
+    "location": "대구 남구",
+    "career": "경력무관",
+    "edu": "대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/06(수)",
+    "tags": "내진설계 , 건축설계 , 건축구조설계 , 건축",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55769240",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55769240",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "설계 도면 작성 및 안전진단",
+      "구조설계부, 안전점검 및 진단부 부서 소속, 인턴/수습/사원/주임 직급으로 함께할 예정이에요."
+    ],
+    "req": [
+      "경력 무관 (신입 지원 가능)",
+      "대학교졸업(4년)이상"
+    ],
+    "pref": [
+      "보유역량: 해당직무 근무경험, 문서작성 우수자, CAD/CAM 능숙자",
+      "자격증: 건축산업기사, 건축기사"
+    ],
+    "cond": [
+      "고용형태 : 정규직 (수습 3개월)",
+      "급여 : 면접 후 결정",
+      "근무지 : 대구 남구 효서길 53",
+      "09:00~18:00"
+    ]
+  },
+  {
+    "id": "sr55892217",
+    "site": "사람인",
+    "title": "인테리어디자이너. 신입및경력 채용(정규직, 인턴직)",
+    "company": "(주)베스트서비스",
+    "group": "",
+    "location": "서울 광진구",
+    "career": "인턴",
+    "edu": "학력무관",
+    "type": "정규직·인턴직",
+    "pay": "",
+    "deadline": "~ 01/20(수)",
+    "tags": "인테리어공사 , 인테리어 , 실내건축 , 인테리어 , 건축설계·CAD",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55892217",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55892217",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "공기설정",
+      "디자인",
+      "프로젝트 고객응대"
+    ],
+    "req": [
+      "신입 / 경력 1년 이상 ~ 3년 이하",
+      "학력무관"
+    ],
+    "pref": [],
+    "cond": [
+      "고용형태 : 정규직 (수습 3개월), 인턴직",
+      "급여 : 면접 후 결정",
+      "근무지 : 서울 광진구 강변역로4길 68 리젠트오피스텔 809-1 호",
+      "근무일수/시간 : 주 5일(월~금) 09:00~06:00"
+    ]
+  },
+  {
+    "id": "sr55656633",
+    "site": "사람인",
+    "title": "조경설계 경력무관 채용",
+    "company": "특별한조경",
+    "group": "",
+    "location": "전남광주 동구",
+    "career": "경력무관",
+    "edu": "대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/23(토)",
+    "tags": "조경설계 , 조경",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55656633",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55656633",
+        "site": "사람인"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [
+      "현장조사 및 측량",
+      "기본구상, 기본설계 (Photoshop, SketchUp, D5 Render, PowerPoint)",
+      "실시설계 도서 작성",
+      "조경 포장, 시설물, 식재 등 상세설계 도면 작성 (CAD, LANDY)",
+      "수량산출서 작성 (Excel)",
+      "설계내역서 작성 (EMS7)",
+      "공사시방서 작성 (한글)",
+      "📋 자격요건 (필 수)",
+      "경력 무관 (신입 및 졸업예정자 지원 가능)",
+      "대학교 (4년) 졸업 이상",
+      "전공: 조경학 전공자",
+      "📋 우대사항 (필수아님)",
+      "경험/역량 : 해당직무 인턴, 아르바이트, 실무 경험자, 실제 운전 가능자",
+      "툴 활용 : Photoshop, SketchUp, D5 Render, PowerPoint, CAD, LANDY, Excel, 한글 등 능숙자"
+    ],
+    "req": [],
+    "pref": [],
+    "cond": [
+      "고용형태 : 정규직 (수습 3개월)",
+      "급 여 : 면접 후 결정 (회사 내규에 따름)",
+      "근 무 지 : 전남광주 동구 무등로307번길 20-14",
+      "근무시간 : 주 5일(월~금) 09:00~18:00 (야근없음)",
+      "근무복장 : 세미정장 (평소에는 단정한 비지니스 캐주얼로 근무하며, 외부 미팅 및 현장 방문 시 상황에 맞춰 착용합니다.)"
+    ]
+  },
+  {
+    "id": "sr55583028",
+    "site": "사람인",
+    "title": "이에스에스범해체건축사사무소(주) 건축설계 신입/인턴 채용공고",
+    "company": "이에스에스범해체건축사사무소(주)",
+    "group": "",
+    "location": "경기 광주시",
+    "career": "인턴",
+    "edu": "대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/15(금)",
+    "tags": "2D설계 , 건축가 , 3D설계 , 건축설계·CAD",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55583028",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55583028",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "인턴 (졸업생/졸업예정자 가능)",
+      "0면",
+      "신입 1년차 이상(졸업생가능)",
+      "0명",
+      "경력 2년 이상",
+      "0명",
+      "팀장급 8년 이상",
+      "00명",
+      "임원급",
+      "수주가능자",
+      "외주 처리 프리랜서",
+      "0명",
+      "공통사항",
+      "CAD 일러스트 포토샵 스케치업 등 관련 프로그램"
+    ],
+    "req": [
+      "경력 무관 (신입 지원 가능)",
+      "대학교졸업(4년)이상, 졸업 예정자 지원가능",
+      "건축설계 직무에 관심 있으신 분",
+      "CAD 도면 작성이 가능하신 분",
+      "기본적인 건축 도면 이해 있으신 분",
+      "문서 작성 및 자료 정리 가능하신 분",
+      "원활한 협업과 소통 가능하신 분"
+    ],
+    "pref": [
+      "건축 관련 전공 이수하신 분",
+      "설계 공모 및 과제 경험 있으신 분",
+      "3D 모델링 툴 활용 가능하신 분",
+      "건축 인허가 절차 이해 있으신 분",
+      "꼼꼼한 도면 검토 역량 있으신 분"
+    ],
+    "cond": [
+      "고용형태 : 정규직",
+      "급여 : 면접 후 결정",
+      "근무지 : 경기 광주시 광주대로 218, 3층 301호",
+      "근무요일/시간 :"
+    ]
+  },
+  {
+    "id": "sr55681889",
+    "site": "사람인",
+    "title": "건축구조설계 신입 및 경력사원 채용 공고",
+    "company": "(주)에스원구조기술사사무소",
+    "group": "",
+    "location": "서울 강동구",
+    "career": "경력무관",
+    "edu": "학력무관",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "채용시",
+    "tags": "건축설계 , AutoCAD , 건축",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55681889",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55681889",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "건축 구조계획 및 구조설계를 수행",
+      "구조해석 모델링 및 검토",
+      "구조도면 및 계산서 작성",
+      "관련 기준 검토 및 설계 반영",
+      "구조설계팀 부서 소속, 사원/인턴/수습 직급으로 함께할 예정이에요."
+    ],
+    "req": [
+      "신입 / 경력 (연수 무관)",
+      "학력무관, 졸업 예정자 지원가능",
+      "건축공학과(전공)",
+      "CAD기반 도면 작업"
+    ],
+    "pref": [
+      "구조해석(마이다스) 작업에 능숙하신 분",
+      "CAD 기반 도면 작업 가능하신 분",
+      "구조설계 관련 프로젝트 경험 있으신 분",
+      "건축기사 자격증",
+      "건축구조설계에 미래비전을 가지고 있는 열정적인 분 우대"
+    ],
+    "cond": [
+      "고용형태 : 정규직 (수습 1개월)",
+      "급여 : 면접 후 결정",
+      "근무지 : 서울 강동구 진황도로 14, 104동 1907호",
+      "근무일수/시간 : 주 5일 (월~금) 09:00~18:00"
+    ]
+  },
+  {
+    "id": "sr55781272",
+    "site": "사람인",
+    "title": "(주)더솔라 구조설계분야 신입 모집",
+    "company": "(주)더솔라",
+    "group": "",
+    "location": "경기 용인시 기흥구",
+    "career": "경력무관",
+    "edu": "대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/07(목)",
+    "tags": "건축구조설계 , 건설회사 , 건축",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55781272",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55781272",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "구조 설계 및 검토를 수행합니다",
+      "구조 해석 프로그램을 활용합니다",
+      "설계 문서 작성 및 보고합니다"
+    ],
+    "req": [
+      "경력 무관 (신입 지원 가능)",
+      "대학교졸업(4년)이상, 졸업 예정자 지원가능",
+      "건축공학 관련 학위 소지자",
+      "구조 설계에 대한 기본 이해 보유",
+      "커뮤니케이션 능력이 뛰어납니다",
+      "팀 협업에 능숙합니다"
+    ],
+    "pref": [
+      "구조 설계 프로그램 사용 경험",
+      "건축 관련 인턴 경험 보유자",
+      "창의적 문제 해결 능력 보유자",
+      "CAD 프로그램 활용 능력 보유",
+      "건축기사 자격증 보유 우대",
+      "MS OFFICE, 한글 문서 프로그램 활용 능력 보유"
+    ],
+    "cond": [
+      "고용형태 : 정규직 (수습 2개월)",
+      "급여 : 면접 후 결정",
+      "근무지 : 경기 용인시 기흥구 기흥로 58, 기흥아이씨티밸리 에스케이브이원 B동 19층 1908호",
+      "주 5일 (월~금) 09:00~06:00"
+    ]
+  },
+  {
+    "id": "sr55649026",
+    "site": "사람인",
+    "title": "곽디자인스튜디오 채용 - 주거 인테리어 디자이너 · 시공 현장",
+    "company": "스튜디오곽",
+    "group": "",
+    "location": "서울 강남구",
+    "career": "인턴",
+    "edu": "초대졸↑",
+    "type": "정규직·인턴직",
+    "pay": "",
+    "deadline": "상시채용",
+    "tags": "인테리어 , 인테리어 , 리모델링 , 건축설계·CAD",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55649026",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55649026",
+        "site": "사람인"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [
+      "KWAG DESIGN STUDIO",
+      "WE’RE HIRING",
+      "곽디자인스튜디오는 아파트를 중심으로 주거 공간을 설계하고 시공합니다.",
+      "주거 인테리어 경험이 있고,",
+      "고객의 생활 방식과 취향을 공간에 구체적으로 풀어낼 수 있는 분을 찾습니다.",
+      "️ 모집 분야 (경력)",
+      "인테리어 디자이너 (3년 이상 우대)",
+      "설계, 스타일링, 감각적 제안서 제작",
+      "관련 프로그램",
+      "고객 미팅 자료 준비 및 시공팀과 도면·마감 디테일 협의",
+      "PM / 공간 운영 & 현장 소통 매니징",
+      "인테리어 시공 현장소장 (3년 이상 우대)",
+      "아파트 리모델링 현장 공정 관리 및 협력업체 일정 조율",
+      "관련 프로그램"
+    ],
+    "req": [
+      "경력 3년 이상",
+      "대학졸업(2,3년)이상"
+    ],
+    "pref": [],
+    "cond": [
+      "고용형태 : 정규직 (수습 2개월), 인턴직",
+      "급여 : 면접 후 결정",
+      "근무지 : 서울 강남구 삼성동 118-27, 7층"
+    ]
+  },
+  {
+    "id": "sr55852495",
+    "site": "사람인",
+    "title": "루미노칩 생산부문 MCT 조작원 채용 공고",
+    "company": "루미노칩",
+    "group": "",
+    "location": "경북 칠곡군",
+    "career": "인턴",
+    "edu": "학력무관",
+    "type": "정규직·인턴직",
+    "pay": "4,500 만원",
+    "deadline": "~ 01/15(금)",
+    "tags": "생산 , 반도체 , 기계조작원 , 단순생산직 , 절삭가공 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55852495",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55852495",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "MCT 설비 조작 및 가공을 수행합니다",
+      "치수 측정 및 품질 기준을 확인합니다",
+      "공구 교체 및 설비 일상점검을 수행합니다",
+      "작업 실적 기록 및 현장 정리를 합니다"
+    ],
+    "req": [
+      "경력 무관 (신입 지원 가능)",
+      "학력무관",
+      "MCT 장비 조작 업무 가능하신 분",
+      "기본 측정 가능하신 분",
+      "안전수칙 준수하며 근무 가능하신 분",
+      "교대 또는 야간근무 대응 가능하신 분",
+      "자차 출퇴근 가능하신분",
+      "이제 막 시작하는 회사와 함께 호흡을 맞추며 유연하게 적응하실 수 있는 분",
+      "월화목금 연장근무2시간 / 토요일 특근"
+    ],
+    "pref": [
+      "CNC 가공 및 공구 관리 경험 있으신 분",
+      "품질 검사 및 불량 대응 경험 있으신 분",
+      "마스터캠 가능자 우대",
+      "경력자는 경력에 따라 임금 협의"
+    ],
+    "cond": [
+      "고용형태 : 정규직 (수습 3개월), 인턴직",
+      "급여 : 연봉 4,500만원",
+      "근무지 : 경북 칠곡군 가산면 학하5길 10",
+      "근무일수/시간 :"
+    ]
+  },
+  {
     "id": "sr55794116",
     "site": "사람인",
     "title": "반도체/디스플레이 설비 PLC설계자 모집",
@@ -16219,6 +16163,53 @@ const JOBS = [
       "근무지 : 충남 천안시 서북구 성거읍 석문길 39",
       "근무시간 : 월~목 : 09:00~18:00, 금: 08:30~16:00",
       "근무일수/시간 :"
+    ]
+  },
+  {
+    "id": "sr55935199",
+    "site": "사람인",
+    "title": "자동화 설비 시스템(PLC & 설계) 신입 모집 공고(김해)",
+    "company": "(주)재원이엔아이",
+    "group": "",
+    "location": "경남 김해시",
+    "career": "신입",
+    "edu": "고졸↑",
+    "type": "정규직",
+    "pay": "3,600 만원",
+    "deadline": "~ 01/25(월)",
+    "tags": "전장설계 , 전기설계 , 자동제어 , 전기제어 , 메카트로닉스 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55935199",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55935199",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "전기회로 설계(Auto 2D CAD)",
+      "전기제어 설계(PLC & Touch & HMI)",
+      "전기공사 설계(전기덕트 구조설계 및 Interconnection 설계)",
+      "공장자동화 설비 시운전",
+      "문서화 및 기록 관리"
+    ],
+    "req": [
+      "신입",
+      "고등학교졸업이상",
+      "전기공사 및 공사산업기사 이상 우대"
+    ],
+    "pref": [],
+    "cond": [
+      "고용형태 : 정규직 (수습 2개월)",
+      "급여 : 신입 연봉 3,600만원",
+      "(아래의 수당은 연봉에서 제외. 별도 지급)",
+      "경력지원 가능 급여는 협의~",
+      "근무지 : 경남 김해시 월산로 162, 3동 202호 (부곡동)",
+      "🎁 수당",
+      "국내출장 : 일 4만원",
+      "해외출장 : 일 6만원",
+      "주말근무 : 임금일 + 150% 지급",
+      "자격증 수당 : 산업기사이상 급여 외 별도 30만원 지급 (최초 등록자 마감시까지.)"
     ]
   },
   {
@@ -16461,6 +16452,36 @@ const JOBS = [
     ]
   },
   {
+    "id": "sr55959945",
+    "site": "사람인",
+    "title": "아진산업(주) 안전보건팀 안전관리자 채용 (채용연계형인턴)",
+    "company": "아진산업(주)",
+    "group": "",
+    "location": "경북 경산시",
+    "career": "인턴",
+    "edu": "대졸↑",
+    "type": "정규직·계약직",
+    "pay": "6,200 만원",
+    "deadline": "~ 01/05(화)",
+    "tags": "생산관리 , 금형설계 , 생산설계 , 안전보건관리자 , 프레스금형 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55959945",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55959945",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55959945",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중견기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
     "id": "sr55894442",
     "site": "사람인",
     "title": "2027년 신입사원 채용 (전기공사 기술직)",
@@ -16593,60 +16614,6 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55964109",
-    "site": "사람인",
-    "title": "전장 무선통신 검증 엔지니어",
-    "company": "(주)알텐코리아",
-    "group": "",
-    "location": "서울 강서구",
-    "career": "신입",
-    "edu": "대졸↑",
-    "type": "계약직",
-    "pay": "",
-    "deadline": "~ 01/29(금)",
-    "tags": "QA/테스터 , 자동차",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55964109",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55964109",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55964109",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중견기업",
-    "duty": [
-      "RF 재밍(Jamming) 통신 품질 검증: 신호발생기·RF 증폭기를 활용한 2.44GHz 대역 재밍 신호 인가 환경 구축·운용",
-      "전장 제어기(WGM, CSC) 무선 통신 감도 및 품질 평가 수행",
-      "통신 지표 레퍼런스 및 평가 가이드 수립: Background RSSI, PDR 지표 기반 초기 샘플 레퍼런스 확립",
-      "노이즈 차폐 성능 비교 분석: 차폐 소재·하우징 조립 상태를 변수로 대조군 시험 수행 및 감도 개선 지표 도출",
-      "데이터 분석 자동화 및 보고: 시험 데이터 처리 자동화 및 결과 보고서 작성"
-    ],
-    "req": [
-      "학사 이상 전기전자·전파통신·정보통신공학 등 관련 전공 (신입 가능)",
-      "RF/무선통신 기초 이론 이해 (dB/dBm, 신호대잡음비, 2.4GHz ISM 대역 등)",
-      "신호발생기, 스펙트럼 분석기 등 기본 계측장비 사용 경험 (실험·실습 수준)",
-      "데이터 정리 및 기본 분석 역량 (Excel 필수)",
-      "해외여행 결격사유 없는 자, 남성의 경우 병역필 또는 면제자"
-    ],
-    "pref": [
-      "RF 증폭기, 쉴드룸/챔버 등 RF 시험 환경 운용 경험",
-      "BLE / Wi-Fi(2.4GHz) 통신 프로토콜 및 RSSI, PDR, PER 등 통신 품질 지표 이해",
-      "EMC/EMI, 노이즈 차폐 관련 학습 또는 프로젝트 경험",
-      "Python, MATLAB 등을 활용한 데이터 분석 자동화 경험",
-      "무선설비기사, 전파전자통신기사 등 관련 자격증 보유",
-      "자동차 전장 / 무선통신 관련 연구실·인턴 경험"
-    ],
-    "cond": [
-      "고용형태 : 프로젝트 계약직 (특정 프로젝트 수행)",
-      "계약 기간 : 약 6개월",
-      "본 채용은 특정 프로젝트의 완성을 위해 기간을 정한 계약으로, 프로젝트의 조기 완료 또는 발주처 사정 등에 따른 기간 연장 시 실제 프로젝트 종료일에 맞춰 계약기간이 변동될 수 있습니다.",
-      "근무지 : 서울 마곡( 단, 프로젝트 수행 필요에 따라 관련 사업장 또는 고객사 상주 근무가능)"
-    ]
-  },
-  {
     "id": "sr55768354",
     "site": "사람인",
     "title": "(주)오리온 안산공장 포장재필름 생산 설비직 정규 채용",
@@ -16684,79 +16651,6 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55818832",
-    "site": "사람인",
-    "title": "[LB세미콘] 전기안전관리자 신입 채용",
-    "company": "엘비세미콘(주)",
-    "group": "",
-    "location": "경기 평택시",
-    "career": "신입",
-    "edu": "대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "오늘마감",
-    "tags": "전기제어 , 반도체 , 안전관리자 , 전기기사 , 전기설계 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55818832",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55818832",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55818832",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중견기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": [
-      "고용형태 : 정규직 (수습 3개월)",
-      "근무지 : 경기 평택시 청북읍 청북산단로 138 엘비세미콘",
-      "근무요일/시간 : 주 5일(월~금) 08:30~17:30",
-      "시차출퇴근제 운영 : 07:30 ~ 09:30 / 30분단위 출근"
-    ]
-  },
-  {
-    "id": "sr55902087",
-    "site": "사람인",
-    "title": "26-7차 포스코HY클린메탈 신입사원 공개채용[설비관리(전기)]",
-    "company": "포스코에이치와이클린메탈(주)",
-    "group": "",
-    "location": "전남광주 여수시",
-    "career": "인턴",
-    "edu": "초대졸↑",
-    "type": "인턴직",
-    "pay": "",
-    "deadline": "오늘마감",
-    "tags": "전기기사 , 전기설계 , 건축전기 , 전기설비 , 전기시공 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55902087",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55902087",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55902087",
-        "site": "사람인"
-      }
-    ],
-    "kind": "대기업",
-    "duty": [
-      "전기설비 점검 및 개선",
-      "PLC, DCS, HMI 프로그램 관리",
-      "자재 등록 및 발주, 도면 관리"
-    ],
-    "req": [
-      "전문대학 졸업 이상"
-    ],
-    "pref": [],
-    "cond": [
-      "고용형태 : 인턴직 6개월(정규직 전환가능) • 급여 : 면접 후 결정 • 근무지 : 율촌산단(여수/광양)"
-    ]
-  },
-  {
     "id": "sr55735144",
     "site": "사람인",
     "title": "토목인프라 공무 신입",
@@ -16767,7 +16661,7 @@ const JOBS = [
     "edu": "초대졸↑",
     "type": "정규직",
     "pay": "",
-    "deadline": "내일마감",
+    "deadline": "오늘마감",
     "tags": "공무 , 전기기사 , 토목기술자 , CM(건설사업관리) , 토목설계 외",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55735144",
     "alts": [
@@ -16844,56 +16738,58 @@ const JOBS = [
     "cond": []
   },
   {
-    "id": "sr55471973",
+    "id": "sr55964109",
     "site": "사람인",
-    "title": "2026년 엘에스이(주) 제어그룹 채용",
-    "company": "엘에스이(주)",
+    "title": "전장 무선통신 검증 엔지니어",
+    "company": "(주)알텐코리아",
     "group": "",
-    "location": "경기 용인시 기흥구",
+    "location": "서울 강서구",
     "career": "신입",
     "edu": "대졸↑",
-    "type": "정규직",
+    "type": "계약직",
     "pay": "",
-    "deadline": "오늘마감",
-    "tags": "기술연구 , 회로설계 , 반도체설계 , S/W , 반도체",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55471973",
+    "deadline": "~ 01/29(금)",
+    "tags": "QA/테스터 , 자동차",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55964109",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55471973",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55964109",
+        "site": "사람인"
+      },
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55964109",
         "site": "사람인"
       }
     ],
     "kind": "중견기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "sr55942954",
-    "site": "사람인",
-    "title": "(주)에이엠에스티 Bonding 기술팀 생산직 테크니션 사원 모집",
-    "company": "(주)에이엠에스티",
-    "group": "",
-    "location": "경기 수원시 영통구",
-    "career": "신입",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "3,460 만원",
-    "deadline": "~ 01/10(일)",
-    "tags": "설비OP , 조립 , 생산 , 반도체",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55942954",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55942954",
-        "site": "사람인"
-      }
+    "duty": [
+      "RF 재밍(Jamming) 통신 품질 검증: 신호발생기·RF 증폭기를 활용한 2.44GHz 대역 재밍 신호 인가 환경 구축·운용",
+      "전장 제어기(WGM, CSC) 무선 통신 감도 및 품질 평가 수행",
+      "통신 지표 레퍼런스 및 평가 가이드 수립: Background RSSI, PDR 지표 기반 초기 샘플 레퍼런스 확립",
+      "노이즈 차폐 성능 비교 분석: 차폐 소재·하우징 조립 상태를 변수로 대조군 시험 수행 및 감도 개선 지표 도출",
+      "데이터 분석 자동화 및 보고: 시험 데이터 처리 자동화 및 결과 보고서 작성"
     ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
+    "req": [
+      "학사 이상 전기전자·전파통신·정보통신공학 등 관련 전공 (신입 가능)",
+      "RF/무선통신 기초 이론 이해 (dB/dBm, 신호대잡음비, 2.4GHz ISM 대역 등)",
+      "신호발생기, 스펙트럼 분석기 등 기본 계측장비 사용 경험 (실험·실습 수준)",
+      "데이터 정리 및 기본 분석 역량 (Excel 필수)",
+      "해외여행 결격사유 없는 자, 남성의 경우 병역필 또는 면제자"
+    ],
+    "pref": [
+      "RF 증폭기, 쉴드룸/챔버 등 RF 시험 환경 운용 경험",
+      "BLE / Wi-Fi(2.4GHz) 통신 프로토콜 및 RSSI, PDR, PER 등 통신 품질 지표 이해",
+      "EMC/EMI, 노이즈 차폐 관련 학습 또는 프로젝트 경험",
+      "Python, MATLAB 등을 활용한 데이터 분석 자동화 경험",
+      "무선설비기사, 전파전자통신기사 등 관련 자격증 보유",
+      "자동차 전장 / 무선통신 관련 연구실·인턴 경험"
+    ],
+    "cond": [
+      "고용형태 : 프로젝트 계약직 (특정 프로젝트 수행)",
+      "계약 기간 : 약 6개월",
+      "본 채용은 특정 프로젝트의 완성을 위해 기간을 정한 계약으로, 프로젝트의 조기 완료 또는 발주처 사정 등에 따른 기간 연장 시 실제 프로젝트 종료일에 맞춰 계약기간이 변동될 수 있습니다.",
+      "근무지 : 서울 마곡( 단, 프로젝트 수행 필요에 따라 관련 사업장 또는 고객사 상주 근무가능)"
+    ]
   },
   {
     "id": "sr55878083",
@@ -16999,7 +16895,7 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55732098",
+    "id": "sr55973254",
     "site": "사람인",
     "title": "화장품제조회사 제조팀 신입 직원 채용",
     "company": "(주)케이엔델",
@@ -17009,12 +16905,12 @@ const JOBS = [
     "edu": "초대졸↑",
     "type": null,
     "pay": "",
-    "deadline": "오늘마감",
+    "deadline": "~ 01/30(토)",
     "tags": "전동지게차 , 생산관리 , 공정설계 , 제조가공 , 배합 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732098",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55973254",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732098",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55973254",
         "site": "사람인"
       }
     ],
@@ -17109,68 +17005,6 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55905802",
-    "site": "사람인",
-    "title": "[카본밸류] 공정 데이터 AI 인턴 (Python·머신러닝)",
-    "company": "(주)카본밸류",
-    "group": "",
-    "location": "울산 중구",
-    "career": "인턴",
-    "edu": "대졸↑",
-    "type": "인턴직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "데이터분석가 , 데이터엔지니어 , 데이터시각화 , 머신러닝 , 데이터 사이언티스트 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55905802",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55905802",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55905802",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "도메인 로직 구현: 연구진이 수식·순서도·스프레드시트로 정리한 공정 계산·판단 로직을 Python 함수·클래스로 구현, 입력/출력 스키마 정의 (예: 물질·에너지 수지 계산, 운전 조건별 성능 지표 산출, 운전 규칙 판단 로직 모듈화)",
-      "시계열 데이터 파이프라인(ETL): CSV·DB 형태의 설비 운전 데이터 타임스탬프 정렬, 리샘플링, 결측·이상값 처리, 단위 변환 파이프라인 구축",
-      "가설 검증: \"A 운전 변수가 B 성능 지표에 영향을 준다\"와 같은 연구진 가설을 상관·시차 분석, 회귀 분석 등으로 검증하고 시각화",
-      "ML 라이브러리 적용: 필요 시 scikit-learn·XGBoost 등으로 예측 모델(소프트센서)·이상 감지 모델 구성, 교차검증·오차 지표로 성능 확인",
-      "최적화 로직 구현: 목적함수·제약조건을 SciPy·Optuna 등으로 코드화, 과거 운전 데이터 백테스트로 추천 운전점 타당성 확인",
-      "코드 품질·재현성 관리: 노트북 코드 모듈화, 단위 테스트, Git 버전 관리, 실험 조건·결과 기록",
-      "엔지니어용 도구화: 함수 패키지·Jupyter 템플릿·간단한 화면(Streamlit) 구성 및 사용 문서 작성"
-    ],
-    "req": [
-      "신입",
-      "대학교졸업(4년)이상, 졸업 예정자 지원가능",
-      "학사 학위 소지자(졸업예정자 포함) (컴퓨터공학·소프트웨어·AI·데이터 관련 전공 우대)",
-      "Python 데이터 처리: pandas·NumPy로 데이터를 불러오고 정제·집계·시각화하는 코드를 직접 작성·디버깅해 본 경험",
-      "시계열 데이터 처리 경험: 타임스탬프 정렬, 리샘플링, 결측·이상값 처리, 이동평균·시차 변수 생성 등",
-      "머신러닝 기본기: scikit-learn 등으로 모델을 학습·평가해 본 경험 (학습/검증 분할, 교차검증, 오차 지표 이해)",
-      "Git 기반 코드 관리 및 협업 경험",
-      "문서·수식·순서도로 주어진 요구사항을 코드로 옮기고, 결과를 테스트·데이터로 검증하는 습관 (AI 코딩 도구 활용 포함)"
-    ],
-    "pref": [
-      "센서·제조·에너지 등 산업 시계열 데이터를 다룬 프로젝트 경험 (캡스톤·연구실·공모전 포함)",
-      "XGBoost·LightGBM, PyTorch·TensorFlow, SHAP 등 모델·해석 도구 사용 경험",
-      "SciPy optimize·Optuna·Pyomo 등으로 목적함수·제약조건을 코드로 정의해 본 최적화 경험",
-      "pytest 등 테스트 프레임워크, 패키지 구조 설계, 코드 리팩터링 경험",
-      "SQL·시계열 DB 사용, Streamlit·FastAPI 등으로 데이터 화면을 만들어 본 경험",
-      "Modbus·OPC UA 등 설비 데이터 연동에 대한 이해",
-      "라즈베리파이(Raspberry Pi) 기반 프로젝트 경험: 센서 연동·데이터 수집·엣지 디바이스 구현 등",
-      "수치해석·통계·제어 기초 지식 (공정 지식은 필수 아님, 화학공학 박사 연구진이 지원)"
-    ],
-    "cond": [
-      "고용형태 : 인턴직 6개월(정규직 전환 가능)",
-      "급여 : 면접 후 결정",
-      "근무지 : 울산 중구 종가로 15 울산테크노파크 기술혁신A동 401호",
-      "주 5일(월~금) 09:00~18:00 근무",
-      "입사 예정일: 2027년 1월 말 (협의)"
-    ]
-  },
-  {
     "id": "sr55868471",
     "site": "사람인",
     "title": "영흥화력발전소 계측제어설비 정비 신입사원 모집",
@@ -17258,45 +17092,6 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55960509",
-    "site": "사람인",
-    "title": "맥널티바이오(주) 2027 상반기 제품개발 신입사원 채용",
-    "company": "맥널티바이오(주)",
-    "group": "",
-    "location": "충북 증평군",
-    "career": "신입",
-    "edu": "대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~ 01/15(금)",
-    "tags": "설비OP , 공정엔지니어 , 장비제어 , 제조가공 , 생산자동화 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55960509",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55960509",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [
-      "1. 4년제 대졸이상(식품공학, 생명공학, 영양학 관련 계열)",
-      "2. OA활용능력(MS office) 활용 능력이 원활한분",
-      "3. 유관부서와의 원활한 소통 능력을 갖추신분",
-      "4. 인근거주자 및 자차 출퇴근 가능자"
-    ],
-    "pref": [
-      "1. 식품기사, 위생사, 영양사 등 관련 자격증 소지자",
-      "2. 건강기능식품 공전, 식품등의 표시기준 등 관련 법규에",
-      "대한 기초지식을 보유한 분",
-      "3. HACCP 또는 GMP 공정흐름에 대한 기초 이해가 있으신분",
-      "4. 꼼꼼한 실험 데이터 기록 및 분석 능력을 갖추신분",
-      "1명 충북",
-      "증평군"
-    ],
-    "cond": []
-  },
-  {
     "id": "sr55966041",
     "site": "사람인",
     "title": "PLC 자동제어 신입 배선인원 채용합니다(정규직) 해외출장가능자",
@@ -17348,6 +17143,45 @@ const JOBS = [
       "근무지 : 대구 북구 검단로31길 23",
       "근무일수/시간 : 유연근무제 08:30~08:00"
     ]
+  },
+  {
+    "id": "sr55960509",
+    "site": "사람인",
+    "title": "맥널티바이오(주) 2027 상반기 제품개발 신입사원 채용",
+    "company": "맥널티바이오(주)",
+    "group": "",
+    "location": "충북 증평군",
+    "career": "신입",
+    "edu": "대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/15(금)",
+    "tags": "설비OP , 공정엔지니어 , 장비제어 , 제조가공 , 생산자동화 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55960509",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55960509",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [
+      "1. 4년제 대졸이상(식품공학, 생명공학, 영양학 관련 계열)",
+      "2. OA활용능력(MS office) 활용 능력이 원활한분",
+      "3. 유관부서와의 원활한 소통 능력을 갖추신분",
+      "4. 인근거주자 및 자차 출퇴근 가능자"
+    ],
+    "pref": [
+      "1. 식품기사, 위생사, 영양사 등 관련 자격증 소지자",
+      "2. 건강기능식품 공전, 식품등의 표시기준 등 관련 법규에",
+      "대한 기초지식을 보유한 분",
+      "3. HACCP 또는 GMP 공정흐름에 대한 기초 이해가 있으신분",
+      "4. 꼼꼼한 실험 데이터 기록 및 분석 능력을 갖추신분",
+      "1명 충북",
+      "증평군"
+    ],
+    "cond": []
   },
   {
     "id": "sr55962850",
@@ -17402,53 +17236,6 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55661429",
-    "site": "사람인",
-    "title": "[코스피 상장사] 변압기 해외영업 신입사원 모집",
-    "company": "산일전기(주)",
-    "group": "",
-    "location": "경기 안산시 단원구",
-    "career": "신입",
-    "edu": "대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "해외영업 , 해외영업관리 , 해외영업지원 , 전기설비",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55661429",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55661429",
-        "site": "사람인"
-      },
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55661429",
-        "site": "사람인"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [
-      "ㆍ스페인어(중남미) 회화 가능자",
-      "ㆍ무역 관련 자격증 보유자",
-      "ㆍ (국제무역사, 무역영어 등)",
-      "ㆍ 해외 거주 ·유학 경험자",
-      "ㆍ무역 회사 ·제조업 해외영업 인턴 경험자",
-      "ㆍ해외 전력 ·에너지 시장 관련 지식 보유자",
-      "0명"
-    ],
-    "cond": [
-      "ㆍ고용형태 : 정규직 (수습6개월)",
-      "ㆍ근무요일 : 주 5일",
-      "ㆍ근무시간 : 8시 30분~17시30분",
-      "ㆍ급 여 : 회사내규에 따름 (경력에 따라 면접 후 결정)",
-      "대졸 초임 연봉 4,300만원 (4년제 군필자 기준)",
-      "ㆍ근 무 지",
-      "1공장(본사) : 경기도 안산시 단원구 시화벤처로 481",
-      "2공장 : 경기도 안산시 단원구 번영2로 118"
-    ]
-  },
-  {
     "id": "sr55746497",
     "site": "사람인",
     "title": "반도체장비 설치엔지니어 신입",
@@ -17459,7 +17246,7 @@ const JOBS = [
     "edu": "고졸↑",
     "type": "정규직",
     "pay": "",
-    "deadline": "내일마감",
+    "deadline": "오늘마감",
     "tags": "기술엔지니어 , 기술설계 , 전장설계 , 조립 , 전기기사 외",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55746497",
     "alts": [
@@ -17594,6 +17381,32 @@ const JOBS = [
     ]
   },
   {
+    "id": "sr55942954",
+    "site": "사람인",
+    "title": "(주)에이엠에스티 Bonding 기술팀 생산직 테크니션 사원 모집",
+    "company": "(주)에이엠에스티",
+    "group": "",
+    "location": "경기 수원시 영통구",
+    "career": "신입",
+    "edu": "초대졸↑",
+    "type": "정규직",
+    "pay": "3,460 만원",
+    "deadline": "~ 01/10(일)",
+    "tags": "설비OP , 조립 , 생산 , 반도체",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55942954",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55942954",
+        "site": "사람인"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
     "id": "sr55766565",
     "site": "사람인",
     "title": "소방 방재 설계부서 신입/경력 인원 모집",
@@ -17637,49 +17450,6 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55718397",
-    "site": "사람인",
-    "title": "[PLC 프로그램] 2027년 PLC 프로그래머 사원모집.",
-    "company": "㈜북두엔지니어링",
-    "group": "",
-    "location": "인천 남동구",
-    "career": "신입",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "오늘마감",
-    "tags": "전장설계 , 회로설계 , 자동제어 , 전기제어 , HMI 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55718397",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55718397",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "PLC 프로그램 설계",
-      "회로 분석 및 최적화 작업",
-      "시스템 통합 및 검증 진행",
-      "제어실 부서 소속으로 함께할 예정이에요."
-    ],
-    "req": [
-      "신입",
-      "대학졸업(2,3년)이상, 졸업 예정자 지원가능",
-      "전공: 전기/전자공학"
-    ],
-    "pref": [
-      "보유역량: 인근거주자, 해외근무 가능자, 해당직무 근무경험",
-      "외국어1: TOEIC 700급(점) 이상",
-      "자격증: 전기기사, 전자회로설계산업기사"
-    ],
-    "cond": [
-      "고용형태 : 정규직 (수습 3개월)",
-      "급여 : 면접 후 결정",
-      "근무지 : 인천 남동구 고잔동 686-12(남동공단 117B, 14L"
-    ]
-  },
-  {
     "id": "sr55449313",
     "site": "사람인",
     "title": "정규직 신입사원을 모집합니다",
@@ -17690,7 +17460,7 @@ const JOBS = [
     "edu": "초대졸↑",
     "type": "정규직",
     "pay": "3,400 만원",
-    "deadline": "내일마감",
+    "deadline": "오늘마감",
     "tags": "기계조작원 , 단순생산직 , 전장설계 , 전기설계 , 자동제어 외",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55449313",
     "alts": [
@@ -17721,49 +17491,6 @@ const JOBS = [
       "급여 : 연봉 3,400만원",
       "근무지 : 경남 거창군 일반산업길 300",
       "주 5일(월~금) 08:00~17:00"
-    ]
-  },
-  {
-    "id": "sr55954105",
-    "site": "사람인",
-    "title": "[한비기계(주)] 생산부 (기계 1명 / 전기 1명) 신입사원 모집",
-    "company": "한비기계(주)",
-    "group": "",
-    "location": "경기 안산시 단원구",
-    "career": "신입",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "3,600 만원",
-    "deadline": "~ 01/28(목)",
-    "tags": "기계조작원 , 생산관리 , 용접원 , 제관사 , 기술엔지니어 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55954105",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55954105",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "1. 기계",
-      "기계 제작 및 조립",
-      "고객사 현장 기술대응 및 유지보수",
-      "기타 기계 설비 관련 업무를 담당하며 프로젝트 진행",
-      "2. 전기",
-      "전기 배선 설치 및 배전반 조립",
-      "PLC 및 자동화 설비 제어 관련 업무 지원",
-      "기타 전기 관련 업무를 담당하며 프로젝트 진행"
-    ],
-    "req": [
-      "신입",
-      "대학졸업(2,3년)이상, 졸업 예정자 지원가능"
-    ],
-    "pref": [],
-    "cond": [
-      "고용형태 : 정규직 (수습 3개월)",
-      "급여 : 연봉 3,600만원",
-      "근무지 : 경기 안산시 단원구 정왕천동로 100, 시화공단 4마 101호",
-      "근무일수/시간 :"
     ]
   },
   {
@@ -17886,69 +17613,6 @@ const JOBS = [
       "고용형태 : 정규직 (수습 3개월)",
       "급여 : 면접 후 결정",
       "근무지 : 서울 송파구 충민로 10, S동 8층 18호",
-      "근무일수/시간 :"
-    ]
-  },
-  {
-    "id": "sr55956197",
-    "site": "사람인",
-    "title": "[DAECO] 자동화 설비 영업 신입사원 영입의 건",
-    "company": "(주)대코",
-    "group": "",
-    "location": "경기 시흥시",
-    "career": "신입",
-    "edu": "대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~ 01/28(목)",
-    "tags": "기계설계 , 계장설계 , 장비설계 , 2D설계 , 3D설계 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55956197",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55956197",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "sr55843448",
-    "site": "사람인",
-    "title": "산업용 보일러 파트 신입직원 채용 공고",
-    "company": "(주)탑에너지솔루션",
-    "group": "",
-    "location": "경기 의왕시",
-    "career": "신입",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "상시채용",
-    "tags": "가스설비 , 건조설비 , 공조설비 , 반송설비 , 산업설비 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843448",
-    "alts": [
-      {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843448",
-        "site": "사람인"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [
-      "산업용 보일러에 대한 도면 업무"
-    ],
-    "req": [
-      "신입",
-      "기계공학과, 졸업 예정자 지원가능",
-      "에너지관리기사 또는 공조냉동기사 소지자"
-    ],
-    "pref": [],
-    "cond": [
-      "고용형태 : 정규직 (수습 3개월)",
-      "급여 : 면접 후 결정",
-      "근무지 : 경기 의왕시 광진말로 54 의왕스마트시티 퀀텀 B1029호",
       "근무일수/시간 :"
     ]
   },
@@ -18105,6 +17769,165 @@ const JOBS = [
       "급여 : 월급 330만원",
       "근무지 : 경북 경산시 하양읍 대경로105길 10",
       "근무요일/시간 : 주 5일(월~금) 08:30~17:30"
+    ]
+  },
+  {
+    "id": "sr55858398",
+    "site": "사람인",
+    "title": "[로봇사업부] 기술팀 엔지니어 사원급",
+    "company": "(주)고성엔지니어링",
+    "group": "",
+    "location": "경기 용인시 기흥구",
+    "career": "신입",
+    "edu": "초대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 02/14(일)",
+    "tags": "로봇엔지니어 , PLC",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55858398",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55858398",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "sr55786413",
+    "site": "사람인",
+    "title": "공장자동화 PLC 신입 채용",
+    "company": "(주)비에이치시스템",
+    "group": "",
+    "location": "충남 아산시",
+    "career": "신입",
+    "edu": "초대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/07(목)",
+    "tags": "단순생산직 , 생산관리 , 생산설계 , 자동화설계 , 자동제어 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55786413",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55786413",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "ㆍ2차전지설비제작업체 PLC 공장자동화 업무"
+    ],
+    "req": [
+      "ㆍ경력 : 신입"
+    ],
+    "pref": [
+      "ㆍ공학계열",
+      "ㆍ인근거주자, 해당직무 근무경험"
+    ],
+    "cond": [
+      "ㆍ근무형태 : 정규직",
+      "ㆍ근무일시 : 주 5일(월~금) 09:00~18:00",
+      "ㆍ연봉 : 3,000만원",
+      "ㆍ근무지역 : (31416) 충남 아산시 음봉면 월산로 128-165",
+      "복리후생",
+      "지원금/보험",
+      "각종 경조사 지원,",
+      "단체 상해보험,",
+      "선택적복리후생",
+      "급여제도",
+      "퇴직연금, 성과급, 4대 보험",
+      "선물",
+      "명절선물/귀향비",
+      "교육/생활"
+    ]
+  },
+  {
+    "id": "sr55794760",
+    "site": "사람인",
+    "title": "이레산업(주) 전장 하드웨어 채용(신입)",
+    "company": "이레산업(주)",
+    "group": "",
+    "location": "경남 창원시 의창구",
+    "career": "신입",
+    "edu": "고졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "채용시",
+    "tags": "전기설계 , 전기설비 , 전기",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794760",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794760",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "1. 사내 전장 작업",
+      "2. 현장 전장 및 장비 설치 작업",
+      "3. 해외 출장 장비 설치"
+    ],
+    "req": [
+      "신입",
+      "고등학교졸업이상 (초대졸이상 (졸업예정자 가능))",
+      "전공: 전기/전자공학, 공학계열"
+    ],
+    "pref": [
+      "1. 전기기사",
+      "2. 운전면허(필수)"
+    ],
+    "cond": [
+      "고용형태 : 정규직 (수습 3개월)",
+      "급여 : 면접 후 결정",
+      "근무지 : 경남 창원시 의창구 북면 동전산단북로 21",
+      "주 5일 (월~금) 08:00~17:00"
+    ]
+  },
+  {
+    "id": "sr55901650",
+    "site": "사람인",
+    "title": "(주)한울엔지니어링 기술전기팀 신입사원 채용",
+    "company": "(주)한울엔지니어링",
+    "group": "",
+    "location": "경기 군포시",
+    "career": "신입",
+    "edu": "고졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~ 01/21(목)",
+    "tags": "계장설계 , 전기설계 , 자동제어 , 전기제어 , 전장배선 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55901650",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55901650",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "전장 배선",
+      "전기팀 부서 소속, 사원 직급으로 함께할 예정이에요."
+    ],
+    "req": [
+      "신입",
+      "고등학교졸업이상, 졸업 예정자 지원가능"
+    ],
+    "pref": [
+      "전기/전자공학",
+      "해당직무 근무경험",
+      "1종보통운전면허",
+      "2종보통운전면허",
+      "전기기능사"
+    ],
+    "cond": [
+      "고용형태 : 정규직 (수습 3개월)",
+      "급여 : 면접 후 결정",
+      "근무지 : 경기 군포시 당정동 543번지 군포IT밸리 713호",
+      "근무일수/시간 : 주 5일(월~금) 09:00~18:00"
     ]
   },
   {
@@ -18549,30 +18372,62 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55756207",
+    "id": "sr55905802",
     "site": "사람인",
-    "title": "양구공공하수 소규모 종합시운전 (환경,기계,전기)",
-    "company": "(주)에코이에스",
+    "title": "[카본밸류] 공정 데이터 AI 인턴 (Python·머신러닝)",
+    "company": "(주)카본밸류",
     "group": "",
-    "location": "강원 양구군",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "기간제·계약직",
+    "location": "울산 중구",
+    "career": "인턴",
+    "edu": "대졸↑",
+    "type": "인턴직",
     "pay": "",
-    "deadline": "~ 01/04(월)",
-    "tags": "공조냉동기사 , 기계기사 , 기전기사 , 수질환경기사 , 전기기사 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756207",
+    "deadline": "채용시",
+    "tags": "데이터분석가 , 데이터엔지니어 , 데이터시각화 , 머신러닝 , 데이터 사이언티스트 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55905802",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756207",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55905802",
         "site": "사람인"
       }
     ],
-    "kind": "대기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
+    "kind": "중소기업",
+    "duty": [
+      "도메인 로직 구현: 연구진이 수식·순서도·스프레드시트로 정리한 공정 계산·판단 로직을 Python 함수·클래스로 구현, 입력/출력 스키마 정의 (예: 물질·에너지 수지 계산, 운전 조건별 성능 지표 산출, 운전 규칙 판단 로직 모듈화)",
+      "시계열 데이터 파이프라인(ETL): CSV·DB 형태의 설비 운전 데이터 타임스탬프 정렬, 리샘플링, 결측·이상값 처리, 단위 변환 파이프라인 구축",
+      "가설 검증: \"A 운전 변수가 B 성능 지표에 영향을 준다\"와 같은 연구진 가설을 상관·시차 분석, 회귀 분석 등으로 검증하고 시각화",
+      "ML 라이브러리 적용: 필요 시 scikit-learn·XGBoost 등으로 예측 모델(소프트센서)·이상 감지 모델 구성, 교차검증·오차 지표로 성능 확인",
+      "최적화 로직 구현: 목적함수·제약조건을 SciPy·Optuna 등으로 코드화, 과거 운전 데이터 백테스트로 추천 운전점 타당성 확인",
+      "코드 품질·재현성 관리: 노트북 코드 모듈화, 단위 테스트, Git 버전 관리, 실험 조건·결과 기록",
+      "엔지니어용 도구화: 함수 패키지·Jupyter 템플릿·간단한 화면(Streamlit) 구성 및 사용 문서 작성"
+    ],
+    "req": [
+      "신입",
+      "대학교졸업(4년)이상, 졸업 예정자 지원가능",
+      "학사 학위 소지자(졸업예정자 포함) (컴퓨터공학·소프트웨어·AI·데이터 관련 전공 우대)",
+      "Python 데이터 처리: pandas·NumPy로 데이터를 불러오고 정제·집계·시각화하는 코드를 직접 작성·디버깅해 본 경험",
+      "시계열 데이터 처리 경험: 타임스탬프 정렬, 리샘플링, 결측·이상값 처리, 이동평균·시차 변수 생성 등",
+      "머신러닝 기본기: scikit-learn 등으로 모델을 학습·평가해 본 경험 (학습/검증 분할, 교차검증, 오차 지표 이해)",
+      "Git 기반 코드 관리 및 협업 경험",
+      "문서·수식·순서도로 주어진 요구사항을 코드로 옮기고, 결과를 테스트·데이터로 검증하는 습관 (AI 코딩 도구 활용 포함)"
+    ],
+    "pref": [
+      "센서·제조·에너지 등 산업 시계열 데이터를 다룬 프로젝트 경험 (캡스톤·연구실·공모전 포함)",
+      "XGBoost·LightGBM, PyTorch·TensorFlow, SHAP 등 모델·해석 도구 사용 경험",
+      "SciPy optimize·Optuna·Pyomo 등으로 목적함수·제약조건을 코드로 정의해 본 최적화 경험",
+      "pytest 등 테스트 프레임워크, 패키지 구조 설계, 코드 리팩터링 경험",
+      "SQL·시계열 DB 사용, Streamlit·FastAPI 등으로 데이터 화면을 만들어 본 경험",
+      "Modbus·OPC UA 등 설비 데이터 연동에 대한 이해",
+      "라즈베리파이(Raspberry Pi) 기반 프로젝트 경험: 센서 연동·데이터 수집·엣지 디바이스 구현 등",
+      "수치해석·통계·제어 기초 지식 (공정 지식은 필수 아님, 화학공학 박사 연구진이 지원)"
+    ],
+    "cond": [
+      "고용형태 : 인턴직 6개월(정규직 전환 가능)",
+      "급여 : 면접 후 결정",
+      "근무지 : 울산 중구 종가로 15 울산테크노파크 기술혁신A동 401호",
+      "주 5일(월~금) 09:00~18:00 근무",
+      "입사 예정일: 2027년 1월 말 (협의)"
+    ]
   },
   {
     "id": "sr55820472",
@@ -18660,6 +18515,56 @@ const JOBS = [
       "급여 : 면접 후 결정",
       "근무지 : 경기 안산시 단원구 산단로 325, F동 3층 301호 ~ 303호",
       "근무요일/시간 : 주 5일(월~금) 09:00~18:00"
+    ]
+  },
+  {
+    "id": "sr55969904",
+    "site": "사람인",
+    "title": "(주)이상스마트팩토리에서 전장설계·전장제작 생산 담당을 찾고 있어요",
+    "company": "(주)이상스마트팩토리",
+    "group": "",
+    "location": "충남 천안시 동남구",
+    "career": "인턴",
+    "edu": "학력무관",
+    "type": "정규직·인턴직",
+    "pay": "",
+    "deadline": "~ 01/30(토)",
+    "tags": "전기설계 , 전기제어 , 전기설비 , 전기설계 , 전기공사 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55969904",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55969904",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "전장 도면을 검토하고 설계해요",
+      "제어반·배전반 전장 제작해요",
+      "배선 작업과 결선 품질 관리해요",
+      "시운전 지원하며 문제를 개선해요",
+      "자재·공정 일정 조율해요"
+    ],
+    "req": [
+      "신입 / 경력 (연수 무관)",
+      "학력무관",
+      "전장 설계 또는 제작 경험 있으신 분",
+      "전기 도면 해독 가능하신 분",
+      "배선·결선 작업 가능하신 분",
+      "안전수칙 준수하며 작업하시는 분",
+      "현장 협업과 소통 원활하신 분"
+    ],
+    "pref": [
+      "PLC·인버터 연동 이해 있으신 분",
+      "산업용 제어반 제작 경험 가진 분",
+      "현장 시운전 대응 가능하신 분",
+      "스마트팩토리 설비 관심 있으신 분"
+    ],
+    "cond": [
+      "고용형태 : 정규직 (수습 3개월), 인턴직 3개월(정규직 전환 가능)",
+      "급여 : 면접 후 결정",
+      "근무지 : 충남 천안시 동남구 풍세면 하도1길 55-31",
+      "근무일수/시간 :"
     ]
   },
   {
@@ -18848,43 +18753,167 @@ const JOBS = [
     ]
   },
   {
-    "id": "sr55703058",
+    "id": "sr55775164",
     "site": "사람인",
-    "title": "(주)하늘천 건축설비 설계사 신입 및 경력 모집 / 광주지사",
-    "company": "(주)하늘천",
+    "title": "새빛이엔에스(주) R&D 프로젝트 연구원 모집",
+    "company": "새빛이엔에스 주식회사",
     "group": "",
-    "location": "전남광주 북구",
+    "location": "경기 하남시",
     "career": "경력무관",
-    "edu": "학력무관",
+    "edu": "초대졸↑",
     "type": "정규직",
     "pay": "",
-    "deadline": "오늘마감",
-    "tags": "기계기사 , 전기기사 , 소방설계 , 건축설비 , 소방/방재 외",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703058",
+    "deadline": "~ 01/06(수)",
+    "tags": "로봇엔지니어 , R&D , R&D기획 , 광학설계 , 기술연구 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55775164",
     "alts": [
       {
-        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703058",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55775164",
         "site": "사람인"
       }
     ],
     "kind": "중소기업",
     "duty": [
-      "건축 설비 설계",
-      "세움터 및 인증업무"
+      "로봇 R&D 연구 관련 사업계획보고서 및 각종 대외 제출 문서 작성",
+      "국책과제 관리(IRIS, RCMS) 운영 및 정산/증빙 대응",
+      "과제 운영 문서/산출물 체계 관리",
+      "유관기관(전담기관/주관·공동기관/협력사) 커뮤니케이션 및 자료 대응",
+      "연구개발업무 지원(개발/설계/시험)",
+      "기업부설연구소 부서 소속으로 함께할 예정이에요."
     ],
     "req": [
-      "해당 공종 자격증 소지자 (건축설비기사, 공조냉동기사, 건축기사, 일반기계기사)",
-      "관련학과 졸업자 (기계과,공조냉동,건축설비,그린에너지 등)",
-      "운전가능필수",
-      "📋 우대요건",
-      "타부서 관련 자격증, 공사 및 감리수첩 소지자"
+      "경력 무관 (신입 지원 가능)",
+      "대학졸업(2,3년)이상",
+      "정부/국책 R&D 과제 운영 또는 연구행정업무 경험",
+      "IRIS/RCMS 등 과제관리 시스템 사용 경험",
+      "보고서/공문 등 공식 문서 작성 역량 보유(워드/한글, 파워포인트)",
+      "엑셀 활용 가능(정산표, 집행현황, 증빙대장 등 데이터 정리)",
+      "일정·마감 준수 및 대외 커뮤니케이션 역량 보유"
     ],
-    "pref": [],
+    "pref": [
+      "로봇/모빌리티/철도/제조 분야 R&D 과제 수행 조직 근무 경험",
+      "문서 표준화/템플릿 구축, 산출물 관리체계(버전관리) 구축 경험",
+      "IRIS/RCMS 실사용 경력(과제 등록, 협약, 변경, 실적/정산 등 전주기 경험)",
+      "이공계 우대"
+    ],
     "cond": [
-      "고용형태 : 정규직 (인턴기간 3개월 有)",
+      "고용형태 : 정규직",
       "급여 : 면접 후 결정",
-      "근무지 : 광주 북구 서암대로 315 지오빌딩",
-      "근무일수/시간 :"
+      "근무지 : 경기 하남시 미사강변중앙로 25, 604호",
+      "경기 하남시 미사강변중앙로 25, 604호"
+    ]
+  },
+  {
+    "id": "sr55741176",
+    "site": "사람인",
+    "title": "[CJ푸드빌] 베이커리 생산기능직 채용(정규직/기숙사/신입가능)",
+    "company": "(주)에프앤비네트웍스",
+    "group": "",
+    "location": "충북 음성군",
+    "career": "경력무관",
+    "edu": "학력무관",
+    "type": "정규직",
+    "pay": "11,180 원",
+    "deadline": "내일마감",
+    "tags": "기계조작원 , 단순생산직 , 생산관리 , 설비OP , 생산설계 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55741176",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55741176",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "sr55632222",
+    "site": "사람인",
+    "title": "사무업무 및 sns 홍보(이력서 및 사진 미 첨부 시 검토 제외)",
+    "company": "(주)광창",
+    "group": "",
+    "location": "경기 하남시",
+    "career": "경력무관",
+    "edu": "고졸↑",
+    "type": "정규직",
+    "pay": "216 이상 (면접 후 협의)",
+    "deadline": "~ 01/19(화)",
+    "tags": "계산서발행 , 부가세신고 , 기술영업 , 기계판매 , 거래처관리 외",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55632222",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55632222",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "저희 광창은 산업장비판매회사로 젊은 구성원들이 함께 근무하는 밝고 편안한 분위기입니다.",
+      "직원 간 소통이 자유롭고 서로 협력하는 분위기로, 딱딱하고 경직된 조직문화보다는 편안하고 즐겁게 일할 수 있는 환경을 지향합니다.",
+      "담당 업무는 견적서 작성, 전산 등록, 세금계산서 관리, 재고 정리, 홍보물 관리 등 기본적인 사무 업무가 중심입니다.",
+      "업무 난이도가 높지 않아 신입이나 사무직 경험이 적으신 분들도 충분히 배우면서 적응하실 수 있습니다.",
+      "자세한 급여산정은 면접 후에 결정하겠습니다.",
+      "처음부터 모든 업무를 잘하실 필요는 없습니다. 모르는 부분은 함께 배우고 익히면서 차근차근 업무를 진행하시면 됩니다.",
+      "무엇보다 성실하고 책임감 있게 오래 함께하실 분을 기다리고 있습니다."
+    ],
+    "req": [
+      "경력 무관 (신입 지원 가능)",
+      "고등학교졸업이상",
+      "전공: 회계학, 광고홍보학, 유통/무역학"
+    ],
+    "pref": [
+      "전공: 공학계열",
+      "보유역량: 영어가능자, 중국어 가능자, 컴퓨터활용능력 우수, 인근거주자, 해당직무 근무경험, 문서작성 우수자, 엑셀 고급능력자, 더존/회계 능숙자, 포토샵 능숙자, FLASH 능숙자, MAC/편집 전문가, PPT능력 우수자, 설계 능숙자",
+      "자격증: 1종보통운전면허, 3D CAD"
+    ],
+    "cond": [
+      "고용형태 : 정규직 (수습 3개월)",
+      "급여 : 월급 216만원 ( 자세한 급여산정은 면접 후 결정)",
+      "근무지 : 경기 하남시 하남대로 1037-18, 2층 202호",
+      "근무요일/시간 : 주 5일(월~금) 09:00~18:00"
+    ]
+  },
+  {
+    "id": "sr55591814",
+    "site": "사람인",
+    "title": "건축전기설계 신입 채용",
+    "company": "(주)하이플랜",
+    "group": "",
+    "location": "서울 강남구",
+    "career": "신입",
+    "edu": "초대졸↑",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "상시채용",
+    "tags": "소방/방재 , 전기설비 , 통신공사 , 전기설계",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55591814",
+    "alts": [
+      {
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55591814",
+        "site": "사람인"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [
+      "전기/통신/소방 설계",
+      "설계팀 부서 소속, 사원/인턴/수습 직급으로 함께할 예정이에요."
+    ],
+    "req": [
+      "신입",
+      "대학졸업(2,3년)이상"
+    ],
+    "pref": [
+      "전공: 전기/전자공학",
+      "보유역량: 해당직무 근무경험"
+    ],
+    "cond": [
+      "고용형태 : 정규직",
+      "급여 : 면접 후 결정",
+      "근무지 : 서울 강남구 도곡동 517-9 2층",
+      "근무요일/시간 : 주 5일(월~금) 09:00~18:00"
     ]
   },
   {
@@ -18918,32 +18947,6 @@ const JOBS = [
     "cond": []
   },
   {
-    "id": "jk50608128",
-    "site": "잡코리아",
-    "title": "설계부문(기계설계) 신입/경력직 모집(안산, 청주)",
-    "company": "㈜티케이씨",
-    "group": "",
-    "location": "경기 안산시",
-    "career": "신입·경력",
-    "edu": "",
-    "type": "",
-    "pay": "",
-    "deadline": "",
-    "tags": "기계·기계설비, 기계엔지니어, 설계엔지니어",
-    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50608128",
-    "alts": [
-      {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50608128",
-        "site": "잡코리아"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
     "id": "jk50535352",
     "site": "잡코리아",
     "title": "[경기도 시흥] 2026년 하반기 생산직 신입 및 경력 사원 채용",
@@ -18964,32 +18967,6 @@ const JOBS = [
       }
     ],
     "kind": "대기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "jk50470398",
-    "site": "잡코리아",
-    "title": "연구개발 및 기계설계",
-    "company": "다산기공㈜",
-    "group": "",
-    "location": "전북 완주군",
-    "career": "경력무관",
-    "edu": "",
-    "type": "",
-    "pay": "연봉 3,700~4,500만원",
-    "deadline": "",
-    "tags": "기계·기계설비, 설계엔지니어, R&D·연구원",
-    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50470398",
-    "alts": [
-      {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50470398",
-        "site": "잡코리아"
-      }
-    ],
-    "kind": "중소기업",
     "duty": [],
     "req": [],
     "pref": [],
@@ -19022,26 +18999,52 @@ const JOBS = [
     "cond": []
   },
   {
-    "id": "jk50461214",
+    "id": "jk50608128",
     "site": "잡코리아",
-    "title": "카토너 자동화 기계설계",
-    "company": "㈜제이비엠",
+    "title": "설계부문(기계설계) 신입/경력직 모집(안산, 청주)",
+    "company": "㈜티케이씨",
     "group": "",
-    "location": "경기 파주시",
-    "career": "경력무관",
+    "location": "경기 안산시",
+    "career": "신입·경력",
     "edu": "",
     "type": "",
-    "pay": "연봉 4,000~5,000만원",
+    "pay": "",
     "deadline": "",
-    "tags": "기계·기계설비, 설계엔지니어",
-    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50461214",
+    "tags": "기계·기계설비, 기계엔지니어, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50608128",
     "alts": [
       {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50461214",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50608128",
         "site": "잡코리아"
       }
     ],
     "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50470398",
+    "site": "잡코리아",
+    "title": "연구개발 및 기계설계",
+    "company": "다산기공㈜",
+    "group": "",
+    "location": "전북 완주군",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 3,700~4,500만원",
+    "deadline": "",
+    "tags": "기계·기계설비, 설계엔지니어, R&D·연구원",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50470398",
+    "alts": [
+      {
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50470398",
+        "site": "잡코리아"
+      }
+    ],
+    "kind": "중소기업",
     "duty": [],
     "req": [],
     "pref": [],
@@ -19242,6 +19245,32 @@ const JOBS = [
     "cond": []
   },
   {
+    "id": "jk50584537",
+    "site": "잡코리아",
+    "title": "영업/전기·기계설계/품질관리/조립용접/전기배선설치 채용",
+    "company": "㈜고려호이스트",
+    "group": "",
+    "location": "경기 안산시 외 3",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "기계·기계설비, 제품영업, 해외영업, 영업관리",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50584537",
+    "alts": [
+      {
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50584537",
+        "site": "잡코리아"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
     "id": "jk50550129",
     "site": "잡코리아",
     "title": "큐리오텍 기술연구소 기계설계, 기구설계 팀원 모집",
@@ -19258,32 +19287,6 @@ const JOBS = [
     "alts": [
       {
         "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50550129",
-        "site": "잡코리아"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "jk50495518",
-    "site": "잡코리아",
-    "title": "기계설계및 생산관리 (신입및경력)",
-    "company": "나은ENG",
-    "group": "",
-    "location": "경기 화성시 외 1",
-    "career": "경력무관",
-    "edu": "",
-    "type": "",
-    "pay": "",
-    "deadline": "",
-    "tags": "기계·기계설비, 기계엔지니어",
-    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50495518",
-    "alts": [
-      {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50495518",
         "site": "잡코리아"
       }
     ],
@@ -19320,22 +19323,22 @@ const JOBS = [
     "cond": []
   },
   {
-    "id": "jk50538521",
+    "id": "jk50495518",
     "site": "잡코리아",
-    "title": "기계설계 엔지니어 채용 신입 / 경력 대리급",
-    "company": "㈜우도산기",
+    "title": "기계설계및 생산관리 (신입및경력)",
+    "company": "나은ENG",
     "group": "",
-    "location": "경기 김포시",
-    "career": "신입·경력",
+    "location": "경기 화성시 외 1",
+    "career": "경력무관",
     "edu": "",
     "type": "",
-    "pay": "연봉 3,000~5,000만원",
+    "pay": "",
     "deadline": "",
-    "tags": "기계·기계설비, 설계엔지니어",
-    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50538521",
+    "tags": "기계·기계설비, 기계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50495518",
     "alts": [
       {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50538521",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50495518",
         "site": "잡코리아"
       }
     ],
@@ -19372,26 +19375,26 @@ const JOBS = [
     "cond": []
   },
   {
-    "id": "jk50584537",
+    "id": "jk50538521",
     "site": "잡코리아",
-    "title": "영업/전기·기계설계/품질관리/조립용접/전기배선설치 채용",
-    "company": "㈜고려호이스트",
+    "title": "기계설계 엔지니어 채용 신입 / 경력 대리급",
+    "company": "㈜우도산기",
     "group": "",
-    "location": "경기 안산시 외 3",
-    "career": "경력무관",
+    "location": "경기 김포시",
+    "career": "신입·경력",
     "edu": "",
     "type": "",
-    "pay": "",
+    "pay": "연봉 3,000~5,000만원",
     "deadline": "",
-    "tags": "기계·기계설비, 제품영업, 해외영업, 영업관리",
-    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50584537",
+    "tags": "기계·기계설비, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50538521",
     "alts": [
       {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50584537",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50538521",
         "site": "잡코리아"
       }
     ],
-    "kind": "미확인",
+    "kind": "중소기업",
     "duty": [],
     "req": [],
     "pref": [],
@@ -19418,44 +19421,6 @@ const JOBS = [
       }
     ],
     "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "jk50562877",
-    "site": "잡코리아",
-    "title": "기계설계(신입) 채용",
-    "company": "우일테크",
-    "group": "",
-    "location": "충남 천안시",
-    "career": "신입",
-    "edu": "",
-    "type": "",
-    "pay": "연봉 3,300~3,500만원",
-    "deadline": "",
-    "tags": "반도체·디스플레이·광학, 기계엔지니어",
-    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50562877",
-    "alts": [
-      {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50562877",
-        "site": "잡코리아"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001294",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001294",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001294",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
     "duty": [],
     "req": [],
     "pref": [],
@@ -19492,26 +19457,26 @@ const JOBS = [
     "cond": []
   },
   {
-    "id": "jk50517000",
+    "id": "jk50602931",
     "site": "잡코리아",
-    "title": "(주)티케이씨 청주사업장 CAD 기계설계 신입/경력직 모집",
-    "company": "㈜티케이씨청주사업장",
+    "title": "기계설계 사원 모집",
+    "company": "㈜비와이",
     "group": "",
-    "location": "충북 청주시",
-    "career": "신입·경력",
+    "location": "경남 김해시",
+    "career": "경력무관",
     "edu": "",
     "type": "",
     "pay": "",
     "deadline": "",
-    "tags": "전기·전자·제어, 설계엔지니어",
-    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50517000",
+    "tags": "자동차·조선·철강·항공, 기계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50602931",
     "alts": [
       {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50517000",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50602931",
         "site": "잡코리아"
       }
     ],
-    "kind": "미확인",
+    "kind": "중소기업",
     "duty": [],
     "req": [],
     "pref": [],
@@ -19537,11 +19502,11 @@ const JOBS = [
         "site": "잡코리아"
       },
       {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50461809",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50461805",
         "site": "잡코리아"
       },
       {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50461805",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50461809",
         "site": "잡코리아"
       },
       {
@@ -19549,11 +19514,11 @@ const JOBS = [
         "site": "잡코리아"
       },
       {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50461809",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50461805",
         "site": "잡코리아"
       },
       {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50461805",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50461809",
         "site": "잡코리아"
       }
     ],
@@ -19660,66 +19625,6 @@ const JOBS = [
       }
     ],
     "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "jk50479215",
-    "site": "잡코리아",
-    "title": "주식회사 레보록스 2026년도 하반기  부문별 신규직원 채용",
-    "company": "㈜주식회사 레보록스",
-    "group": "",
-    "location": "부산 사상구 외 6",
-    "career": "신입·경력5년↑",
-    "edu": "",
-    "type": "",
-    "pay": "",
-    "deadline": "",
-    "tags": "기계·기계설비, 제품영업, 법인영업, IT·기술영업",
-    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50479215",
-    "alts": [
-      {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50479215",
-        "site": "잡코리아"
-      },
-      {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50479215",
-        "site": "잡코리아"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "jk50472455",
-    "site": "잡코리아",
-    "title": "㈜ABB코리아 각 부문 채용",
-    "company": "㈜ABB코리아",
-    "group": "",
-    "location": "충남 천안시 외 4",
-    "career": "신입·경력15년↑",
-    "edu": "",
-    "type": "",
-    "pay": "",
-    "deadline": "",
-    "tags": "전기·전자·제어, 경영·비즈니스기획, 마케팅기획, 시스템엔지니어",
-    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50472455",
-    "alts": [
-      {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50472455",
-        "site": "잡코리아"
-      },
-      {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50472455",
-        "site": "잡코리아"
-      }
-    ],
-    "kind": "미확인",
     "duty": [],
     "req": [],
     "pref": [],
@@ -19872,6 +19777,92 @@ const JOBS = [
     "cond": []
   },
   {
+    "id": "jk50552543",
+    "site": "잡코리아",
+    "title": "진동·소음 엔지니어 신입 사원 모집 (엔지니어링팀)",
+    "company": "㈜엔엘소음진동기술",
+    "group": "",
+    "location": "부산 사상구",
+    "career": "신입",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "화학·에너지·환경, R&D·연구원",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50552543",
+    "alts": [
+      {
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50552543",
+        "site": "잡코리아"
+      },
+      {
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50552543",
+        "site": "잡코리아"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50543651",
+    "site": "잡코리아",
+    "title": "자재관리팀 정규직 사원 채용",
+    "company": "㈜현성정밀기계",
+    "group": "",
+    "location": "경기 군포시",
+    "career": "신입",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "기계·기계설비, 자재관리자",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50543651",
+    "alts": [
+      {
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50543651",
+        "site": "잡코리아"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50394055",
+    "site": "잡코리아",
+    "title": "[리빌더AI] 신발 솔 3D CAD 모델러 (신입·경력)",
+    "company": "리빌더에이아이",
+    "group": "",
+    "location": "부산 중구",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "섬유·의류·패션, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50394055",
+    "alts": [
+      {
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50394055",
+        "site": "잡코리아"
+      },
+      {
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50394055",
+        "site": "잡코리아"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
     "id": "jk50597748",
     "site": "잡코리아",
     "title": "[경남지역]계장(PLC/HMI)팀  경력/신입 채용(O명)",
@@ -19928,6 +19919,32 @@ const JOBS = [
     "cond": []
   },
   {
+    "id": "jk50563608",
+    "site": "잡코리아",
+    "title": "판넬사업부 설계담당 신입/경력사원 모집",
+    "company": "세진기술산업㈜",
+    "group": "",
+    "location": "경남 양산시 외 1",
+    "career": "신입·경력1년↑",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "자동차·조선·철강·항공, 기계엔지니어, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50563608",
+    "alts": [
+      {
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50563608",
+        "site": "잡코리아"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
     "id": "jk50527580",
     "site": "잡코리아",
     "title": "제어장치 기구설계(SOLIDWORKS) 신입/경력 채용",
@@ -19948,32 +19965,6 @@ const JOBS = [
       },
       {
         "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50527580",
-        "site": "잡코리아"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "jk50563608",
-    "site": "잡코리아",
-    "title": "판넬사업부 설계담당 신입/경력사원 모집",
-    "company": "세진기술산업㈜",
-    "group": "",
-    "location": "경남 양산시 외 1",
-    "career": "신입·경력1년↑",
-    "edu": "",
-    "type": "",
-    "pay": "",
-    "deadline": "",
-    "tags": "자동차·조선·철강·항공, 기계엔지니어, 설계엔지니어",
-    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50563608",
-    "alts": [
-      {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50563608",
         "site": "잡코리아"
       }
     ],
@@ -20082,36 +20073,6 @@ const JOBS = [
       },
       {
         "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50392593",
-        "site": "잡코리아"
-      }
-    ],
-    "kind": "대기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "jk50560028",
-    "site": "잡코리아",
-    "title": "2026년 하반기 각 부문별 신입/경력 공개채용",
-    "company": "에이스냉동공조㈜",
-    "group": "LG그룹",
-    "location": "경남 창원시 외 12",
-    "career": "신입·경력10년↑",
-    "edu": "",
-    "type": "",
-    "pay": "",
-    "deadline": "",
-    "tags": "건설·시공·토목·조경, 총무, 회계담당자, 전기·전자엔지니어",
-    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50560028",
-    "alts": [
-      {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50560028",
-        "site": "잡코리아"
-      },
-      {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50560028",
         "site": "잡코리아"
       }
     ],
@@ -20236,36 +20197,6 @@ const JOBS = [
       }
     ],
     "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "jk50459808",
-    "site": "잡코리아",
-    "title": "생산기술 신입/경력 직원 모집",
-    "company": "㈜경도",
-    "group": "",
-    "location": "경남 양산시",
-    "career": "경력무관",
-    "edu": "",
-    "type": "",
-    "pay": "",
-    "deadline": "",
-    "tags": "금속·재료·자재, 기계엔지니어, 설계엔지니어, R&D·연구원",
-    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50459808",
-    "alts": [
-      {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50459808",
-        "site": "잡코리아"
-      },
-      {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50459808",
-        "site": "잡코리아"
-      }
-    ],
-    "kind": "중소기업",
     "duty": [],
     "req": [],
     "pref": [],
@@ -20424,6 +20355,58 @@ const JOBS = [
       }
     ],
     "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50543928",
+    "site": "잡코리아",
+    "title": "(주)동아HI 생산관리자 (신입,경력직) 채용공고",
+    "company": "㈜동아HI",
+    "group": "",
+    "location": "경남 창원시",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "기계·기계설비, 기계엔지니어, 생산·공정관리자",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50543928",
+    "alts": [
+      {
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50543928",
+        "site": "잡코리아"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50544051",
+    "site": "잡코리아",
+    "title": "㈜동아HI 기술영업·해외영업 신입 및 경력직 채용",
+    "company": "㈜동아HI",
+    "group": "",
+    "location": "경남 창원시",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "기계·기계설비, IT·기술영업",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50544051",
+    "alts": [
+      {
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50544051",
+        "site": "잡코리아"
+      }
+    ],
+    "kind": "미확인",
     "duty": [],
     "req": [],
     "pref": [],
@@ -20612,6 +20595,32 @@ const JOBS = [
     "cond": []
   },
   {
+    "id": "jk50617941",
+    "site": "잡코리아",
+    "title": "(주)아론 기구설계팀 담당 모집 (신입 및 경력)",
+    "company": "㈜아론",
+    "group": "",
+    "location": "경기 용인시",
+    "career": "신입·경력3년↑",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "반도체·디스플레이·광학, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50617941",
+    "alts": [
+      {
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50617941",
+        "site": "잡코리아"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
     "id": "jk50471485",
     "site": "잡코리아",
     "title": "(주)엠엑스앤 자동화 설비 기구설계 신입 및  경력직 모집(영통구 신동)",
@@ -20654,6 +20663,32 @@ const JOBS = [
     "alts": [
       {
         "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50471457",
+        "site": "잡코리아"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50622115",
+    "site": "잡코리아",
+    "title": "기구설계 채용",
+    "company": "㈜참신테크",
+    "group": "",
+    "location": "경기 용인시",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "반도체·디스플레이·광학, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50622115",
+    "alts": [
+      {
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50622115",
         "site": "잡코리아"
       }
     ],
@@ -20716,32 +20751,6 @@ const JOBS = [
     "cond": []
   },
   {
-    "id": "jk50462680",
-    "site": "잡코리아",
-    "title": "반도체/PCB 자동화 장비 기구설계 인원 채용",
-    "company": "㈜리텍",
-    "group": "",
-    "location": "경기 화성시",
-    "career": "신입·경력5년↑",
-    "edu": "",
-    "type": "",
-    "pay": "",
-    "deadline": "",
-    "tags": "반도체·디스플레이·광학, 설계엔지니어",
-    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50462680",
-    "alts": [
-      {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50462680",
-        "site": "잡코리아"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
     "id": "jk50375303",
     "site": "잡코리아",
     "title": "기구설계  모집",
@@ -20758,32 +20767,6 @@ const JOBS = [
     "alts": [
       {
         "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50375303",
-        "site": "잡코리아"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "jk50551838",
-    "site": "잡코리아",
-    "title": "[리크테스트 기구설계] 기구설계 직원 모집(신입/경력)",
-    "company": "㈜에이티에스시스템즈",
-    "group": "",
-    "location": "대구 서구",
-    "career": "경력무관",
-    "edu": "",
-    "type": "",
-    "pay": "",
-    "deadline": "",
-    "tags": "기계·기계설비, 설계엔지니어",
-    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50551838",
-    "alts": [
-      {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50551838",
         "site": "잡코리아"
       }
     ],
@@ -20814,6 +20797,32 @@ const JOBS = [
       }
     ],
     "kind": "중견기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50551838",
+    "site": "잡코리아",
+    "title": "[리크테스트 기구설계] 기구설계 직원 모집(신입/경력)",
+    "company": "㈜에이티에스시스템즈",
+    "group": "",
+    "location": "대구 서구",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "기계·기계설비, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50551838",
+    "alts": [
+      {
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50551838",
+        "site": "잡코리아"
+      }
+    ],
+    "kind": "중소기업",
     "duty": [],
     "req": [],
     "pref": [],
@@ -20950,32 +20959,6 @@ const JOBS = [
     "cond": []
   },
   {
-    "id": "jk50471416",
-    "site": "잡코리아",
-    "title": "기구설계 엔지니어 경력직 채용",
-    "company": "㈜알에프닛시",
-    "group": "",
-    "location": "경기",
-    "career": "경력무관",
-    "edu": "",
-    "type": "",
-    "pay": "",
-    "deadline": "",
-    "tags": "반도체·디스플레이·광학, 설계엔지니어, 반도체엔지니어, RF엔지니어",
-    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50471416",
-    "alts": [
-      {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50471416",
-        "site": "잡코리아"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
     "id": "jk50477981",
     "site": "잡코리아",
     "title": "선박 전장 구조 설계 신입 및 경력직 채용",
@@ -21026,32 +21009,6 @@ const JOBS = [
       }
     ],
     "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "jk50546242",
-    "site": "잡코리아",
-    "title": "기계설계 기술자 모집",
-    "company": "케이원텍",
-    "group": "",
-    "location": "경남",
-    "career": "경력무관",
-    "edu": "",
-    "type": "",
-    "pay": "연봉 ~3,300만원",
-    "deadline": "",
-    "tags": "전기·전자·제어, 설계엔지니어",
-    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50546242",
-    "alts": [
-      {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50546242",
-        "site": "잡코리아"
-      }
-    ],
-    "kind": "중소기업",
     "duty": [],
     "req": [],
     "pref": [],
@@ -21188,32 +21145,6 @@ const JOBS = [
     "cond": []
   },
   {
-    "id": "jk50573100",
-    "site": "잡코리아",
-    "title": "KT 이동통신 CAD 담당자 모집",
-    "company": "우일정보기술㈜",
-    "group": "",
-    "location": "경기 양주시",
-    "career": "경력무관",
-    "edu": "",
-    "type": "",
-    "pay": "연봉 ~2,800만원",
-    "deadline": "",
-    "tags": "네트워크·통신서비스, 통신엔지니어",
-    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50573100",
-    "alts": [
-      {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50573100",
-        "site": "잡코리아"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
     "id": "jk50309117",
     "site": "잡코리아",
     "title": "아크릴 회사 설계도면",
@@ -21234,32 +21165,6 @@ const JOBS = [
       }
     ],
     "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "jk50584192",
-    "site": "잡코리아",
-    "title": "[기술부] 캐드원 정규직 채용공고",
-    "company": "경원펌프공업",
-    "group": "",
-    "location": "경기 화성시",
-    "career": "경력무관",
-    "edu": "",
-    "type": "",
-    "pay": "",
-    "deadline": "",
-    "tags": "기계·기계설비, 기계엔지니어",
-    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50584192",
-    "alts": [
-      {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50584192",
-        "site": "잡코리아"
-      }
-    ],
-    "kind": "미확인",
     "duty": [],
     "req": [],
     "pref": [],
@@ -21344,6 +21249,32 @@ const JOBS = [
     "cond": []
   },
   {
+    "id": "jk50470451",
+    "site": "잡코리아",
+    "title": "환경업체  공사, 설계시공 구인 (신입/경력)",
+    "company": "주흥환경㈜",
+    "group": "",
+    "location": "경기",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 2,580~6,000만원",
+    "deadline": "",
+    "tags": "건축·설비·환경, 설계엔지니어, 현장관리자, 환경기사",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50470451",
+    "alts": [
+      {
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50470451",
+        "site": "잡코리아"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
     "id": "jk50570562",
     "site": "잡코리아",
     "title": "태양광 인허가 및 설계 신입/경력자 채용",
@@ -21364,32 +21295,6 @@ const JOBS = [
       }
     ],
     "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "jk50445144",
-    "site": "잡코리아",
-    "title": "[(주)이넥스월]설계지원 · 공무 담당자 채용 (선정릉역)",
-    "company": "㈜이넥스월",
-    "group": "",
-    "location": "서울 강남구",
-    "career": "경력무관",
-    "edu": "",
-    "type": "",
-    "pay": "",
-    "deadline": "",
-    "tags": "건축·설비·환경, 건축가, 공무",
-    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50445144",
-    "alts": [
-      {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50445144",
-        "site": "잡코리아"
-      }
-    ],
-    "kind": "미확인",
     "duty": [],
     "req": [],
     "pref": [],
@@ -21422,32 +21327,6 @@ const JOBS = [
     "cond": []
   },
   {
-    "id": "jk50286342",
-    "site": "잡코리아",
-    "title": "냉동 공조 설계 현장관리 경력직원 모집",
-    "company": "(주)선우이엔지",
-    "group": "",
-    "location": "경기 안양시",
-    "career": "경력무관",
-    "edu": "",
-    "type": "",
-    "pay": "",
-    "deadline": "",
-    "tags": "기계·기계설비, 기계엔지니어, 설계엔지니어, 현장관리자",
-    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50286342",
-    "alts": [
-      {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50286342",
-        "site": "잡코리아"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
     "id": "jk50479336",
     "site": "잡코리아",
     "title": "태양광사업부 직원 채용공고",
@@ -21474,32 +21353,6 @@ const JOBS = [
     "cond": []
   },
   {
-    "id": "jk50571032",
-    "site": "잡코리아",
-    "title": "데이터센터 자동제어 설계 인원 채용",
-    "company": "에스엔아이티㈜",
-    "group": "",
-    "location": "경기 안양시",
-    "career": "신입·경력",
-    "edu": "",
-    "type": "",
-    "pay": "",
-    "deadline": "",
-    "tags": "전기·전자·제어, 전기·전자엔지니어, 설비엔지니어, 공정엔지니어",
-    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50571032",
-    "alts": [
-      {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50571032",
-        "site": "잡코리아"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
     "id": "jk50561728",
     "site": "잡코리아",
     "title": "이안    평택 (CAD 설계, 배관설계)",
@@ -21516,6 +21369,32 @@ const JOBS = [
     "alts": [
       {
         "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50561728",
+        "site": "잡코리아"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50571032",
+    "site": "잡코리아",
+    "title": "데이터센터 자동제어 설계 인원 채용",
+    "company": "에스엔아이티㈜",
+    "group": "",
+    "location": "경기 안양시",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "전기·전자·제어, 전기·전자엔지니어, 설비엔지니어, 공정엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50571032",
+    "alts": [
+      {
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50571032",
         "site": "잡코리아"
       }
     ],
@@ -21812,6 +21691,32 @@ const JOBS = [
     "cond": []
   },
   {
+    "id": "jk50620221",
+    "site": "잡코리아",
+    "title": "반도체장비 부품 캐드 설계 사원1명(경력무관) , 용접 사원1명(둔포)",
+    "company": "(주)엠원테크",
+    "group": "",
+    "location": "충남 아산시",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "반도체·디스플레이·광학, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50620221",
+    "alts": [
+      {
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50620221",
+        "site": "잡코리아"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
     "id": "jk50344302",
     "site": "잡코리아",
     "title": "건축분야 골조시공 상세도( Shop Drawing) CAD 설계직 채용모집",
@@ -21890,32 +21795,6 @@ const JOBS = [
     "cond": []
   },
   {
-    "id": "jk50620221",
-    "site": "잡코리아",
-    "title": "반도체장비 부품 캐드 설계 사원1명(경력무관) , 용접 사원1명(둔포)",
-    "company": "(주)엠원테크",
-    "group": "",
-    "location": "충남 아산시",
-    "career": "경력무관",
-    "edu": "",
-    "type": "",
-    "pay": "",
-    "deadline": "",
-    "tags": "반도체·디스플레이·광학, 설계엔지니어",
-    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50620221",
-    "alts": [
-      {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50620221",
-        "site": "잡코리아"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
     "id": "jk50572572",
     "site": "잡코리아",
     "title": "알루미늄 프로파일 CAD 설계 및 영업지원 사무원 모집 (신입·경력)",
@@ -21936,6 +21815,84 @@ const JOBS = [
       }
     ],
     "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50625724",
+    "site": "잡코리아",
+    "title": "CAD 설계직 모집",
+    "company": "제륭테크",
+    "group": "",
+    "location": "경남 창원시",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "자동차·조선·철강·항공, 기계엔지니어, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50625724",
+    "alts": [
+      {
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50625724",
+        "site": "잡코리아"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50486266",
+    "site": "잡코리아",
+    "title": "두산에너빌리티 설계도서/도면 관리 및 사무지원 채용(CAD 무관)",
+    "company": "㈜엠제이플렉스",
+    "group": "",
+    "location": "경기 성남시",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "방송·케이블·프로덕션, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50486266",
+    "alts": [
+      {
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50486266",
+        "site": "잡코리아"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50335356",
+    "site": "잡코리아",
+    "title": "[냉동공조1등기업/CAD설계채용/젊은설계사다수/기숙사제공/성과에따른보상",
+    "company": "주넥스",
+    "group": "",
+    "location": "경기 화성시",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 3,960~8,000만원",
+    "deadline": "",
+    "tags": "기계·기계설비, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50335356",
+    "alts": [
+      {
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50335356",
+        "site": "잡코리아"
+      }
+    ],
+    "kind": "미확인",
     "duty": [],
     "req": [],
     "pref": [],
@@ -22054,32 +22011,6 @@ const JOBS = [
     "cond": []
   },
   {
-    "id": "jk50394055",
-    "site": "잡코리아",
-    "title": "[리빌더AI] 신발 솔 3D CAD 모델러 (신입·경력)",
-    "company": "리빌더에이아이",
-    "group": "",
-    "location": "부산 중구",
-    "career": "경력무관",
-    "edu": "",
-    "type": "",
-    "pay": "",
-    "deadline": "",
-    "tags": "섬유·의류·패션, 설계엔지니어",
-    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50394055",
-    "alts": [
-      {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50394055",
-        "site": "잡코리아"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
     "id": "jk50485890",
     "site": "잡코리아",
     "title": "설계부(CAD,CAM) 정규직 사원 모집합니다.",
@@ -22152,6 +22083,32 @@ const JOBS = [
       }
     ],
     "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50479832",
+    "site": "잡코리아",
+    "title": "[마곡/성과급有/연3,600이상] LG전자 CAD 사무 상시 모집",
+    "company": "㈜맨파워코리아",
+    "group": "",
+    "location": "서울 강서구",
+    "career": "경력무관",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 3,600만원~",
+    "deadline": "",
+    "tags": "서치펌·헤드헌팅, 사무담당자, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50479832",
+    "alts": [
+      {
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50479832",
+        "site": "잡코리아"
+      }
+    ],
+    "kind": "중견기업",
     "duty": [],
     "req": [],
     "pref": [],
@@ -22366,6 +22323,32 @@ const JOBS = [
     "cond": []
   },
   {
+    "id": "jk50616039",
+    "site": "잡코리아",
+    "title": "건축설비설계 신입 및 경력직 채용(희망연봉 기입필수)",
+    "company": "㈜에스엘이엔지",
+    "group": "",
+    "location": "인천 부평구",
+    "career": "신입·경력1년↑",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "건축·설비·환경, 설비엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50616039",
+    "alts": [
+      {
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50616039",
+        "site": "잡코리아"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
     "id": "jk50334973",
     "site": "잡코리아",
     "title": "SK하이닉스프로젝트/HVAC·건축기계설비설계",
@@ -22522,6 +22505,32 @@ const JOBS = [
     "cond": []
   },
   {
+    "id": "jk50616083",
+    "site": "잡코리아",
+    "title": "전기설비,통신설비,설계직 경력사원채용(희망연봉 기입필수)",
+    "company": "㈜에스엘이엔지",
+    "group": "",
+    "location": "인천 부평구",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "",
+    "deadline": "",
+    "tags": "건축·설비·환경, 설계엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50616083",
+    "alts": [
+      {
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50616083",
+        "site": "잡코리아"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
     "id": "jk50330710",
     "site": "잡코리아",
     "title": "[설계부] 건축기계설비 설계분야 경력직모집",
@@ -22600,32 +22609,6 @@ const JOBS = [
     "cond": []
   },
   {
-    "id": "jk50410803",
-    "site": "잡코리아",
-    "title": "건축 기계설비 설계 엔지니어 정규직 채용",
-    "company": "㈜명인에스아이엔지니어링",
-    "group": "",
-    "location": "서울 성동구",
-    "career": "신입·경력",
-    "edu": "",
-    "type": "",
-    "pay": "연봉 3,200만원~",
-    "deadline": "",
-    "tags": "건축·설비·환경, 설계엔지니어, 설비엔지니어",
-    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50410803",
-    "alts": [
-      {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50410803",
-        "site": "잡코리아"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
     "id": "jk50572675",
     "site": "잡코리아",
     "title": "건축 설비 설계 및 프로젝트 매니저",
@@ -22642,6 +22625,32 @@ const JOBS = [
     "alts": [
       {
         "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50572675",
+        "site": "잡코리아"
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "jk50410803",
+    "site": "잡코리아",
+    "title": "건축 기계설비 설계 엔지니어 정규직 채용",
+    "company": "㈜명인에스아이엔지니어링",
+    "group": "",
+    "location": "서울 성동구",
+    "career": "신입·경력",
+    "edu": "",
+    "type": "",
+    "pay": "연봉 3,200만원~",
+    "deadline": "",
+    "tags": "건축·설비·환경, 설계엔지니어, 설비엔지니어",
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50410803",
+    "alts": [
+      {
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50410803",
         "site": "잡코리아"
       }
     ],
@@ -22698,32 +22707,6 @@ const JOBS = [
       }
     ],
     "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "jk50486061",
-    "site": "잡코리아",
-    "title": "[ESS 전문기업]㈜인투알 신입·경력 채용ㅣ연구개발·생산·품질·구매",
-    "company": "㈜인투알",
-    "group": "",
-    "location": "인천 서해구 외 14",
-    "career": "신입·경력",
-    "edu": "",
-    "type": "",
-    "pay": "",
-    "deadline": "",
-    "tags": "기계·기계설비, 경영·비즈니스기획, PL·PM·PO, 경영지원",
-    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50486061",
-    "alts": [
-      {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50486061",
-        "site": "잡코리아"
-      }
-    ],
-    "kind": "중소기업",
     "duty": [],
     "req": [],
     "pref": [],
@@ -22798,32 +22781,6 @@ const JOBS = [
     "alts": [
       {
         "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50320133",
-        "site": "잡코리아"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "jk50552543",
-    "site": "잡코리아",
-    "title": "진동·소음 엔지니어 신입 사원 모집 (엔지니어링팀)",
-    "company": "㈜엔엘소음진동기술",
-    "group": "",
-    "location": "부산 사상구",
-    "career": "신입",
-    "edu": "",
-    "type": "",
-    "pay": "",
-    "deadline": "",
-    "tags": "화학·에너지·환경, R&D·연구원",
-    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50552543",
-    "alts": [
-      {
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50552543",
         "site": "잡코리아"
       }
     ],
@@ -23080,40 +23037,6 @@ const JOBS = [
     "cond": []
   },
   {
-    "id": "ic2612150002661",
-    "site": "인크루트",
-    "title": "기계설계 사원 구인",
-    "company": "동우테크윈",
-    "group": "",
-    "location": "경남 창원시 성산구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "23시 마감",
-    "tags": "기계엔지니어",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002661",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002661",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002661",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002661",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
     "id": "ic2612160003327",
     "site": "인크루트",
     "title": "설계 캐드 기계조립",
@@ -23139,17 +23062,39 @@ const JOBS = [
       {
         "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003327",
         "site": "인크루트"
-      },
+      }
+    ],
+    "kind": "중소기업",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "ic2612230000312",
+    "site": "인크루트",
+    "title": "기계설계 , 제작 납품 엔지니어 기계 CAD설계, 화학반응기 제작 신규채용",
+    "company": "주식회사 켐리시스",
+    "group": "",
+    "location": "경기 안양시 동안구",
+    "career": "신입",
+    "edu": "학력무관",
+    "type": "정규직",
+    "pay": "",
+    "deadline": "~01.23 (토)",
+    "tags": "기계엔지니어",
+    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230000312",
+    "alts": [
       {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003327",
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230000312",
         "site": "인크루트"
       },
       {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003327",
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230000312",
         "site": "인크루트"
       },
       {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003327",
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230000312",
         "site": "인크루트"
       }
     ],
@@ -23188,40 +23133,6 @@ const JOBS = [
       }
     ],
     "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612230000312",
-    "site": "인크루트",
-    "title": "기계설계 , 제작 납품 엔지니어 기계 CAD설계, 화학반응기 제작 신규채용",
-    "company": "주식회사 켐리시스",
-    "group": "",
-    "location": "경기 안양시 동안구",
-    "career": "신입",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~01.23 (토)",
-    "tags": "기계엔지니어",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230000312",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230000312",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230000312",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230000312",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "중소기업",
     "duty": [],
     "req": [],
     "pref": [],
@@ -23276,18 +23187,6 @@ const JOBS = [
     "tags": "전기·소방·설비, 건축·인테리어",
     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002978",
     "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002978",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002978",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002978",
-        "site": "인크루트"
-      },
       {
         "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002978",
         "site": "인크루트"
@@ -23428,36 +23327,6 @@ const JOBS = [
     "cond": []
   },
   {
-    "id": "ic2612220001355",
-    "site": "인크루트",
-    "title": "기계설계 (수중펌프. 펌프수문. 제진기. 수문등). CAD사무원. 기계제도.",
-    "company": "동희ENG",
-    "group": "",
-    "location": "경남 김해시",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "계약직",
-    "pay": "",
-    "deadline": "~01.05 (화)",
-    "tags": "기계엔지니어",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220001355",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220001355",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220001355",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
     "id": "ic2612220001708",
     "site": "인크루트",
     "title": "기계설계 (수중펌프. 펌프수문. 제진기. 수문등) 보조업무",
@@ -23478,6 +23347,36 @@ const JOBS = [
       },
       {
         "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220001708",
+        "site": "인크루트"
+      }
+    ],
+    "kind": "미확인",
+    "duty": [],
+    "req": [],
+    "pref": [],
+    "cond": []
+  },
+  {
+    "id": "ic2612220001355",
+    "site": "인크루트",
+    "title": "기계설계 (수중펌프. 펌프수문. 제진기. 수문등). CAD사무원. 기계제도.",
+    "company": "동희ENG",
+    "group": "",
+    "location": "경남 김해시",
+    "career": "경력무관",
+    "edu": "학력무관",
+    "type": "계약직",
+    "pay": "",
+    "deadline": "~01.05 (화)",
+    "tags": "기계엔지니어",
+    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220001355",
+    "alts": [
+      {
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220001355",
+        "site": "인크루트"
+      },
+      {
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220001355",
         "site": "인크루트"
       }
     ],
@@ -23518,972 +23417,6 @@ const JOBS = [
     "cond": []
   },
   {
-    "id": "ic2611130000025",
-    "site": "인크루트",
-    "title": "Mechanical Engineer(기구시스템설계)",
-    "company": "",
-    "group": "",
-    "location": "서울 중구",
-    "career": "경력무관",
-    "edu": "석사↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "23시 마감",
-    "tags": "기계엔지니어, 전자·반도체, 건축·공간디자인",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611130000025",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611130000025",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611130000025",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612170002743",
-    "site": "인크루트",
-    "title": "제품설계(외관 디자인· 기구설계 ) 정규직 모집",
-    "company": "",
-    "group": "",
-    "location": "서울 금천구 외",
-    "career": "경력무관",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "기계엔지니어",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170002743",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170002743",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170002743",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612210002982",
-    "site": "인크루트",
-    "title": "기구설계 신입사원 모집 (특장차)",
-    "company": "(주)케이탑",
-    "group": "",
-    "location": "전북 김제시",
-    "career": "신입",
-    "edu": "초대졸",
-    "type": "계약직",
-    "pay": "",
-    "deadline": "~01.04 (월)",
-    "tags": "건축·공간디자인, 토목·조경",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210002982",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210002982",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210002982",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612290000807",
-    "site": "인크루트",
-    "title": "기구설계 직군(신입~선임/과장) 채용 모집",
-    "company": "",
-    "group": "",
-    "location": "대전 서구",
-    "career": "신입/경력(1~15년)",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~01.11 (월)",
-    "tags": "기계엔지니어, 전자·반도체",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612290000807",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612290000807",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612290000807",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612070000442",
-    "site": "인크루트",
-    "title": "[일자리매칭플랫폼] [(주)S-TECH] 설계팀 기구설계 채용 (신입)",
-    "company": "(주)S-Tech",
-    "group": "",
-    "location": "대구 외",
-    "career": "신입",
-    "edu": "초대졸",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~01.07 (목)",
-    "tags": "전자·반도체, 기계엔지니어",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000442",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000442",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000442",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612280004346",
-    "site": "인크루트",
-    "title": "[주식회사 앰버테크 기구설계 팀 신입사원 채용 공고]",
-    "company": "주식회사 코사알앤디",
-    "group": "",
-    "location": "부산 강서구",
-    "career": "신입",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "기계엔지니어",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612280004346",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612280004346",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612300001137",
-    "site": "인크루트",
-    "title": "CAD 설계",
-    "company": "(주)태화이엔지",
-    "group": "",
-    "location": "경기 화성시 만세구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "건축·공간디자인, 토목·조경",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612300001137",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612300001137",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612300001137",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612300001137",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612180001966",
-    "site": "인크루트",
-    "title": "NCT,레이저 설계 · CAD ·CAM( CAD /Auto Cad ) 채용",
-    "company": "선경산업",
-    "group": "",
-    "location": "인천 계양구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "계약직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "건축·공간디자인",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001966",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001966",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001966",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001966",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612170003330",
-    "site": "인크루트",
-    "title": "전기 설계 , 캐드",
-    "company": "청호전기주식회사",
-    "group": "",
-    "location": "부산 강서구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~02.16 (화)",
-    "tags": "전기·소방·설비",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170003330",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170003330",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170003330",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170003330",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612180002001",
-    "site": "인크루트",
-    "title": "[생산 설계 팀] [캐드/사무직] 소화분기배관 CAD 설계 정규직 채용 [당진]",
-    "company": "제이디피엠씨(주)",
-    "group": "",
-    "location": "충남 당진시",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "기계엔지니어",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180002001",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180002001",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180002001",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180002001",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612210001042",
-    "site": "인크루트",
-    "title": "수경관업부 CAD 설계 정규직",
-    "company": "태양환경개발(주)",
-    "group": "",
-    "location": "경기 하남시",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "토목·조경, 건축·공간디자인",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210001042",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210001042",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210001042",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210001042",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612300003084",
-    "site": "인크루트",
-    "title": "CAD CAM 판금 제관 설계 담당자 모집",
-    "company": "유티텍",
-    "group": "",
-    "location": "경기 화성시 만세구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~01.13 (수)",
-    "tags": "건축·공간디자인",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612300003084",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612300003084",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612300003084",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612220002482",
-    "site": "인크루트",
-    "title": "[전기] 수배전반 및 분전반 CAD 도면 설계",
-    "company": "주식회사삼영전기",
-    "group": "",
-    "location": "경기 포천시",
-    "career": "경력무관",
-    "edu": "초대졸",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "전기·소방·설비",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220002482",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220002482",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612210003479",
-    "site": "인크루트",
-    "title": "설계 /캐드 실무 경험자 모집합니다.",
-    "company": "(주)리텍코리아",
-    "group": "",
-    "location": "전북 전주시 덕진구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "건축·공간디자인",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210003479",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210003479",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210003479",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612150002762",
-    "site": "인크루트",
-    "title": "캐드 ,레이저프로그램 설계 원(트루탑스) 경력무관",
-    "company": "고스트테크",
-    "group": "",
-    "location": "경기 화성시 만세구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "23시 마감",
-    "tags": "건축·공간디자인",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002762",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002762",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612290002691",
-    "site": "인크루트",
-    "title": "[급구] 자동차 스틸 금형 설계 및 캐드 사원 모집",
-    "company": "학호금형사",
-    "group": "",
-    "location": "대구 달서구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~01.27 (수)",
-    "tags": "건축·공간디자인",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612290002691",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612290002691",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612230003047",
-    "site": "인크루트",
-    "title": "CAD 및 설계 지원 업무",
-    "company": "주식회사 와이디피",
-    "group": "",
-    "location": "부산 강서구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~01.22 (금)",
-    "tags": "건축·공간디자인",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230003047",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230003047",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230003047",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612310000484",
-    "site": "인크루트",
-    "title": "전기 공사 관련 설계 ( CAD 가능자)",
-    "company": "두윤",
-    "group": "",
-    "location": "경기 남양주시",
-    "career": "신입",
-    "edu": "대졸",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~01.31 (일)",
-    "tags": "전기·소방·설비",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612310000484",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612310000484",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612310000484",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612140000114",
-    "site": "인크루트",
-    "title": "건축 기계설비 설계 엔지니어 정규직 채용",
-    "company": "",
-    "group": "",
-    "location": "서울 성동구",
-    "career": "경력무관",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "건축·인테리어, 전기·소방·설비",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140000114",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140000114",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140000114",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140000114",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612100002772",
-    "site": "인크루트",
-    "title": "평택 건축설비 설계보조 신입 채용(숙소지원)",
-    "company": "",
-    "group": "",
-    "location": "경기 평택시",
-    "career": "신입",
-    "edu": "학력무관",
-    "type": "정규직 외",
-    "pay": "",
-    "deadline": "~01.09 (토)",
-    "tags": "사무담당자",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612100002772",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612100002772",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612100002772",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612100002772",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612140000129",
-    "site": "인크루트",
-    "title": "건축전기설비 설계분야 신입 및 경력직을 모십니다",
-    "company": "",
-    "group": "",
-    "location": "서울 성동구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "전기·소방·설비",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140000129",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140000129",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612160003019",
-    "site": "인크루트",
-    "title": "[현대1차협력] 대기환경설비 - 설계팀 채용",
-    "company": "",
-    "group": "",
-    "location": "울산 남구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "상시",
-    "tags": "생산관리, 기계·금속기능, 시설·환경·안전",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003019",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003019",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160003019",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612210000308",
-    "site": "인크루트",
-    "title": "환경플랜트 대기방지설비 및 공정설계 엔지니어 채용 모집 (청주)",
-    "company": "",
-    "group": "",
-    "location": "충북 외",
-    "career": "경력무관",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~01.20 (수)",
-    "tags": "기계엔지니어, 전기·소방·설비, 시설·환경·안전",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210000308",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210000308",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612010002144",
-    "site": "인크루트",
-    "title": "환경분야 수질환경 기사 모집 (환경설비 설계 시공 관리)",
-    "company": "",
-    "group": "",
-    "location": "경기 평택시",
-    "career": "경력무관",
-    "edu": "초대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "23시 마감",
-    "tags": "시설·환경·안전",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612010002144",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612010002144",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612010002144",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612160001956",
-    "site": "인크루트",
-    "title": "(주)건국엔지니어링 설비설계 신입/경력직 채용합니다.",
-    "company": "(주)건국엔지니어링",
-    "group": "",
-    "location": "대전 서구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "건축·인테리어",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160001956",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160001956",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160001956",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612180000648",
-    "site": "인크루트",
-    "title": "[건축시스템 토탈솔루션]건축 설비 설계/대리-과장급",
-    "company": "",
-    "group": "",
-    "location": "서울 외",
-    "career": "신입/경력(2년↑)",
-    "edu": "대졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "건축·인테리어, 건축·공간디자인",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180000648",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180000648",
-        "site": "인크루트"
-      },
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180000648",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612280000736",
-    "site": "인크루트",
-    "title": "[신입] 반도체 · LCD 검사 및 자동화설비 기계 설계 모집",
-    "company": "",
-    "group": "",
-    "location": "경기 오산시",
-    "career": "신입",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~01.27 (수)",
-    "tags": "기계엔지니어",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612280000736",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612280000736",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612220001462",
-    "site": "인크루트",
-    "title": "롯데백화점 부산 본점 설비 주임 모집합니다.-기계설비유지관리자(특급)?선임",
-    "company": "주식회사 휴:콥",
-    "group": "",
-    "location": "부산 부산진구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~01.05 (화)",
-    "tags": "설치·정비·A/S",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220001462",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220001462",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612240000399",
-    "site": "인크루트",
-    "title": "롯데백화점 부산 본점 설비 기사 모집합니다.",
-    "company": "주식회사 휴:콥",
-    "group": "",
-    "location": "부산 부산진구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "계약직",
-    "pay": "",
-    "deadline": "~01.07 (목)",
-    "tags": "설치·정비·A/S, 기계·금속기능",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612240000399",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612240000399",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612150002147",
-    "site": "인크루트",
-    "title": "부산 현대해상 보험설계사 모집 /신입경력환영",
-    "company": "",
-    "group": "",
-    "location": "부산 연제구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "프리랜서",
-    "pay": "",
-    "deadline": "~01.14 (목)",
-    "tags": "금융·보험영업, 보험·심사·추심",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002147",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150002147",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612150000229",
-    "site": "인크루트",
-    "title": "영진에셋 [ 부산 권 사업단] 보험 설계지원 및 보험 총무사무원 경력자 채용공고",
-    "company": "",
-    "group": "",
-    "location": "부산",
-    "career": "경력무관",
-    "edu": "고졸↑",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "~01.14 (목)",
-    "tags": "보험·심사·추심, 총무·법무·특허, 사무담당자",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150000229",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150000229",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "미확인",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612300001214",
-    "site": "인크루트",
-    "title": "아파트 설비주임 모집공고",
-    "company": "세운주택관리(주)",
-    "group": "",
-    "location": "경남 창원시 의창구",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "정규직",
-    "pay": "",
-    "deadline": "채용시",
-    "tags": "부동산·주택관리, 설치·정비·A/S, 건축·인테리어",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612300001214",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612300001214",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "중소기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
-    "id": "ic2612230000101",
-    "site": "인크루트",
-    "title": "[한국수자원공사] 경남 서부권지사 단기계약근로자(기술관리 보조_배출수 설비운영) 채용 공고",
-    "company": "한국수자원공사",
-    "group": "",
-    "location": "경남",
-    "career": "경력무관",
-    "edu": "학력무관",
-    "type": "계약직",
-    "pay": "",
-    "deadline": "~01.05 (화)",
-    "tags": "시설·환경·안전, 전기·소방·설비, 기계엔지니어, 중공업·에너지, 연구개발·R&D, 네트워크·보안엔지니어, 통신·네트워크, 전기·전자기능, 설치·정비·A/S, 공무원·공직",
-    "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230000101",
-    "alts": [
-      {
-        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230000101",
-        "site": "인크루트"
-      }
-    ],
-    "kind": "대기업",
-    "duty": [],
-    "req": [],
-    "pref": [],
-    "cond": []
-  },
-  {
     "id": "al308577",
     "site": "잡알리오",
     "title": "[한국수자원공사] 2027년 상반기 전문직 제한경쟁 채용공고",
@@ -24498,7 +23431,7 @@ const JOBS = [
     "tags": "공공기관 · NCS 기계",
     "url": "https://job.alio.go.kr/recruitview.do?idx=308577",
     "duty": [
-      "NCS/분야: 사업관리,경영.회계.사무,교육.자연.사회과학,건설,기계,전기.전자,정보통신,환경.에너지.안전,연구",
+      "NCS/분야: 사업관리,경영.회계.사무,교육.자연.사회과학,건설,기계,화학,전기.전자,정보통신,환경.에너지.안전,연구",
       "NCS/분야: 전문직"
     ],
     "req": [
@@ -24594,11 +23527,11 @@ const JOBS = [
     "tags": "공공기관 · NCS 기계",
     "url": "https://job.alio.go.kr/recruitview.do?idx=308558",
     "duty": [
-      "NCS/분야: 사업관리,경영.회계.사무,법률.경찰.소방.교도.국방,건설,기계,전기.전자,정보통신,환경.에너지.안전",
+      "NCS/분야: 사업관리,경영.회계.사무,법률.경찰.소방.교도.국방,건설,기계,화학,전기.전자,정보통신,환경.에너지.안전",
       "NCS/분야: 일반직"
     ],
     "req": [
-      "1. 학력, 전공, 학점, 성별, 자격증 등 제한 없음",
+      "1. 학력, 전공, 학점, 성별, 어학성적, 자격증 등 제한 없음",
       "(단, 공고 마감일 기준 정년(만 60세) 이상인 자는 지원 불가)",
       "2. 남성의 경우 군필 또는 면제자",
       "(단, 입사일 전일까지 전역예정자로서 전형절차에 응시 가능한 경우 지원 가능)",
@@ -24948,48 +23881,6 @@ const JOBS = [
     "kind": "공기업"
   },
   {
-    "id": "al308421",
-    "site": "잡알리오",
-    "title": "채용형 인턴 채용공고(주택관리공단 경남지사)",
-    "company": "주택관리공단(주)",
-    "group": "",
-    "location": "경남",
-    "career": "신입",
-    "edu": "학력무관",
-    "type": "청년인턴(채용형)",
-    "pay": "",
-    "deadline": "~ 12/31",
-    "tags": "공공기관 · NCS 기계",
-    "url": "https://job.alio.go.kr/recruitview.do?idx=308421",
-    "duty": [
-      "NCS/분야: 건설,기계,전기.전자,환경.에너지.안전",
-      "NCS/분야: 기술직"
-    ],
-    "req": [
-      "○ 응시자격",
-      "· 학력, 어학, 성별, 연령 : 제한없음",
-      "· 병역 : ?병역법? 제76조에서 정한 병역의무 불이행 사실이 없는 자",
-      "* 단, 최종 합격자 발표일까지 전역예정자로서 전형절차에 응시 가능자 지원 가능",
-      "· 기타 : 공단 직원채용 결격사유에 해당되지 않는 자"
-    ],
-    "pref": [
-      "장애인,국민기초생활보장 수급자, 공동주택관리 기술업무 수행에 필요한 자격증 소지자"
-    ],
-    "cond": [
-      "채용구분: 신입+경력",
-      "고용형태: 청년인턴(채용형)",
-      "근무지: 경남",
-      "채용인원: 2명"
-    ],
-    "alts": [
-      {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=308421",
-        "site": "잡알리오"
-      }
-    ],
-    "kind": "공기업"
-  },
-  {
     "id": "al308316",
     "site": "잡알리오",
     "title": "2027년도 한국원자력통제기술원 정규직 채용(연구직)",
@@ -25043,12 +23934,38 @@ const JOBS = [
     "group": "",
     "location": "서울 외 15",
     "career": "신입",
-    "edu": "",
+    "edu": "학력무관",
     "type": "청년인턴(체험형)",
     "pay": "",
     "deadline": "~ 01/06",
     "tags": "공공기관 · NCS 기계",
     "url": "https://job.alio.go.kr/recruitview.do?idx=308272",
+    "duty": [
+      "NCS/분야: 경영.회계.사무,영업판매,건설,기계,화학,전기.전자,환경.에너지.안전",
+      "NCS/분야: 계약직"
+    ],
+    "req": [
+      "[공통사항]",
+      "ㅇ (연령) 공고일 기준 만 18세 이상 만 34세 이하",
+      "(출생일이 1991. 12. 24.～2008. 12. 23.인 자)",
+      "- 「청년고용촉진 특별법 시행령」에 따른 공고일(’26.12.23) 기준 청년만 지원 가능하되, 단, 제대군인은 「제대군인법」에 따라 아래와 같이 연령 상한 연장 적용",
+      "① 복무기간 2년 이상인 경우 3세 연장 (출생일이 1988.12.24.～2008.12.23.인 자)",
+      "② 복무기간 1년 이상 2년 미만인 경우 2세 연장(출생일이 1989.12.24.～2008.12.23.인 자)",
+      "③ 복무기간 1년 미만인 경우 1세 연장 (출생일이 1990.12.24.～2008.12.23.인 자)",
+      "ㅇ (성별·학력 등) 제한 없음",
+      "ㅇ (기타) ’27. 2. 26. (금)부터 정상적인 근무가 가능한 자",
+      "※ 학교 수업 참석, 군복무, 입원, 타 기관 재직 등으로 ’27.2.26(금) 부터 정상적인 근무를 할 수 없는 경우가 사후 확인될 시 계약해지(근무일 전 퇴사처리 등)",
+      "* 보다 자세한 사항은 첨부파일의 채용공고문을 참조"
+    ],
+    "pref": [
+      "보훈 관련 법령상의 취업지원 대상자, 장애인, 국민기초생활 수급대상자, 한부모가족 지원대상자, 북한이탈주민, 다문화가족, 자립준비청년, LH SNS 서포터즈 수상자 * 보다 자세한 사항은 첨부파일의 채용공고문을 참조"
+    ],
+    "cond": [
+      "채용구분: 신입",
+      "고용형태: 청년인턴(체험형)",
+      "근무지: 서울,인천,대전,대구,부산,울산,경기,강원,충남,충북,경북,경남,전북,제주,세종,전남광주",
+      "채용인원: 780명"
+    ],
     "alts": [
       {
         "url": "https://job.alio.go.kr/recruitview.do?idx=308272",
@@ -25103,4 +24020,4 @@ const JOBS = [
     "kind": "공기업"
   }
 ];
-const UPDATED = "2026-12-31 07:24";
+const UPDATED = "2026-12-31 23:01";
